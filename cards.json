@@ -1,5 +1,5 @@
 {
- "generated": "2026-10-25",
+ "generated": "2026-11-30",
  "cards": [
   {
    "name": "Adam Smasher - Ender of Legends",
@@ -216,6 +216,28 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2109751422153572685"
     }
    ]
+  },
+  {
+   "name": "David Martinez - Built Different",
+   "character": "David Martinez",
+   "title": "Built Different",
+   "type": "Legend",
+   "rarity": "Nova",
+   "number": null,
+   "printings": "Set 1 Promos Nova 003",
+   "artists": [
+    "Pandart Studio"
+   ],
+   "path": "cards/David_Martinez/Built_Different",
+   "images": [
+    {
+     "file": "nova-003.webp",
+     "printing": "Nova Rare 003 (Set 1 Promos)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "Dexter DeShawn - Off the Grid",
@@ -785,8 +807,8 @@
      "printing": "Beta Iconic #168"
     },
     {
-     "file": "retail-168-spoiled.jpg",
-     "printing": "Retail Iconic Secret #168 (pull photo, spoiled)"
+     "file": "retail-168.webp",
+     "printing": "Retail Iconic #168"
     }
    ],
    "artstation": [
@@ -894,8 +916,8 @@
      "printing": "Beta Iconic #171"
     },
     {
-     "file": "retail-171-spoiled.jpg",
-     "printing": "Retail Iconic Secret #171 (pull photo, spoiled)"
+     "file": "retail-171.webp",
+     "printing": "Retail Iconic #171"
     }
    ],
    "artstation": [
@@ -1006,6 +1028,33 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2030690136610963466"
     }
    ]
+  },
+  {
+   "name": "Lucyna Kushinada - Fresh Beginnings",
+   "character": "Lucyna Kushinada",
+   "title": "Fresh Beginnings",
+   "type": "Legend",
+   "rarity": "Nova",
+   "number": null,
+   "printings": "Edgerunner Open S 1 Nova 028; Set 1 Promos Nova 004a; Set 1 Promos Nova 004b",
+   "artists": [
+    "Pandart Studio",
+    "KAINONAUT"
+   ],
+   "path": "cards/Lucyna_Kushinada/Fresh_Beginnings",
+   "images": [
+    {
+     "file": "nova-004a.webp",
+     "printing": "Nova Rare 004a / 004b (Set 1 Promos)"
+    },
+    {
+     "file": "nova-028.webp",
+     "printing": "Nova Rare 028 (Edgerunner Open S 1)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "Maman Brigitte - Spirit of Death",
@@ -1227,8 +1276,8 @@
      "printing": "Beta Iconic #170"
     },
     {
-     "file": "retail-170-spoiled.jpg",
-     "printing": "Retail Iconic Secret #170 (pull photo, spoiled)"
+     "file": "retail-170.webp",
+     "printing": "Retail Iconic #170"
     }
    ],
    "artstation": [
@@ -1279,15 +1328,25 @@
    "type": "Legend",
    "rarity": "Nova",
    "number": null,
-   "printings": "Set 1 Promos Nova 005",
+   "printings": "Set 1 Promos Nova 001; Set 1 Promos Nova 005; Set 1 Promos Nova 007",
    "artists": [
-    "Narupiti Harunsong"
+    "Asano",
+    "Narupiti Harunsong",
+    "Pandart Studio"
    ],
    "path": "cards/Rebecca/Having_a_Moment",
    "images": [
     {
+     "file": "nova-001.webp",
+     "printing": "Nova Rare 001 (Set 1 Promos)"
+    },
+    {
      "file": "nova-005.webp",
      "printing": "Nova Rare 005 (Set 1 Promos)"
+    },
+    {
+     "file": "nova-007.webp",
+     "printing": "Nova Rare 007 (Set 1 Promos)"
     }
    ],
    "artstation": [],
@@ -1678,8 +1737,8 @@
      "printing": "Beta Iconic #169"
     },
     {
-     "file": "retail-169-spoiled.jpg",
-     "printing": "Retail Iconic Secret #169 (pull photo, spoiled)"
+     "file": "retail-169.webp",
+     "printing": "Retail Iconic #169"
     }
    ],
    "artstation": [
@@ -1706,10 +1765,11 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "144",
-   "printings": "Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144",
+   "printings": "Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144; Set 1 Promos Nova 002",
    "artists": [
     "Pandart Studio",
-    "Envar"
+    "Envar",
+    "Marta Dettlaff"
    ],
    "path": "cards/V/Streetkid",
    "images": [
@@ -1724,6 +1784,10 @@
     {
      "file": "nova-013.webp",
      "printing": "Nova Rare 013 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "nova-002.webp",
+     "printing": "Nova Rare 002 (Set 1 Promos)"
     }
    ],
    "artstation": [],
@@ -2424,6 +2488,28 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2029603124084719760"
     }
    ]
+  },
+  {
+   "name": "Guts - Rebecca's Carnage",
+   "character": null,
+   "title": "Guts - Rebecca's Carnage",
+   "type": "Gear",
+   "rarity": "Nova",
+   "number": null,
+   "printings": "Edgerunner Open S 1 Nova 055",
+   "artists": [
+    "Divebound Studio"
+   ],
+   "path": "cards/Guts/Rebeccas_Carnage",
+   "images": [
+    {
+     "file": "nova-055.webp",
+     "printing": "Nova Rare 055 (Edgerunner Open S 1)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "Industrial Assembly",

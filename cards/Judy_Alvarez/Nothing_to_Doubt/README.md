@@ -10,9 +10,9 @@
 | File | Printing |
 |---|---|
 | [beta-171.webp](beta-171.webp) | Beta Iconic #171 |
-| [retail-171-spoiled.jpg](retail-171-spoiled.jpg) | Retail Iconic Secret #171 (pull photo, spoiled) |
+| [retail-171.webp](retail-171.webp) | Retail Iconic #171 |
 
-<p><img src="beta-171.webp" width="220" alt="Beta Iconic #171"> <img src="retail-171-spoiled.jpg" width="220" alt="Retail Iconic Secret #171 (pull photo, spoiled)"></p>
+<p><img src="beta-171.webp" width="220" alt="Beta Iconic #171"> <img src="retail-171.webp" width="220" alt="Retail Iconic #171"></p>
 
 ## Full art (linked, not copied)
 

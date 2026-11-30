@@ -2,8 +2,8 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Legend #144  
-**Printings:** Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144  
-**Illustrated by:** Pandart Studio, Envar
+**Printings:** Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144; Set 1 Promos Nova 002  
+**Illustrated by:** Pandart Studio, Envar, Marta Dettlaff
 
 ## Images in this folder
 
@@ -12,8 +12,9 @@
 | [beta-144.webp](beta-144.webp) | Beta Iconic #144 |
 | [retail-144.webp](retail-144.webp) | Retail Iconic #144 |
 | [nova-013.webp](nova-013.webp) | Nova Rare 013 (Edgerunner Open S 1) |
+| [nova-002.webp](nova-002.webp) | Nova Rare 002 (Set 1 Promos) |
 
-<p><img src="beta-144.webp" width="220" alt="Beta Iconic #144"> <img src="retail-144.webp" width="220" alt="Retail Iconic #144"> <img src="nova-013.webp" width="220" alt="Nova Rare 013 (Edgerunner Open S 1)"></p>
+<p><img src="beta-144.webp" width="220" alt="Beta Iconic #144"> <img src="retail-144.webp" width="220" alt="Retail Iconic #144"> <img src="nova-013.webp" width="220" alt="Nova Rare 013 (Edgerunner Open S 1)"> <img src="nova-002.webp" width="220" alt="Nova Rare 002 (Set 1 Promos)"></p>
 
 ## Official reveals
 
