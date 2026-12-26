@@ -22,5 +22,5 @@ Out of respect for the Artists and their agreements with ArtStation, their work 
 
 ## Official reveals
 
-- 2026-03-17: [post on X](https://x.com/Cyberpunk_TCG/status/2033938481387303391) · [images in this repo](../../../marketing/x-posts/2026-03-17-2033938481387303391)
-- 2026-03-18: [post on X](https://x.com/Cyberpunk_TCG/status/2034288592231567627) · [images in this repo](../../../marketing/x-posts/2026-03-18-2034288592231567627)
+- 2026-03-17: [post on X](https://x.com/Cyberpunk_TCG/status/2033938481387303391) · [images in this repo](../../../marketing/x-posts/2026-03/2026-03-17-2033938481387303391)
+- 2026-03-18: [post on X](https://x.com/Cyberpunk_TCG/status/2034288592231567627) · [images in this repo](../../../marketing/x-posts/2026-03/2026-03-18-2034288592231567627)

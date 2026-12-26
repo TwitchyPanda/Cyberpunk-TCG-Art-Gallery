@@ -24,7 +24,7 @@ Out of respect for the Artists and their agreements with ArtStation, their work 
 
 ## Official reveals
 
-- 2026-02-11: [post on X](https://x.com/Cyberpunk_TCG/status/2021630638747517219) · [images in this repo](../../../marketing/x-posts/2026-02-11-2021630638747517219)
-- 2026-03-26: [post on X](https://x.com/Cyberpunk_TCG/status/2037198598622822565) · [images in this repo](../../../marketing/x-posts/2026-03-26-2037198598622822565)
-- 2026-07-25: [post on X](https://x.com/Cyberpunk_TCG/status/2081047352178020567) · [images in this repo](../../../marketing/x-posts/2026-07-25-2081047352178020567)
-- 2026-09-25: [post on X](https://x.com/Cyberpunk_TCG/status/2103590771404210338) · [images in this repo](../../../marketing/x-posts/2026-09-25-2103590771404210338)
+- 2026-02-11: [post on X](https://x.com/Cyberpunk_TCG/status/2021630638747517219) · [images in this repo](../../../marketing/x-posts/2026-02/2026-02-11-2021630638747517219)
+- 2026-03-26: [post on X](https://x.com/Cyberpunk_TCG/status/2037198598622822565) · [images in this repo](../../../marketing/x-posts/2026-03/2026-03-26-2037198598622822565)
+- 2026-07-25: [post on X](https://x.com/Cyberpunk_TCG/status/2081047352178020567) · [images in this repo](../../../marketing/x-posts/2026-07/2026-07-25-2081047352178020567)
+- 2026-09-25: [post on X](https://x.com/Cyberpunk_TCG/status/2103590771404210338) · [images in this repo](../../../marketing/x-posts/2026-09/2026-09-25-2103590771404210338)

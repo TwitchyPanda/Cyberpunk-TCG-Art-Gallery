@@ -1,0 +1,139 @@
+"""Rebuilds the browse pages from cards.json and marketing/x-posts/posts.csv:
+    python tools/build_pages.py
+Writes browse/*.md, cards/README.md, marketing/README.md, marketing/x-posts/README.md and one README per month.
+Run it after adding cards or posts. The main README and the card pages are edited by hand."""
+import csv, html, json, os, re
+from collections import defaultdict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CARDS = json.load(open(os.path.join(ROOT, "cards.json"), encoding="utf-8"))["cards"]
+MONTHS = "January February March April May June July August September October November December".split()
+SAME_ARTIST = {"Divebound Studio": "Divebound"}  # one artist credited two ways
+PROMO_SETS = ["Set 1 Promos", "Box Toppers - Retail", "Pre-Release Beta", "Pre-Release Retail",
+              "Night City Brawl S 1", "Night City Showdown S1", "Edgerunner Open S 1"]
+esc = html.escape
+
+
+def write(path, text):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8", newline="\n") as f:
+        f.write(text.rstrip() + "\n")
+
+
+def title(card):
+    return card["name"].replace(" - ", ": ", 1)
+
+
+def grid(cells, per_row=4):
+    """cells: (folder link, image, name, small text)"""
+    out = ["<table>"]
+    for i in range(0, len(cells), per_row):
+        out.append("<tr>")
+        for link, img, name, small in cells[i:i + per_row]:
+            out.append(f'<td align="center" valign="top" width="{100 // per_row}%"><a href="{link}"><img src="{img}" width="200" '
+                       f'alt="{esc(name)}"></a><br><b>{esc(name)}</b><br><sub>{esc(small)}</sub></td>')
+        out.append("</tr>")
+    return "\n".join(out + ["</table>"])
+
+
+def images(pattern):
+    """(card, image, match) for every image whose printing matches."""
+    return [(c, i, m) for c in CARDS for i in c["images"] if (m := re.search(pattern, i["printing"]))]
+
+
+BACK = "[← Back to the gallery](../README.md)\n\n"
+
+# Iconics: beta and retail side by side
+out = ["# Iconics\n\n" + BACK + "Beta on the left, retail on the right. Click a card for its page.\n\n"
+       "**Jump to:** [Legends](#iconic-legends) · [Others](#iconic-others) · [Secrets](#iconic-secrets)"]
+used = set()
+for rarity, head in (("Iconic Legend", "Iconic Legends"), ("Iconic Other", "Iconic Others"), ("Iconic Secret", "Iconic Secrets")):
+    cells = []
+    for c in sorted((c for c in CARDS if c["rarity"] == rarity), key=lambda c: c["number"]):
+        for kind in ("Beta", "Retail"):
+            for i in c["images"]:
+                if i["printing"].startswith(kind + " Iconic"):
+                    cells.append((f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{kind} {'β' if kind == 'Beta' else ''}{c['number']}"))
+                    used.add((c["path"], i["file"]))
+    out.append(f"## {head}\n\n{grid(cells)}")
+write("browse/iconics.md", "\n\n".join(out))
+
+# Nova promos, by the set they came from
+groups = defaultdict(list)
+for c, i, m in images(r"^Nova Rare (.+) \((.+)\)$"):
+    groups[m[2]].append((m[1], c, i))
+    used.add((c["path"], i["file"]))
+names = [s for s in PROMO_SETS if s in groups] + sorted(set(groups) - set(PROMO_SETS))
+slug = lambda s: re.sub(r"[^\w\- ]", "", s.lower()).replace(" ", "-")
+out = ["# Nova promos\n\n" + BACK + "Grouped by where each promo came from.\n\n**Jump to:** " + " · ".join(f"[{s}](#{slug(s)})" for s in names)]
+for s in names:
+    out.append(f"## {s}\n\n" + grid([(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), "Nova " + n)
+                                     for n, c, i in sorted(groups[s], key=lambda x: x[0])]))
+write("browse/nova-promos.md", "\n\n".join(out))
+
+# Edgerunners: Burn Bright and Judge Promos
+for path, head, intro, pattern, small in (
+        ("burn-bright", "Edgerunners: Burn Bright", "Set 2, cards revealed so far.", r"^Edgerunners: Burn Bright (.+) #(\d+)$", lambda m: f"{m[1]} {m[2]}"),
+        ("judge-promos", "Judge promos", "Stamped cards given to judges.", r"^Judge Promo (\d+)", lambda m: f"Judge {m[1]}")):
+    found = sorted(images(pattern), key=lambda x: x[2][x[2].re.groups])
+    used |= {(c["path"], i["file"]) for c, i, _ in found}
+    write(f"browse/{path}.md", f"# {head}\n\n{BACK}{intro}\n\n" + grid(
+        [(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), small(m)) for c, i, m in found]))
+
+missing = [(c["path"], i["file"]) for c in CARDS for i in c["images"] if (c["path"], i["file"]) not in used]
+if missing:
+    raise SystemExit(f"These images aren't on any browse page: {missing}")
+
+# Art links
+rows = [f"| [{title(c)}](../{c['path']}) | {', '.join(c['artists'])} | " + " · ".join(f"[ArtStation {n}]({u})" if len(c["artstation"]) > 1 else f"[ArtStation]({u})"
+        for n, u in enumerate(c["artstation"], 1)) + " |" for c in sorted(CARDS, key=title) if c["artstation"]]
+write("browse/art-links.md", f"# Full art on ArtStation\n\n{BACK}The artists' own posts of the full artwork. It's linked here, not copied.\n\n"
+      "| Card | Artist | Full art |\n|---|---|---|\n" + "\n".join(rows))
+
+# Artists
+by = defaultdict(set)
+for c in CARDS:
+    for a in c["artists"]:
+        by[SAME_ARTIST.get(a, a)].add((title(c), c["path"]))
+write("browse/artists.md", f"# Artists\n\n{BACK}Everyone credited in the gallery and the cards they worked on.\n\n| Artist | Cards |\n|---|---|\n" + "\n".join(
+    f"| **{a}** | " + "<br>".join(f"[{t}](../{p})" for t, p in sorted(by[a])) + " |" for a in sorted(by, key=lambda a: a.lower().replace("ł", "l"))))
+
+# A-Z, shown under the folder list in cards/
+rows = []
+for c in sorted(CARDS, key=lambda c: title(c).lstrip("(").lower()):
+    link = c["path"].removeprefix("cards/")
+    img = f'<a href="{link}"><img src="{link}/{c["images"][0]["file"]}" width="70" alt=""></a>' if c["images"] else "link only"
+    rows.append(f"| {img} | [{title(c)}]({link}) | {c['type'] or ''} | {'<br>'.join((c['printings'] or 'Art links').split('; '))} |")
+write("cards/README.md", "# All cards, A to Z\n\n[← Back to the gallery](../README.md)\n\nEach folder is a character or card name.\n\n"
+      "| | Card | Type | Printings |\n|---|---|---|---|\n" + "\n".join(rows))
+
+# X posts, by month
+posts = list(csv.DictReader(open(os.path.join(ROOT, "marketing/x-posts/posts.csv"), encoding="utf-8")))
+shows = defaultdict(list)
+for c in CARDS:
+    for r in c["reveals"]:
+        shows[r["id"]].append(c)
+months = defaultdict(list)
+for p in posts:
+    months[p["date"][:7]].append(p)
+label = lambda m: f"{MONTHS[int(m[5:]) - 1]} {m[:4]}"
+for m, ps in months.items():
+    rows = []
+    for p in sorted(ps, key=lambda p: (p["date"], p["post_id"])):
+        cap = re.sub(r"\s*https?:\S*$|\s+http?s?$", "", " ".join(p["caption_start"].split()))
+        cap = re.sub(r"([|*_\[\]`<>])", r"\\\1", cap)
+        rows.append(f"| {p['date']} | {cap}{'…' if len(p['caption_start']) >= 115 else ''} | "
+                    + "<br>".join(f"[{title(c)}](../../../{c['path']})" for c in shows[p["post_id"]])
+                    + f" | [{p['images']} image{'s' if p['images'] != '1' else ''}]({os.path.basename(p['folder'])}) · [X]({p['source_url']}) |")
+    write(f"marketing/x-posts/{m}/README.md", f"# X posts: {label(m)}\n\n[← All months](../README.md)\n\n"
+          "| Date | Post | Card | Links |\n|---|---|---|---|\n" + "\n".join(rows))
+order = sorted(months, reverse=True)
+write("marketing/x-posts/README.md", f"# Official X posts\n\n[← Back to marketing](../README.md)\n\nImages from {len(posts)} posts by "
+      "[@Cyberpunk_TCG](https://x.com/Cyberpunk_TCG), sorted by month. The full list is in [posts.csv](posts.csv).\n\n| Month | Posts |\n|---|---|\n"
+      + "\n".join(f"| [{label(m)}]({m}) | {len(months[m])} |" for m in order))
+write("marketing/README.md", "# Official marketing images\n\n[← Back to the gallery](../README.md)\n\n| Folder | What's in it |\n|---|---|\n"
+      f"| [X posts](x-posts) | {len(posts)} posts from the official account, {label(order[-1])} to {label(order[0])}, by month |\n"
+      "| [Kickstarter](kickstarter/SOURCES.md) | Campaign page images and backer updates |\n"
+      "| [Official site](official-site/SOURCES.md) | Blog art, wallpapers, logos, product renders and store assets |")
+print("Pages rebuilt.")

@@ -15,4 +15,4 @@
 
 ## Official reveals
 
-- 2026-07-27: [post on X](https://x.com/Cyberpunk_TCG/status/2081772597277082034) · [images in this repo](../../marketing/x-posts/2026-07-27-2081772597277082034)
+- 2026-07-27: [post on X](https://x.com/Cyberpunk_TCG/status/2081772597277082034) · [images in this repo](../../marketing/x-posts/2026-07/2026-07-27-2081772597277082034)

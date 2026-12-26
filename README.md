@@ -4,9 +4,26 @@ An unofficial, fan-run collection of card art and official marketing images for 
 
 This is not affiliated with or endorsed by CD PROJEKT RED or WeirdCo.
 
-## What's in here
+## Browse the cards
 
-Every card folder is named **Character / Subtitle** (for example `Adam_Smasher/Ender_of_Legends`). Image files inside are named by printing and card number.
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="browse/iconics.md"><img src="cards/Johnny_Silverhand/Rocking_Renegade/retail-168.webp" width="190" alt="Iconics"></a><br><b><a href="browse/iconics.md">Iconics</a></b><br><sub>Beta and retail, side by side</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/nova-promos.md"><img src="cards/David_Martinez/Built_Different/nova-003.webp" width="190" alt="Nova promos"></a><br><b><a href="browse/nova-promos.md">Nova promos</a></b><br><sub>Grouped by promo set</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/burn-bright.md"><img src="cards/See_What_I_See/burn-bright-147.webp" width="190" alt="Edgerunners: Burn Bright"></a><br><b><a href="browse/burn-bright.md">Edgerunners: Burn Bright</a></b><br><sub>Set 2 reveals so far</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/judge-promos.md"><img src="cards/MaxTac_Squadron/judge-002.webp" width="190" alt="Judge promos"></a><br><b><a href="browse/judge-promos.md">Judge promos</a></b><br><sub>Judge-stamped cards</sub></td>
+</tr>
+</table>
+
+| Looking for | Go to |
+|---|---|
+| A card by name | [All cards, A to Z](cards) |
+| An artist | [Artists](browse/artists.md) |
+| Full artwork | [ArtStation links](browse/art-links.md) |
+| Every Iconic in one image | [Grids](grids): [beta and retail](grids/beta-retail-iconics-watermarked-2026-10-29.jpg) · [beta](grids/beta-iconics.jpg) · [retail](grids/retail-iconics-2026-10-29.jpg) |
+| Official posts, wallpapers and logos | [Marketing images](marketing) |
+
+Card folders are named **Character / Subtitle** (for example `Adam_Smasher/Ender_of_Legends`). Image files are named by printing and card number.
 
 ## What's linked instead of uploaded
 

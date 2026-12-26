@@ -17,7 +17,7 @@
 
 ## Official reveals
 
-- 2026-02-14: [post on X](https://x.com/Cyberpunk_TCG/status/2022717889992622482) · [images in this repo](../../../marketing/x-posts/2026-02-14-2022717889992622482)
-- 2026-03-01: [post on X](https://x.com/Cyberpunk_TCG/status/2028153679325319485) · [images in this repo](../../../marketing/x-posts/2026-03-01-2028153679325319485)
-- 2026-04-05: [post on X](https://x.com/Cyberpunk_TCG/status/2040614854742933835) · [images in this repo](../../../marketing/x-posts/2026-04-05-2040614854742933835)
-- 2026-09-16: [post on X](https://x.com/Cyberpunk_TCG/status/2100329277501682161) · [images in this repo](../../../marketing/x-posts/2026-09-16-2100329277501682161)
+- 2026-02-14: [post on X](https://x.com/Cyberpunk_TCG/status/2022717889992622482) · [images in this repo](../../../marketing/x-posts/2026-02/2026-02-14-2022717889992622482)
+- 2026-03-01: [post on X](https://x.com/Cyberpunk_TCG/status/2028153679325319485) · [images in this repo](../../../marketing/x-posts/2026-03/2026-03-01-2028153679325319485)
+- 2026-04-05: [post on X](https://x.com/Cyberpunk_TCG/status/2040614854742933835) · [images in this repo](../../../marketing/x-posts/2026-04/2026-04-05-2040614854742933835)
+- 2026-09-16: [post on X](https://x.com/Cyberpunk_TCG/status/2100329277501682161) · [images in this repo](../../../marketing/x-posts/2026-09/2026-09-16-2100329277501682161)
