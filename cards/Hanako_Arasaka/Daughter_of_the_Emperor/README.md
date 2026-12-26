@@ -2,8 +2,8 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Legend #151  
-**Printings:** Beta Iconic Legend β151; Edgerunner Open S 1 Nova 043; Retail Iconic Legend 151  
-**Illustrated by:** Pandart Studio
+**Printings:** Beta Iconic Legend β151; Edgerunner Open S 1 Nova 043; Retail Iconic Legend 151; Welcome to Night City Rare 072 (beta and retail)  
+**Illustrated by:** Pandart Studio, Daniel Valaisis
 
 ## Images in this folder
 
@@ -12,8 +12,12 @@
 | [beta-151.webp](beta-151.webp) | Beta Iconic #151 |
 | [retail-151.webp](retail-151.webp) | Retail Iconic #151 |
 | [nova-043.webp](nova-043.webp) | Nova Rare 043 (Edgerunner Open S 1) |
+| [set1-072.webp](set1-072.webp) | Welcome to Night City Rare #072 (beta and retail) |
+| [art-preview.jpg](art-preview.jpg) | Set 1 art preview, shared #072 |
+| [art-preview-beta-iconic.jpg](art-preview-beta-iconic.jpg) | Set 1 art preview, Beta Iconic #151 |
+| [art-preview-retail-iconic.jpg](art-preview-retail-iconic.jpg) | Set 1 art preview, Retail Iconic #151 |
 
-<p><img src="beta-151.webp" width="220" alt="Beta Iconic #151"> <img src="retail-151.webp" width="220" alt="Retail Iconic #151"> <img src="nova-043.webp" width="220" alt="Nova Rare 043 (Edgerunner Open S 1)"></p>
+<p><img src="beta-151.webp" width="220" alt="Beta Iconic #151"> <img src="retail-151.webp" width="220" alt="Retail Iconic #151"> <img src="nova-043.webp" width="220" alt="Nova Rare 043 (Edgerunner Open S 1)"> <img src="set1-072.webp" width="220" alt="Welcome to Night City Rare #072 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #072"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #151"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #151"></p>
 
 ## Official reveals
 

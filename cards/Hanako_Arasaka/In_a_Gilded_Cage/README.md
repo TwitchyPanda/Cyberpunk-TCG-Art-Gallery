@@ -2,8 +2,8 @@
 
 **Type:** Unit  
 **Rarity:** Iconic Other #162  
-**Printings:** Beta Iconic Other β162; Retail Iconic Other 162  
-**Illustrated by:** Dardo Studios, Akram
+**Printings:** Beta Iconic Other β162; Retail Iconic Other 162; Welcome to Night City Rare 046 (beta and retail)  
+**Illustrated by:** Dardo Studios, Akram, Daniel Valaisis
 
 ## Images in this folder
 
@@ -11,8 +11,10 @@
 |---|---|
 | [beta-162.webp](beta-162.webp) | Beta Iconic #162 |
 | [retail-162.webp](retail-162.webp) | Retail Iconic #162 |
+| [set1-046.webp](set1-046.webp) | Welcome to Night City Rare #046 (beta and retail) |
+| [art-preview-beta-iconic.jpg](art-preview-beta-iconic.jpg) | Set 1 art preview, Beta Iconic #162 |
 
-<p><img src="beta-162.webp" width="220" alt="Beta Iconic #162"> <img src="retail-162.webp" width="220" alt="Retail Iconic #162"></p>
+<p><img src="beta-162.webp" width="220" alt="Beta Iconic #162"> <img src="retail-162.webp" width="220" alt="Retail Iconic #162"> <img src="set1-046.webp" width="220" alt="Welcome to Night City Rare #046 (beta and retail)"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #162"></p>
 
 ## Official reveals
 

@@ -2,8 +2,8 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Legend #141  
-**Printings:** Beta Iconic Legend β141; Retail Iconic Legend 141; Set 1 Promos Nova 008  
-**Illustrated by:** Pandart Studio, Jacob Schade
+**Printings:** Beta Iconic Legend β141; Retail Iconic Legend 141; Set 1 Promos Nova 008; Welcome to Night City Epic 001 (beta and retail)  
+**Illustrated by:** Pandart Studio, Jacob Schade, Michał Dziekan
 
 ## Images in this folder
 
@@ -12,8 +12,9 @@
 | [beta-141.webp](beta-141.webp) | Beta Iconic #141 |
 | [retail-141.webp](retail-141.webp) | Retail Iconic #141 |
 | [nova-008.webp](nova-008.webp) | Nova Rare 008 (Set 1 Promos) |
+| [set1-001.webp](set1-001.webp) | Welcome to Night City Epic #001 (beta and retail) |
 
-<p><img src="beta-141.webp" width="220" alt="Beta Iconic #141"> <img src="retail-141.webp" width="220" alt="Retail Iconic #141"> <img src="nova-008.webp" width="220" alt="Nova Rare 008 (Set 1 Promos)"></p>
+<p><img src="beta-141.webp" width="220" alt="Beta Iconic #141"> <img src="retail-141.webp" width="220" alt="Retail Iconic #141"> <img src="nova-008.webp" width="220" alt="Nova Rare 008 (Set 1 Promos)"> <img src="set1-001.webp" width="220" alt="Welcome to Night City Epic #001 (beta and retail)"></p>
 
 ## Full art (linked, not copied)
 

@@ -2,8 +2,8 @@
 
 **Type:** Program  
 **Rarity:** Iconic Other #167  
-**Printings:** Beta Iconic Other β167; Retail Iconic Other 167  
-**Illustrated by:** ADIA, Mooncolony
+**Printings:** Beta Iconic Other β167; Retail Iconic Other 167; Welcome to Night City Epic 138 (beta and retail)  
+**Illustrated by:** ADIA, Mooncolony, Dardo Studios
 
 ## Images in this folder
 
@@ -11,8 +11,9 @@
 |---|---|
 | [beta-167.webp](beta-167.webp) | Beta Iconic #167 |
 | [retail-167.webp](retail-167.webp) | Retail Iconic #167 |
+| [set1-138.webp](set1-138.webp) | Welcome to Night City Epic #138 (beta and retail) |
 
-<p><img src="beta-167.webp" width="220" alt="Beta Iconic #167"> <img src="retail-167.webp" width="220" alt="Retail Iconic #167"></p>
+<p><img src="beta-167.webp" width="220" alt="Beta Iconic #167"> <img src="retail-167.webp" width="220" alt="Retail Iconic #167"> <img src="set1-138.webp" width="220" alt="Welcome to Night City Epic #138 (beta and retail)"></p>
 
 ## Official reveals
 

@@ -2,7 +2,7 @@
 
 **Type:** Unit  
 **Rarity:** Iconic Other #166  
-**Printings:** Beta Iconic Other β166; Retail Iconic Other 166  
+**Printings:** Beta Iconic Other β166; Retail Iconic Other 166; Welcome to Night City Epic 126 (beta and retail)  
 **Illustrated by:** ADIA, Dardo Studios, Mooncolony
 
 ## Images in this folder
@@ -11,15 +11,16 @@
 |---|---|
 | [beta-166.webp](beta-166.webp) | Beta Iconic #166 |
 | [retail-166.webp](retail-166.webp) | Retail Iconic #166 |
+| [set1-126.webp](set1-126.webp) | Welcome to Night City Epic #126 (beta and retail) |
+| [art-preview.jpg](art-preview.jpg) | Set 1 art preview, shared #126 |
 
-<p><img src="beta-166.webp" width="220" alt="Beta Iconic #166"> <img src="retail-166.webp" width="220" alt="Retail Iconic #166"></p>
+<p><img src="beta-166.webp" width="220" alt="Beta Iconic #166"> <img src="retail-166.webp" width="220" alt="Retail Iconic #166"> <img src="set1-126.webp" width="220" alt="Welcome to Night City Epic #126 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #126"></p>
 
 ## Full art (linked, not copied)
 
 Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
 
 - https://www.artstation.com/artwork/ZlNbDm
-- Regular printing art by Mooncolony: not mirrored here; see the artist's own pages
 
 ## Official reveals
 

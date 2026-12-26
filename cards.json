@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "cards": [
   {
    "name": "Adam Smasher - Ender of Legends",
@@ -8,10 +8,11 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "141",
-   "printings": "Beta Iconic Legend β141; Retail Iconic Legend 141; Set 1 Promos Nova 008",
+   "printings": "Beta Iconic Legend β141; Retail Iconic Legend 141; Set 1 Promos Nova 008; Welcome to Night City Epic 001 (beta and retail)",
    "artists": [
     "Pandart Studio",
-    "Jacob Schade"
+    "Jacob Schade",
+    "Michał Dziekan"
    ],
    "path": "cards/Adam_Smasher/Ender_of_Legends",
    "images": [
@@ -26,6 +27,10 @@
     {
      "file": "nova-008.webp",
      "printing": "Nova Rare 008 (Set 1 Promos)"
+    },
+    {
+     "file": "set1-001.webp",
+     "printing": "Welcome to Night City Epic #001 (beta and retail)"
     }
    ],
    "artstation": [
@@ -62,7 +67,7 @@
    "type": "Unit",
    "rarity": "Iconic Other",
    "number": "160",
-   "printings": "Beta Iconic Other β160; Night City Showdown S1 Nova 002; Retail Iconic Other 160; Night City Showdown S1 Showdown Champ 004",
+   "printings": "Beta Iconic Other β160; Night City Showdown S1 Nova 002; Retail Iconic Other 160; Night City Showdown S1 Showdown Champ 004; Welcome to Night City Epic 041 (beta and retail)",
    "artists": [
     "Toni Infante",
     "Łukasz Poller",
@@ -85,17 +90,24 @@
     {
      "file": "champ-showdown-004.webp",
      "printing": "Showdown Champ 004 (Night City Showdown S1)"
+    },
+    {
+     "file": "set1-041.webp",
+     "printing": "Welcome to Night City Epic #041 (beta and retail)"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #160"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #160"
     }
    ],
    "artstation": [
     "https://www.artstation.com/artwork/q0QDWz"
    ],
-   "link_only_art": [
-    {
-     "what": "Regular printing art",
-     "by": "Dardo Studios"
-    }
-   ],
+   "link_only_art": [],
    "reveals": [
     {
      "id": "2029965624504393935",
@@ -149,11 +161,12 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "155",
-   "printings": "Beta Iconic Legend β155; Edgerunner Open S 1 Nova 048; Retail Iconic Legend 155",
+   "printings": "Beta Iconic Legend β155; Edgerunner Open S 1 Nova 048; Retail Iconic Legend 155; Welcome to Night City Rare 106 (beta and retail)",
    "artists": [
     "Pandart Studio",
     "Radiance Li",
-    "Reinaldo Indrajaya"
+    "Reinaldo Indrajaya",
+    "Daniel Valaisis"
    ],
    "path": "cards/Alt_Cunningham/Soulkiller_Architect",
    "images": [
@@ -168,6 +181,22 @@
     {
      "file": "nova-048.webp",
      "printing": "Nova Rare 048 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-106.webp",
+     "printing": "Welcome to Night City Rare #106 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #106"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #155"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #155"
     }
    ],
    "artstation": [
@@ -216,10 +245,11 @@
    "type": "Unit",
    "rarity": "Iconic Other",
    "number": "161",
-   "printings": "Beta Iconic Other β161; Retail Iconic Other 161",
+   "printings": "Beta Iconic Other β161; Retail Iconic Other 161; Welcome to Night City Rare 042 (beta and retail)",
    "artists": [
     "Dardo Studios",
-    "Łukasz Poller"
+    "Łukasz Poller",
+    "Mooncolony"
    ],
    "path": "cards/Alt_Cunningham/Mother_of_Daemons",
    "images": [
@@ -230,6 +260,14 @@
     {
      "file": "retail-161.webp",
      "printing": "Retail Iconic #161"
+    },
+    {
+     "file": "set1-042.webp",
+     "printing": "Welcome to Night City Rare #042 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #042"
     }
    ],
    "artstation": [
@@ -243,11 +281,39 @@
    ],
    "reveals": [
     {
+     "id": "2075686801444917530",
+     "date": "2026-07-10",
+     "url": "https://x.com/Cyberpunk_TCG/status/2075686801444917530"
+    },
+    {
      "id": "2109751422153572685",
      "date": "2026-10-12",
      "url": "https://x.com/Cyberpunk_TCG/status/2109751422153572685"
     }
    ]
+  },
+  {
+   "name": "Caliber - Totentanz's Top Dog",
+   "character": "Caliber",
+   "title": "Totentanz's Top Dog",
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "044",
+   "printings": "Welcome to Night City Rare 044 (beta and retail)",
+   "artists": [
+    "André Lima Araújo",
+    "Chris O'Halloran"
+   ],
+   "path": "cards/Caliber/Totentanzs_Top_Dog",
+   "images": [
+    {
+     "file": "set1-044.webp",
+     "printing": "Welcome to Night City Rare #044 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "David Martinez - Built Different",
@@ -362,10 +428,11 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "142",
-   "printings": "Beta Iconic Legend β142; Edgerunner Open S 1 Nova 012; Retail Iconic Legend 142; Edgerunner Open S 1 Regional stamp 016; Edgerunner Open S 1 Finalist 020; Edgerunner Open S 1 Champion 024",
+   "printings": "Beta Iconic Legend β142; Edgerunner Open S 1 Nova 012; Retail Iconic Legend 142; Edgerunner Open S 1 Regional stamp 016; Edgerunner Open S 1 Finalist 020; Edgerunner Open S 1 Champion 024; Welcome to Night City Rare 002 (beta and retail)",
    "artists": [
     "Pandart Studio",
-    "TOPDOG Entertainment"
+    "TOPDOG Entertainment",
+    "Envar"
    ],
    "path": "cards/Dexter_DeShawn/Off_the_Grid",
    "images": [
@@ -392,6 +459,26 @@
     {
      "file": "eor-champion-024.webp",
      "printing": "Champion 024 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-002.webp",
+     "printing": "Welcome to Night City Rare #002 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #002"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #142"
+    },
+    {
+     "file": "art-preview-promo.jpg",
+     "printing": "Set 1 art preview, promo"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #142"
     }
    ],
    "artstation": [
@@ -420,6 +507,11 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2091194242655739957"
     },
     {
+     "id": "2095980548497752153",
+     "date": "2026-09-04",
+     "url": "https://x.com/Cyberpunk_TCG/status/2095980548497752153"
+    },
+    {
      "id": "2111488415476695263",
      "date": "2026-10-17",
      "url": "https://x.com/Cyberpunk_TCG/status/2111488415476695263"
@@ -433,13 +525,18 @@
    "type": null,
    "rarity": "Art",
    "number": null,
-   "printings": null,
+   "printings": "Starter deck",
    "artists": [
     "Gabriel Rubio",
     "Mooncolony"
    ],
    "path": "cards/Dexter_DeShawn/One_Last_Chance",
-   "images": [],
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, starter deck"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/5WNGNO",
     "https://www.artstation.com/artwork/a0AOO2"
@@ -450,7 +547,13 @@
      "by": "Mooncolony"
     }
    ],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2020180981425074352",
+     "date": "2026-02-07",
+     "url": "https://x.com/Cyberpunk_TCG/status/2020180981425074352"
+    }
+   ]
   },
   {
    "name": "Doc - No Questions Asked",
@@ -515,11 +618,12 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "145",
-   "printings": "Beta Iconic Legend β145; Edgerunner Open S 1 Nova 035; Retail Iconic Legend 145",
+   "printings": "Beta Iconic Legend β145; Edgerunner Open S 1 Nova 035; Retail Iconic Legend 145; Welcome to Night City Rare 036 (beta and retail)",
    "artists": [
     "Pandart Studio",
     "Kuya Jaypi",
-    "Gaowen Fu"
+    "Gaowen Fu",
+    "Łukasz Poller"
    ],
    "path": "cards/Dum_Dum/Maelstrom_Triggerman",
    "images": [
@@ -534,6 +638,14 @@
     {
      "file": "nova-035.webp",
      "printing": "Nova Rare 035 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-036.webp",
+     "printing": "Welcome to Night City Rare #036 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #036"
     }
    ],
    "artstation": [
@@ -571,15 +683,39 @@
    ]
   },
   {
+   "name": "El Sombrerón - La Venganza Lenta",
+   "character": "El Sombrerón",
+   "title": "La Venganza Lenta",
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "009",
+   "printings": "Welcome to Night City Rare 009 (beta and retail)",
+   "artists": [
+    "Rafael de Latorre",
+    "Clonerh"
+   ],
+   "path": "cards/El_Sombreron/La_Venganza_Lenta",
+   "images": [
+    {
+     "file": "set1-009.webp",
+     "printing": "Welcome to Night City Rare #009 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "Evelyn Parker - Beautiful Enigma",
    "character": "Evelyn Parker",
    "title": "Beautiful Enigma",
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "156",
-   "printings": "Beta Iconic Legend β156; Edgerunner Open S 1 Nova 049; Retail Iconic Legend 156",
+   "printings": "Beta Iconic Legend β156; Edgerunner Open S 1 Nova 049; Retail Iconic Legend 156; Welcome to Night City Rare 107 (beta and retail)",
    "artists": [
-    "Pandart Studio"
+    "Pandart Studio",
+    "Daniel Valaisis"
    ],
    "path": "cards/Evelyn_Parker/Beautiful_Enigma",
    "images": [
@@ -594,6 +730,14 @@
     {
      "file": "nova-049.webp",
      "printing": "Nova Rare 049 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-107.webp",
+     "printing": "Welcome to Night City Rare #107 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #107"
     }
    ],
    "artstation": [],
@@ -625,6 +769,28 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2101703033881035132"
     }
    ]
+  },
+  {
+   "name": "Evelyn Parker - Scheming Siren",
+   "character": "Evelyn Parker",
+   "title": "Scheming Siren",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "113",
+   "printings": "Welcome to Night City Uncommon 113 (beta and retail)",
+   "artists": [
+    "Olgierd Ciszak"
+   ],
+   "path": "cards/Evelyn_Parker/Scheming_Siren",
+   "images": [
+    {
+     "file": "set1-113.webp",
+     "printing": "Welcome to Night City Uncommon #113 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "Falco - Hang On Tight!",
@@ -717,10 +883,11 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "150",
-   "printings": "Beta Iconic Legend β150; Edgerunner Open S 1 Nova 042; Retail Iconic Legend 150",
+   "printings": "Beta Iconic Legend β150; Edgerunner Open S 1 Nova 042; Retail Iconic Legend 150; Welcome to Night City Rare 071 (beta and retail)",
    "artists": [
     "Pandart Studio",
-    "Gaowen Fu"
+    "Gaowen Fu",
+    "Daniel Valaisis"
    ],
    "path": "cards/Goro_Takemura/Vengeful_Bodyguard",
    "images": [
@@ -735,6 +902,14 @@
     {
      "file": "nova-042.webp",
      "printing": "Nova Rare 042 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-071.webp",
+     "printing": "Welcome to Night City Rare #071 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #071"
     }
    ],
    "artstation": [
@@ -813,9 +988,10 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "151",
-   "printings": "Beta Iconic Legend β151; Edgerunner Open S 1 Nova 043; Retail Iconic Legend 151",
+   "printings": "Beta Iconic Legend β151; Edgerunner Open S 1 Nova 043; Retail Iconic Legend 151; Welcome to Night City Rare 072 (beta and retail)",
    "artists": [
-    "Pandart Studio"
+    "Pandart Studio",
+    "Daniel Valaisis"
    ],
    "path": "cards/Hanako_Arasaka/Daughter_of_the_Emperor",
    "images": [
@@ -830,6 +1006,22 @@
     {
      "file": "nova-043.webp",
      "printing": "Nova Rare 043 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-072.webp",
+     "printing": "Welcome to Night City Rare #072 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #072"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #151"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #151"
     }
    ],
    "artstation": [],
@@ -869,10 +1061,11 @@
    "type": "Unit",
    "rarity": "Iconic Other",
    "number": "162",
-   "printings": "Beta Iconic Other β162; Retail Iconic Other 162",
+   "printings": "Beta Iconic Other β162; Retail Iconic Other 162; Welcome to Night City Rare 046 (beta and retail)",
    "artists": [
     "Dardo Studios",
-    "Akram"
+    "Akram",
+    "Daniel Valaisis"
    ],
    "path": "cards/Hanako_Arasaka/In_a_Gilded_Cage",
    "images": [
@@ -883,6 +1076,14 @@
     {
      "file": "retail-162.webp",
      "printing": "Retail Iconic #162"
+    },
+    {
+     "file": "set1-046.webp",
+     "printing": "Welcome to Night City Rare #046 (beta and retail)"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #162"
     }
    ],
    "artstation": [],
@@ -912,9 +1113,10 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "152",
-   "printings": "Beta Iconic Legend β152; Edgerunner Open S 1 Nova 044; Retail Iconic Legend 152",
+   "printings": "Beta Iconic Legend β152; Edgerunner Open S 1 Nova 044; Retail Iconic Legend 152; Welcome to Night City Rare 073 (beta and retail)",
    "artists": [
-    "Pandart Studio"
+    "Pandart Studio",
+    "Daniel Valaisis"
    ],
    "path": "cards/Jackie_Welles/Mamas_Favorite",
    "images": [
@@ -929,6 +1131,10 @@
     {
      "file": "nova-044.webp",
      "printing": "Nova Rare 044 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-073.webp",
+     "printing": "Welcome to Night City Rare #073 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -992,7 +1198,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 004; Night City Brawl S 1 Brawl Champ 022",
+   "printings": "Night City Brawl S 1 Nova 004; Night City Brawl S 1 Brawl Champ 022; Welcome to Night City Epic 048 (beta and retail)",
    "artists": [
     "Ilya Kuvshinov"
    ],
@@ -1005,6 +1211,10 @@
     {
      "file": "champ-brawl-022.webp",
      "printing": "Brawl Champ 022 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-048.webp",
+     "printing": "Welcome to Night City Epic #048 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -1018,10 +1228,11 @@
    "type": "Unit",
    "rarity": "Iconic Other",
    "number": "159",
-   "printings": "Beta Iconic Other β159; Retail Iconic Other 159",
+   "printings": "Beta Iconic Other β159; Retail Iconic Other 159; Welcome to Night City Epic 011 (beta and retail)",
    "artists": [
     "Dardo Studios",
-    "Atomhawk"
+    "Atomhawk",
+    "Łukasz Poller"
    ],
    "path": "cards/Johnny_Silverhand/Never_Stop_Fighting",
    "images": [
@@ -1032,6 +1243,22 @@
     {
      "file": "retail-159.webp",
      "printing": "Retail Iconic #159"
+    },
+    {
+     "file": "set1-011.webp",
+     "printing": "Welcome to Night City Epic #011 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #011"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #159"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #159"
     }
    ],
    "artstation": [
@@ -1068,7 +1295,7 @@
    "type": "Legend",
    "rarity": "Iconic Secret",
    "number": "168",
-   "printings": "Beta Iconic Secret β168; Retail Iconic Secret 168; Beta Secret β003; Retail Secret 003",
+   "printings": "Beta Iconic Secret β168; Retail Iconic Secret 168; Welcome to Night City Secret 003 (beta and retail)",
    "artists": [
     "Divebound",
     "Daniel Valaisis"
@@ -1084,12 +1311,12 @@
      "printing": "Retail Iconic #168"
     },
     {
-     "file": "beta-secret-003.webp",
-     "printing": "Beta Secret #003"
+     "file": "set1-003.webp",
+     "printing": "Welcome to Night City Secret #003 (beta and retail)"
     },
     {
-     "file": "retail-secret-003.webp",
-     "printing": "Retail Secret #003"
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #003"
     }
    ],
    "artstation": [
@@ -1126,7 +1353,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "157",
-   "printings": "Beta Iconic Legend β157; Edgerunner Open S 1 Nova 015; Retail Iconic Legend 157; Edgerunner Open S 1 Regional stamp 019; Edgerunner Open S 1 Finalist 023; Edgerunner Open S 1 Champion 027",
+   "printings": "Beta Iconic Legend β157; Edgerunner Open S 1 Nova 015; Retail Iconic Legend 157; Edgerunner Open S 1 Regional stamp 019; Edgerunner Open S 1 Finalist 023; Edgerunner Open S 1 Champion 027; Welcome to Night City Epic 108 (beta and retail)",
    "artists": [
     "Pandart Studio",
     "Envar",
@@ -1157,17 +1384,24 @@
     {
      "file": "eor-champion-027.webp",
      "printing": "Champion 027 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-108.webp",
+     "printing": "Welcome to Night City Epic #108 (beta and retail)"
+    },
+    {
+     "file": "art-preview-promo.jpg",
+     "printing": "Set 1 art preview, promo"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #157"
     }
    ],
    "artstation": [
     "https://www.artstation.com/artwork/x3G5OY"
    ],
-   "link_only_art": [
-    {
-     "what": "Regular printing art",
-     "by": "Gautier Viller"
-    }
-   ],
+   "link_only_art": [],
    "reveals": [
     {
      "id": "2021630638747517219",
@@ -1185,6 +1419,11 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2081047352178020567"
     },
     {
+     "id": "2095980548497752153",
+     "date": "2026-09-04",
+     "url": "https://x.com/Cyberpunk_TCG/status/2095980548497752153"
+    },
+    {
      "id": "2103590771404210338",
      "date": "2026-09-25",
      "url": "https://x.com/Cyberpunk_TCG/status/2103590771404210338"
@@ -1198,7 +1437,7 @@
    "type": "Unit",
    "rarity": "Iconic Secret",
    "number": "171",
-   "printings": "Beta Iconic Secret β171; Retail Iconic Secret 171; Beta Secret β116; Retail Secret 116",
+   "printings": "Beta Iconic Secret β171; Retail Iconic Secret 171; Welcome to Night City Secret 116 (beta and retail)",
    "artists": [
     "Divebound",
     "Ilya Kuvshinov"
@@ -1214,12 +1453,12 @@
      "printing": "Retail Iconic #171"
     },
     {
-     "file": "beta-secret-116.webp",
-     "printing": "Beta Secret #116"
+     "file": "set1-116.webp",
+     "printing": "Welcome to Night City Secret #116 (beta and retail)"
     },
     {
-     "file": "retail-secret-116.webp",
-     "printing": "Retail Secret #116"
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #116"
     }
    ],
    "artstation": [
@@ -1236,6 +1475,11 @@
      "id": "2017282132096241843",
      "date": "2026-01-30",
      "url": "https://x.com/Cyberpunk_TCG/status/2017282132096241843"
+    },
+    {
+     "id": "2021630638747517219",
+     "date": "2026-02-11",
+     "url": "https://x.com/Cyberpunk_TCG/status/2021630638747517219"
     }
    ]
   },
@@ -1246,10 +1490,11 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "146",
-   "printings": "Beta Iconic Legend β146; Edgerunner Open S 1 Nova 036; Retail Iconic Legend 146",
+   "printings": "Beta Iconic Legend β146; Edgerunner Open S 1 Nova 036; Retail Iconic Legend 146; Welcome to Night City Rare 037 (beta and retail)",
    "artists": [
     "Pandart Studio",
-    "Jacob Schade"
+    "Jacob Schade",
+    "Daniel Valaisis"
    ],
    "path": "cards/Kerry_Eurodyne/Axe_Attitude_Audience",
    "images": [
@@ -1264,6 +1509,22 @@
     {
      "file": "nova-036.webp",
      "printing": "Nova Rare 036 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-037.webp",
+     "printing": "Welcome to Night City Rare #037 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #037"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #146"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #146"
     }
    ],
    "artstation": [
@@ -1310,7 +1571,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 001; Night City Brawl S 1 Brawl Champ 019",
+   "printings": "Night City Brawl S 1 Nova 001; Night City Brawl S 1 Brawl Champ 019; Welcome to Night City Uncommon 012 (beta and retail)",
    "artists": [
     "Bogna Gawrońska"
    ],
@@ -1323,6 +1584,10 @@
     {
      "file": "champ-brawl-019.webp",
      "printing": "Brawl Champ 019 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-012.webp",
+     "printing": "Welcome to Night City Uncommon #012 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -1332,6 +1597,70 @@
      "id": "2030690136610963466",
      "date": "2026-03-08",
      "url": "https://x.com/Cyberpunk_TCG/status/2030690136610963466"
+    }
+   ]
+  },
+  {
+   "name": "La Llorona - Ghost of the Past",
+   "character": "La Llorona",
+   "title": "Ghost of the Past",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "013",
+   "printings": "Welcome to Night City Uncommon 013 (beta and retail)",
+   "artists": [
+    "Jesus Hervás"
+   ],
+   "path": "cards/La_Llorona/Ghost_of_the_Past",
+   "images": [
+    {
+     "file": "set1-013.webp",
+     "printing": "Welcome to Night City Uncommon #013 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #013"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2025254376793583731",
+     "date": "2026-02-21",
+     "url": "https://x.com/Cyberpunk_TCG/status/2025254376793583731"
+    }
+   ]
+  },
+  {
+   "name": "Lizzy Wizzy - Delicate Weapon",
+   "character": "Lizzy Wizzy",
+   "title": "Delicate Weapon",
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "117",
+   "printings": "Welcome to Night City Rare 117 (beta and retail)",
+   "artists": [
+    "CD Projekt Red"
+   ],
+   "path": "cards/Lizzy_Wizzy/Delicate_Weapon",
+   "images": [
+    {
+     "file": "set1-117.webp",
+     "printing": "Welcome to Night City Rare #117 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #117"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2034299162565468432",
+     "date": "2026-03-18",
+     "url": "https://x.com/Cyberpunk_TCG/status/2034299162565468432"
     }
    ]
   },
@@ -1397,7 +1726,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 015; Night City Brawl S 1 Judge 037; Night City Brawl S 1 Brawl Champ 033",
+   "printings": "Night City Brawl S 1 Nova 015; Night City Brawl S 1 Judge 037; Night City Brawl S 1 Brawl Champ 033; Welcome to Night City Uncommon 118 (beta and retail)",
    "artists": [
     "TOPDOG Entertainment"
    ],
@@ -1414,6 +1743,14 @@
     {
      "file": "champ-brawl-033.webp",
      "printing": "Brawl Champ 033 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-118.webp",
+     "printing": "Welcome to Night City Uncommon #118 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #118"
     }
    ],
    "artstation": [
@@ -1462,21 +1799,52 @@
    ]
   },
   {
+   "name": "Meredith Stout - Stone Cold Corpo",
+   "character": "Meredith Stout",
+   "title": "Stone Cold Corpo",
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "014",
+   "printings": "Welcome to Night City Rare 014 (beta and retail)",
+   "artists": [
+    "Daniel Valaisis"
+   ],
+   "path": "cards/Meredith_Stout/Stone_Cold_Corpo",
+   "images": [
+    {
+     "file": "set1-014.webp",
+     "printing": "Welcome to Night City Rare #014 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "Misty Olszewski - Mender of Broken Spirits",
    "character": "Misty Olszewski",
    "title": "Mender of Broken Spirits",
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Set 1 Promos Nova 006",
+   "printings": "Set 1 Promos Nova 006; Welcome to Night City Rare 119 (beta and retail)",
    "artists": [
-    "Bruno Ferreira (Bit Bot)"
+    "Bruno Ferreira (Bit Bot)",
+    "ADIA"
    ],
    "path": "cards/Misty_Olszewski/Mender_of_Broken_Spirits",
    "images": [
     {
      "file": "nova-006.webp",
      "printing": "Nova Rare 006 (Set 1 Promos)"
+    },
+    {
+     "file": "set1-119.webp",
+     "printing": "Welcome to Night City Rare #119 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #119"
     }
    ],
    "artstation": [],
@@ -1501,10 +1869,11 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "147",
-   "printings": "Beta Iconic Legend β147; Edgerunner Open S 1 Nova 014; Retail Iconic Legend 147; Edgerunner Open S 1 Regional stamp 018; Edgerunner Open S 1 Finalist 022; Edgerunner Open S 1 Champion 026",
+   "printings": "Beta Iconic Legend β147; Edgerunner Open S 1 Nova 014; Retail Iconic Legend 147; Edgerunner Open S 1 Regional stamp 018; Edgerunner Open S 1 Finalist 022; Edgerunner Open S 1 Champion 026; Welcome to Night City Rare 038 (beta and retail)",
    "artists": [
     "Pandart Studio",
-    "Envar"
+    "Envar",
+    "Mooncolony"
    ],
    "path": "cards/Muamar_Reyes/El_Capitan",
    "images": [
@@ -1531,6 +1900,26 @@
     {
      "file": "eor-champion-026.webp",
      "printing": "Champion 026 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-038.webp",
+     "printing": "Welcome to Night City Rare #038 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #038"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #147"
+    },
+    {
+     "file": "art-preview-promo.jpg",
+     "printing": "Set 1 art preview, promo"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #147"
     }
    ],
    "artstation": [],
@@ -1545,6 +1934,11 @@
      "id": "2090907001400218030",
      "date": "2026-08-21",
      "url": "https://x.com/Cyberpunk_TCG/status/2090907001400218030"
+    },
+    {
+     "id": "2095980548497752153",
+     "date": "2026-09-04",
+     "url": "https://x.com/Cyberpunk_TCG/status/2095980548497752153"
     },
     {
      "id": "2109026480483164437",
@@ -1582,15 +1976,48 @@
    ]
   },
   {
+   "name": "Nadia - Fighting Through Grief",
+   "character": "Nadia",
+   "title": "Fighting Through Grief",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "083",
+   "printings": "Welcome to Night City Uncommon 083 (beta and retail)",
+   "artists": [
+    "Miguel Valderrama"
+   ],
+   "path": "cards/Nadia/Fighting_Through_Grief",
+   "images": [
+    {
+     "file": "set1-083.webp",
+     "printing": "Welcome to Night City Uncommon #083 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #083"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2036111216150540666",
+     "date": "2026-03-23",
+     "url": "https://x.com/Cyberpunk_TCG/status/2036111216150540666"
+    }
+   ]
+  },
+  {
    "name": "Padre - Man of the Cross",
    "character": "Padre",
    "title": "Man of the Cross",
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "153",
-   "printings": "Beta Iconic Legend β153; Edgerunner Open S 1 Nova 045; Retail Iconic Legend 153",
+   "printings": "Beta Iconic Legend β153; Edgerunner Open S 1 Nova 045; Retail Iconic Legend 153; Welcome to Night City Rare 074 (beta and retail)",
    "artists": [
-    "Pandart Studio"
+    "Pandart Studio",
+    "Mooncolony"
    ],
    "path": "cards/Padre/Man_of_the_Cross",
    "images": [
@@ -1605,6 +2032,18 @@
     {
      "file": "nova-045.webp",
      "printing": "Nova Rare 045 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-074.webp",
+     "printing": "Welcome to Night City Rare #074 (beta and retail)"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #153"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #153"
     }
    ],
    "artstation": [],
@@ -1629,9 +2068,10 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "154",
-   "printings": "Beta Iconic Legend β154; Edgerunner Open S 1 Nova 046; Retail Iconic Legend 154",
+   "printings": "Beta Iconic Legend β154; Edgerunner Open S 1 Nova 046; Retail Iconic Legend 154; Welcome to Night City Epic 075 (beta and retail)",
    "artists": [
-    "Pandart Studio"
+    "Pandart Studio",
+    "Łukasz Poller"
    ],
    "path": "cards/Panam_Palmer/Nomad_Cavalry",
    "images": [
@@ -1646,6 +2086,14 @@
     {
      "file": "nova-046.webp",
      "printing": "Nova Rare 046 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-075.webp",
+     "printing": "Welcome to Night City Epic #075 (beta and retail)"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #154"
     }
    ],
    "artstation": [],
@@ -1675,7 +2123,7 @@
    "type": "Unit",
    "rarity": "Iconic Secret",
    "number": "170",
-   "printings": "Beta Iconic Secret β170; Retail Iconic Secret 170; Beta Secret β085; Retail Secret 085",
+   "printings": "Beta Iconic Secret β170; Retail Iconic Secret 170; Welcome to Night City Secret 085 (beta and retail)",
    "artists": [
     "Divebound",
     "Ilya Kuvshinov"
@@ -1691,12 +2139,12 @@
      "printing": "Retail Iconic #170"
     },
     {
-     "file": "beta-secret-085.webp",
-     "printing": "Beta Secret #085"
+     "file": "set1-085.webp",
+     "printing": "Welcome to Night City Secret #085 (beta and retail)"
     },
     {
-     "file": "retail-secret-085.webp",
-     "printing": "Retail Secret #085"
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #085"
     }
    ],
    "artstation": [
@@ -1720,15 +2168,24 @@
    "name": "Pepe Najarro - Working Doubles",
    "character": "Pepe Najarro",
    "title": "Working Doubles",
-   "type": null,
-   "rarity": "Art",
-   "number": null,
-   "printings": null,
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "086",
+   "printings": "Welcome to Night City Uncommon 086 (beta and retail)",
    "artists": [
     "TOPDOG Entertainment"
    ],
    "path": "cards/Pepe_Najarro/Working_Doubles",
-   "images": [],
+   "images": [
+    {
+     "file": "set1-086.webp",
+     "printing": "Welcome to Night City Uncommon #086 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #086"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/2LB5xY"
    ],
@@ -1738,7 +2195,13 @@
      "by": "TOPDOG"
     }
    ],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2064015235690688960",
+     "date": "2026-06-08",
+     "url": "https://x.com/Cyberpunk_TCG/status/2064015235690688960"
+    }
+   ]
   },
   {
    "name": "Pilar - Big Hands, Bigger Mouth",
@@ -1777,6 +2240,28 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2132196701662245223"
     }
    ]
+  },
+  {
+   "name": "Placide - Voodoo Sentinel",
+   "character": "Placide",
+   "title": "Voodoo Sentinel",
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "123",
+   "printings": "Welcome to Night City Rare 123 (beta and retail)",
+   "artists": [
+    "Mooncolony"
+   ],
+   "path": "cards/Placide/Voodoo_Sentinel",
+   "images": [
+    {
+     "file": "set1-123.webp",
+     "printing": "Welcome to Night City Rare #123 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "Rebecca - Guns and Giggles",
@@ -1863,15 +2348,24 @@
    "name": "Rita Wheeler - No Stupid Questions",
    "character": "Rita Wheeler",
    "title": "No Stupid Questions",
-   "type": null,
-   "rarity": "Art",
-   "number": null,
-   "printings": null,
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "125",
+   "printings": "Welcome to Night City Common 125 (beta and retail)",
    "artists": [
     "TOPDOG Entertainment"
    ],
    "path": "cards/Rita_Wheeler/No_Stupid_Questions",
-   "images": [],
+   "images": [
+    {
+     "file": "set1-125.webp",
+     "printing": "Welcome to Night City Common #125 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #125"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/1LNW1o"
    ],
@@ -1881,7 +2375,13 @@
      "by": "TOPDOG"
     }
    ],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2036836216558043269",
+     "date": "2026-03-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2036836216558043269"
+    }
+   ]
   },
   {
    "name": "River Ward - Detective on the Hunt",
@@ -1890,9 +2390,10 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "148",
-   "printings": "Beta Iconic Legend β148; Edgerunner Open S 1 Nova 038; Retail Iconic Legend 148",
+   "printings": "Beta Iconic Legend β148; Edgerunner Open S 1 Nova 038; Retail Iconic Legend 148; Welcome to Night City Rare 039 (beta and retail)",
    "artists": [
-    "Pandart Studio"
+    "Pandart Studio",
+    "Daniel Valaisis"
    ],
    "path": "cards/River_Ward/Detective_on_the_Hunt",
    "images": [
@@ -1907,6 +2408,18 @@
     {
      "file": "nova-038.webp",
      "printing": "Nova Rare 038 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-039.webp",
+     "printing": "Welcome to Night City Rare #039 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #039"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #148"
     }
    ],
    "artstation": [],
@@ -1969,9 +2482,10 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "149",
-   "printings": "Beta Iconic Legend β149; Edgerunner Open S 1 Nova 039; Retail Iconic Legend 149",
+   "printings": "Beta Iconic Legend β149; Edgerunner Open S 1 Nova 039; Retail Iconic Legend 149; Welcome to Night City Rare 040 (beta and retail)",
    "artists": [
-    "Pandart Studio"
+    "Pandart Studio",
+    "Olgierd Ciszak"
    ],
    "path": "cards/Rogue_Amendiares/Preem_Solo",
    "images": [
@@ -1986,6 +2500,22 @@
     {
      "file": "nova-039.webp",
      "printing": "Nova Rare 039 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-040.webp",
+     "printing": "Welcome to Night City Rare #040 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #040"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #149"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #149"
     }
    ],
    "artstation": [],
@@ -2025,7 +2555,7 @@
    "type": "Unit",
    "rarity": "Iconic Other",
    "number": "166",
-   "printings": "Beta Iconic Other β166; Retail Iconic Other 166",
+   "printings": "Beta Iconic Other β166; Retail Iconic Other 166; Welcome to Night City Epic 126 (beta and retail)",
    "artists": [
     "ADIA",
     "Dardo Studios",
@@ -2040,17 +2570,20 @@
     {
      "file": "retail-166.webp",
      "printing": "Retail Iconic #166"
+    },
+    {
+     "file": "set1-126.webp",
+     "printing": "Welcome to Night City Epic #126 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #126"
     }
    ],
    "artstation": [
     "https://www.artstation.com/artwork/ZlNbDm"
    ],
-   "link_only_art": [
-    {
-     "what": "Regular printing art",
-     "by": "Mooncolony"
-    }
-   ],
+   "link_only_art": [],
    "reveals": [
     {
      "id": "2055318085406457944",
@@ -2076,10 +2609,11 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "143",
-   "printings": "Beta Iconic Legend β143; Edgerunner Open S 1 Nova 032; Retail Iconic Legend 143",
+   "printings": "Beta Iconic Legend β143; Edgerunner Open S 1 Nova 032; Retail Iconic Legend 143; Welcome to Night City Rare 004 (beta and retail)",
    "artists": [
     "Pandart Studio",
-    "Jacob Schade"
+    "Jacob Schade",
+    "Michal Ivan"
    ],
    "path": "cards/Royce/Psycho_on_the_Edge",
    "images": [
@@ -2094,6 +2628,14 @@
     {
      "file": "nova-032.webp",
      "printing": "Nova Rare 032 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-004.webp",
+     "printing": "Welcome to Night City Rare #004 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #004"
     }
    ],
    "artstation": [
@@ -2131,7 +2673,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 001",
+   "printings": "Edgerunner Open S 1 Nova 001; Welcome to Night City Uncommon 016 (beta and retail)",
    "artists": [
     "Mooncolony"
    ],
@@ -2140,6 +2682,14 @@
     {
      "file": "nova-001.webp",
      "printing": "Nova Rare 001 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-016.webp",
+     "printing": "Welcome to Night City Uncommon #016 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #016"
     }
    ],
    "artstation": [
@@ -2201,10 +2751,11 @@
    "type": "Unit",
    "rarity": "Iconic Other",
    "number": "164",
-   "printings": "Beta Iconic Other β164; Retail Iconic Other 164",
+   "printings": "Beta Iconic Other β164; Retail Iconic Other 164; Welcome to Night City Rare 088 (beta and retail)",
    "artists": [
     "Dardo Studios",
-    "Mooncolony"
+    "Mooncolony",
+    "ADIA"
    ],
    "path": "cards/Sandayu_Oda/Hanakos_Guardian",
    "images": [
@@ -2215,6 +2766,18 @@
     {
      "file": "retail-164.webp",
      "printing": "Retail Iconic #164"
+    },
+    {
+     "file": "set1-088.webp",
+     "printing": "Welcome to Night City Rare #088 (beta and retail)"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #164"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #164"
     }
    ],
    "artstation": [],
@@ -2239,7 +2802,7 @@
    "type": "Legend",
    "rarity": "Iconic Secret",
    "number": "169",
-   "printings": "Beta Iconic Secret β169; Retail Iconic Secret 169; Beta Secret β109; Retail Secret 109",
+   "printings": "Beta Iconic Secret β169; Retail Iconic Secret 169; Welcome to Night City Secret 109 (beta and retail)",
    "artists": [
     "Divebound",
     "Łukasz Poller"
@@ -2255,12 +2818,12 @@
      "printing": "Retail Iconic #169"
     },
     {
-     "file": "beta-secret-109.webp",
-     "printing": "Beta Secret #109"
+     "file": "set1-109.webp",
+     "printing": "Welcome to Night City Secret #109 (beta and retail)"
     },
     {
-     "file": "retail-secret-109.webp",
-     "printing": "Retail Secret #109"
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #109"
     }
    ],
    "artstation": [
@@ -2281,17 +2844,104 @@
    ]
   },
   {
+   "name": "Saul Bright - Stormrider",
+   "character": "Saul Bright",
+   "title": "Stormrider",
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "089",
+   "printings": "Welcome to Night City Rare 089 (beta and retail)",
+   "artists": [
+    "Mooncolony"
+   ],
+   "path": "cards/Saul_Bright/Stormrider",
+   "images": [
+    {
+     "file": "set1-089.webp",
+     "printing": "Welcome to Night City Rare #089 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #089"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2057854921311977544",
+     "date": "2026-05-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2057854921311977544"
+    }
+   ]
+  },
+  {
+   "name": "Screw - Lovelorn Fool",
+   "character": "Screw",
+   "title": "Lovelorn Fool",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "018",
+   "printings": "Welcome to Night City Common 018 (beta and retail)",
+   "artists": [
+    "Rion Chow"
+   ],
+   "path": "cards/Screw/Lovelorn_Fool",
+   "images": [
+    {
+     "file": "set1-018.webp",
+     "printing": "Welcome to Night City Common #018 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #018"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2018731576318710072",
+     "date": "2026-02-03",
+     "url": "https://x.com/Cyberpunk_TCG/status/2018731576318710072"
+    }
+   ]
+  },
+  {
+   "name": "T-Bug - Amateur Philosopher",
+   "character": "T-Bug",
+   "title": "Amateur Philosopher",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "055",
+   "printings": "Welcome to Night City Uncommon 055 (beta and retail)",
+   "artists": [
+    "Łukasz Poller"
+   ],
+   "path": "cards/T-Bug/Amateur_Philosopher",
+   "images": [
+    {
+     "file": "set1-055.webp",
+     "printing": "Welcome to Night City Uncommon #055 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "V - Streetkid",
    "character": "V",
    "title": "Streetkid",
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "144",
-   "printings": "Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144; Set 1 Promos Nova 002; Edgerunner Open S 1 Regional stamp 017; Edgerunner Open S 1 Finalist 021; Edgerunner Open S 1 Champion 025",
+   "printings": "Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144; Set 1 Promos Nova 002; Edgerunner Open S 1 Regional stamp 017; Edgerunner Open S 1 Finalist 021; Edgerunner Open S 1 Champion 025; Welcome to Night City Rare 005a (beta and retail); Welcome to Night City Rare 005b (beta and retail)",
    "artists": [
     "Pandart Studio",
     "Envar",
-    "Marta Dettlaff"
+    "Marta Dettlaff",
+    "Olgierd Ciszak"
    ],
    "path": "cards/V/Streetkid",
    "images": [
@@ -2322,11 +2972,36 @@
     {
      "file": "eor-champion-025.webp",
      "printing": "Champion 025 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-005a.webp",
+     "printing": "Welcome to Night City Rare #005a (beta and retail)"
+    },
+    {
+     "file": "set1-005b.webp",
+     "printing": "Welcome to Night City Rare #005b (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #005a"
+    },
+    {
+     "file": "art-preview-promo.jpg",
+     "printing": "Set 1 art preview, promo"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #144"
     }
    ],
    "artstation": [],
    "link_only_art": [],
    "reveals": [
+    {
+     "id": "2020543444981051398",
+     "date": "2026-02-08",
+     "url": "https://x.com/Cyberpunk_TCG/status/2020543444981051398"
+    },
     {
      "id": "2028017496041705658",
      "date": "2026-03-01",
@@ -2361,6 +3036,11 @@
      "id": "2039117045841743957",
      "date": "2026-03-31",
      "url": "https://x.com/Cyberpunk_TCG/status/2039117045841743957"
+    },
+    {
+     "id": "2095980548497752153",
+     "date": "2026-09-04",
+     "url": "https://x.com/Cyberpunk_TCG/status/2095980548497752153"
     },
     {
      "id": "2101341196433895616",
@@ -2414,15 +3094,24 @@
    "name": "V - Roamer of the Badlands",
    "character": "V",
    "title": "Roamer of the Badlands",
-   "type": null,
-   "rarity": "Art",
-   "number": null,
-   "printings": null,
+   "type": "Unit",
+   "rarity": "Epic",
+   "number": "020",
+   "printings": "Welcome to Night City Epic 020 (beta and retail)",
    "artists": [
     "Dardo Studios"
    ],
    "path": "cards/V/Roamer_of_the_Badlands",
-   "images": [],
+   "images": [
+    {
+     "file": "set1-020.webp",
+     "printing": "Welcome to Night City Epic #020 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #020"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/Xa1ZZy"
    ],
@@ -2432,21 +3121,36 @@
      "by": "Dardo Studios"
     }
    ],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2070613320214737213",
+     "date": "2026-06-26",
+     "url": "https://x.com/Cyberpunk_TCG/status/2070613320214737213"
+    }
+   ]
   },
   {
    "name": "Viktor Vektor - Drop Your Illusions",
    "character": "Viktor Vektor",
    "title": "Drop Your Illusions",
-   "type": null,
-   "rarity": "Art",
-   "number": null,
-   "printings": null,
+   "type": "Unit",
+   "rarity": "Epic",
+   "number": "057",
+   "printings": "Welcome to Night City Epic 057 (beta and retail)",
    "artists": [
     "TOPDOG Entertainment"
    ],
    "path": "cards/Viktor_Vektor/Drop_Your_Illusions",
-   "images": [],
+   "images": [
+    {
+     "file": "set1-057.webp",
+     "printing": "Welcome to Night City Epic #057 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #057"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/31EroY"
    ],
@@ -2456,7 +3160,13 @@
      "by": "TOPDOG"
     }
    ],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2060270129846329422",
+     "date": "2026-05-29",
+     "url": "https://x.com/Cyberpunk_TCG/status/2060270129846329422"
+    }
+   ]
   },
   {
    "name": "Viktor Vektor - Sit Down and Relax",
@@ -2498,13 +3208,45 @@
    ]
   },
   {
+   "name": "Viktor Vektor - You Might Feel a Little Pinch",
+   "character": "Viktor Vektor",
+   "title": "You Might Feel a Little Pinch",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "058",
+   "printings": "Welcome to Night City Uncommon 058 (beta and retail)",
+   "artists": [
+    "Łukasz Poller"
+   ],
+   "path": "cards/Viktor_Vektor/You_Might_Feel_a_Little_Pinch",
+   "images": [
+    {
+     "file": "set1-058.webp",
+     "printing": "Welcome to Night City Uncommon #058 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #058"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2044808355013689347",
+     "date": "2026-04-16",
+     "url": "https://x.com/Cyberpunk_TCG/status/2044808355013689347"
+    }
+   ]
+  },
+  {
    "name": "Wakako Okada - Peace and Harmony",
    "character": "Wakako Okada",
    "title": "Peace and Harmony",
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "158",
-   "printings": "Beta Iconic Legend β158; Edgerunner Open S 1 Nova 054; Retail Iconic Legend 158",
+   "printings": "Beta Iconic Legend β158; Edgerunner Open S 1 Nova 054; Retail Iconic Legend 158; Welcome to Night City Rare 110 (beta and retail)",
    "artists": [
     "Pandart Studio",
     "Mooncolony"
@@ -2522,15 +3264,22 @@
     {
      "file": "nova-054.webp",
      "printing": "Nova Rare 054 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-110.webp",
+     "printing": "Welcome to Night City Rare #110 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #110"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #158"
     }
    ],
    "artstation": [],
-   "link_only_art": [
-    {
-     "what": "Regular printing art",
-     "by": "Mooncolony"
-    }
-   ],
+   "link_only_art": [],
    "reveals": [
     {
      "id": "2083296876770599100",
@@ -2577,16 +3326,25 @@
    "name": "Yorinobu Arasaka - Steel Dragon",
    "character": "Yorinobu Arasaka",
    "title": "Steel Dragon",
-   "type": null,
-   "rarity": "Art",
-   "number": null,
-   "printings": null,
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "022",
+   "printings": "Welcome to Night City Rare 022 (beta and retail)",
    "artists": [
     "Mooncolony",
     "Tulio Brito"
    ],
    "path": "cards/Yorinobu_Arasaka/Steel_Dragon",
-   "images": [],
+   "images": [
+    {
+     "file": "set1-022.webp",
+     "printing": "Welcome to Night City Rare #022 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #022"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/Ez3V84",
     "https://www.artstation.com/artwork/1NAJ8X"
@@ -2597,7 +3355,13 @@
      "by": "Mooncolony"
     }
    ],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2039734999889363298",
+     "date": "2026-04-02",
+     "url": "https://x.com/Cyberpunk_TCG/status/2039734999889363298"
+    }
+   ]
   },
   {
    "name": "(Don't Fear) The Reaper",
@@ -2606,7 +3370,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 012; Night City Brawl S 1 Brawl Champ 030",
+   "printings": "Night City Brawl S 1 Nova 012; Night City Brawl S 1 Brawl Champ 030; Welcome to Night City Rare 098 (beta and retail)",
    "artists": [
     "Alex Eckman-Lawn"
    ],
@@ -2619,6 +3383,14 @@
     {
      "file": "champ-brawl-030.webp",
      "printing": "Brawl Champ 030 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-098.webp",
+     "printing": "Welcome to Night City Rare #098 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #098"
     }
    ],
    "artstation": [],
@@ -2637,13 +3409,67 @@
    ]
   },
   {
+   "name": "6th Street Recruits",
+   "character": null,
+   "title": "6th Street Recruits",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "006",
+   "printings": "Welcome to Night City Common 006 (beta and retail)",
+   "artists": [
+    "Daniel Valaisis"
+   ],
+   "path": "cards/6th_Street_Recruits",
+   "images": [
+    {
+     "file": "set1-006.webp",
+     "printing": "Welcome to Night City Common #006 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #006"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2067351848676180061",
+     "date": "2026-06-17",
+     "url": "https://x.com/Cyberpunk_TCG/status/2067351848676180061"
+    }
+   ]
+  },
+  {
+   "name": "Adrenaline Converter",
+   "character": null,
+   "title": "Adrenaline Converter",
+   "type": "Gear",
+   "rarity": "Common",
+   "number": "059",
+   "printings": "Welcome to Night City Common 059 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Adrenaline_Converter",
+   "images": [
+    {
+     "file": "set1-059.webp",
+     "printing": "Welcome to Night City Common #059 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "The Relic - Experimental Biochip",
    "character": null,
    "title": "The Relic - Experimental Biochip",
    "type": "Gear",
    "rarity": "Iconic Other",
    "number": "163",
-   "printings": "Beta Iconic Other β163; Retail Iconic Other 163",
+   "printings": "Beta Iconic Other β163; Retail Iconic Other 163; Welcome to Night City Epic 063 (beta and retail)",
    "artists": [
     "Mooncolony",
     "Łukasz Poller",
@@ -2658,17 +3484,28 @@
     {
      "file": "retail-163.webp",
      "printing": "Retail Iconic #163"
+    },
+    {
+     "file": "set1-063.webp",
+     "printing": "Welcome to Night City Epic #063 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #063"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #163"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #163"
     }
    ],
    "artstation": [
     "https://www.artstation.com/artwork/8vw4Kw"
    ],
-   "link_only_art": [
-    {
-     "what": "Regular printing art",
-     "by": "Dardo Studios"
-    }
-   ],
+   "link_only_art": [],
    "reveals": [
     {
      "id": "2073149993829966207",
@@ -2694,10 +3531,11 @@
    "type": "Gear",
    "rarity": "Iconic Other",
    "number": "165",
-   "printings": "Beta Iconic Other β165; Retail Iconic Other 165",
+   "printings": "Beta Iconic Other β165; Retail Iconic Other 165; Welcome to Night City Epic 093 (beta and retail)",
    "artists": [
     "Michal Ivan",
-    "Dardo Studios"
+    "Dardo Studios",
+    "Mooncolony"
    ],
    "path": "cards/Overwatch/Panams_Gift",
    "images": [
@@ -2708,6 +3546,22 @@
     {
      "file": "retail-165.webp",
      "printing": "Retail Iconic #165"
+    },
+    {
+     "file": "set1-093.webp",
+     "printing": "Welcome to Night City Epic #093 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #093"
+    },
+    {
+     "file": "art-preview-beta-iconic.jpg",
+     "printing": "Set 1 art preview, Beta Iconic #165"
+    },
+    {
+     "file": "art-preview-retail-iconic.jpg",
+     "printing": "Set 1 art preview, Retail Iconic #165"
     }
    ],
    "artstation": [],
@@ -2742,10 +3596,11 @@
    "type": "Program",
    "rarity": "Iconic Other",
    "number": "167",
-   "printings": "Beta Iconic Other β167; Retail Iconic Other 167",
+   "printings": "Beta Iconic Other β167; Retail Iconic Other 167; Welcome to Night City Epic 138 (beta and retail)",
    "artists": [
     "ADIA",
-    "Mooncolony"
+    "Mooncolony",
+    "Dardo Studios"
    ],
    "path": "cards/Towerfall",
    "images": [
@@ -2756,6 +3611,10 @@
     {
      "file": "retail-167.webp",
      "printing": "Retail Iconic #167"
+    },
+    {
+     "file": "set1-138.webp",
+     "printing": "Welcome to Night City Epic #138 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -2780,7 +3639,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 005; Edgerunner Open S 1 Regional stamp 009",
+   "printings": "Edgerunner Open S 1 Nova 005; Edgerunner Open S 1 Regional stamp 009; Welcome to Night City Common 065 (beta and retail)",
    "artists": [
     "Alicja Użarowska"
    ],
@@ -2793,6 +3652,10 @@
     {
      "file": "eor-regional-009.webp",
      "printing": "Regional stamp 009 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-065.webp",
+     "printing": "Welcome to Night City Common #065 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -2802,6 +3665,167 @@
      "id": "2028878247975371140",
      "date": "2026-03-03",
      "url": "https://x.com/Cyberpunk_TCG/status/2028878247975371140"
+    }
+   ]
+  },
+  {
+   "name": "All is Lost",
+   "character": null,
+   "title": "All is Lost",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "027",
+   "printings": "Welcome to Night City Common 027 (beta and retail)",
+   "artists": [
+    "Fabrizio De Tommaso"
+   ],
+   "path": "cards/All_is_Lost",
+   "images": [
+    {
+     "file": "set1-027.webp",
+     "printing": "Welcome to Night City Common #027 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #027"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2044083637440664032",
+     "date": "2026-04-14",
+     "url": "https://x.com/Cyberpunk_TCG/status/2044083637440664032"
+    }
+   ]
+  },
+  {
+   "name": "Animals Wrecker",
+   "character": null,
+   "title": "Animals Wrecker",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "007",
+   "printings": "Welcome to Night City Common 007 (beta and retail)",
+   "artists": [
+    "Michal Ivan"
+   ],
+   "path": "cards/Animals_Wrecker",
+   "images": [
+    {
+     "file": "set1-007.webp",
+     "printing": "Welcome to Night City Common #007 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #007"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2024892280662860034",
+     "date": "2026-02-20",
+     "url": "https://x.com/Cyberpunk_TCG/status/2024892280662860034"
+    }
+   ]
+  },
+  {
+   "name": "Appetite for Destruction",
+   "character": null,
+   "title": "Appetite for Destruction",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "028",
+   "printings": "Welcome to Night City Uncommon 028 (beta and retail)",
+   "artists": [
+    "Miguel Valderrama",
+    "Jason Wordie"
+   ],
+   "path": "cards/Appetite_for_Destruction",
+   "images": [
+    {
+     "file": "set1-028.webp",
+     "printing": "Welcome to Night City Uncommon #028 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #028"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2071625458689380757",
+     "date": "2026-06-29",
+     "url": "https://x.com/Cyberpunk_TCG/status/2071625458689380757"
+    }
+   ]
+  },
+  {
+   "name": "Arasaka Emergency Radioport",
+   "character": null,
+   "title": "Arasaka Emergency Radioport",
+   "type": "Gear",
+   "rarity": "Common",
+   "number": "023",
+   "printings": "Welcome to Night City Common 023 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Arasaka_Emergency_Radioport",
+   "images": [
+    {
+     "file": "set1-023.webp",
+     "printing": "Welcome to Night City Common #023 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #023"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2048069929467887818",
+     "date": "2026-04-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2048069929467887818"
+    }
+   ]
+  },
+  {
+   "name": "Augmented Negotiators",
+   "character": null,
+   "title": "Augmented Negotiators",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "043",
+   "printings": "Welcome to Night City Common 043 (beta and retail)",
+   "artists": [
+    "Bernard Kowalczuk"
+   ],
+   "path": "cards/Augmented_Negotiators",
+   "images": [
+    {
+     "file": "set1-043.webp",
+     "printing": "Welcome to Night City Common #043 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #043"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2036473772102865331",
+     "date": "2026-03-24",
+     "url": "https://x.com/Cyberpunk_TCG/status/2036473772102865331"
     }
    ]
   },
@@ -2834,13 +3858,45 @@
    ]
   },
   {
+   "name": "Bonnie and Clyde",
+   "character": null,
+   "title": "Bonnie and Clyde",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "029",
+   "printings": "Welcome to Night City Uncommon 029 (beta and retail)",
+   "artists": [
+    "Rion Chow"
+   ],
+   "path": "cards/Bonnie_and_Clyde",
+   "images": [
+    {
+     "file": "set1-029.webp",
+     "printing": "Welcome to Night City Uncommon #029 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #029"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2026341838303477772",
+     "date": "2026-02-24",
+     "url": "https://x.com/Cyberpunk_TCG/status/2026341838303477772"
+    }
+   ]
+  },
+  {
    "name": "Bootleg Black Sapphire Show",
    "character": null,
    "title": "Bootleg Black Sapphire Show",
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 007; Night City Brawl S 1 Brawl Champ 025",
+   "printings": "Night City Brawl S 1 Nova 007; Night City Brawl S 1 Brawl Champ 025; Welcome to Night City Uncommon 066 (beta and retail)",
    "artists": [
     "ADIA"
    ],
@@ -2853,6 +3909,14 @@
     {
      "file": "champ-brawl-025.webp",
      "printing": "Brawl Champ 025 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-066.webp",
+     "printing": "Welcome to Night City Uncommon #066 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #066"
     }
    ],
    "artstation": [
@@ -2874,6 +3938,38 @@
      "id": "2065102493466431920",
      "date": "2026-06-11",
      "url": "https://x.com/Cyberpunk_TCG/status/2065102493466431920"
+    }
+   ]
+  },
+  {
+   "name": "Carnage at the Colosseum",
+   "character": null,
+   "title": "Carnage at the Colosseum",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "030",
+   "printings": "Welcome to Night City Common 030 (beta and retail)",
+   "artists": [
+    "Matías Bergara"
+   ],
+   "path": "cards/Carnage_at_the_Colosseum",
+   "images": [
+    {
+     "file": "set1-030.webp",
+     "printing": "Welcome to Night City Common #030 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #030"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2069088694489751635",
+     "date": "2026-06-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2069088694489751635"
     }
    ]
   },
@@ -2902,6 +3998,70 @@
      "id": "2115202346376405088",
      "date": "2026-10-27",
      "url": "https://x.com/Cyberpunk_TCG/status/2115202346376405088"
+    }
+   ]
+  },
+  {
+   "name": "Chrome Fang",
+   "character": null,
+   "title": "Chrome Fang",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "008",
+   "printings": "Welcome to Night City Common 008 (beta and retail)",
+   "artists": [
+    "Bernard Kowalczuk"
+   ],
+   "path": "cards/Chrome_Fang",
+   "images": [
+    {
+     "file": "set1-008.webp",
+     "printing": "Welcome to Night City Common #008 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #008"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2024529869233590573",
+     "date": "2026-02-19",
+     "url": "https://x.com/Cyberpunk_TCG/status/2024529869233590573"
+    }
+   ]
+  },
+  {
+   "name": "Chrome Reverie",
+   "character": null,
+   "title": "Chrome Reverie",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "131",
+   "printings": "Welcome to Night City Common 131 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Chrome_Reverie",
+   "images": [
+    {
+     "file": "set1-131.webp",
+     "printing": "Welcome to Night City Common #131 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #131"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2045895475534909851",
+     "date": "2026-04-19",
+     "url": "https://x.com/Cyberpunk_TCG/status/2045895475534909851"
     }
    ]
   },
@@ -2940,9 +4100,10 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 009; Night City Brawl S 1 Brawl Champ 027",
+   "printings": "Night City Brawl S 1 Nova 009; Night City Brawl S 1 Brawl Champ 027; Welcome to Night City Common 076 (beta and retail)",
    "artists": [
-    "Daniel Valaisis"
+    "Daniel Valaisis",
+    "CD PROJEKT RED"
    ],
    "path": "cards/Corpo_Security",
    "images": [
@@ -2953,6 +4114,32 @@
     {
      "file": "champ-brawl-027.webp",
      "printing": "Brawl Champ 027 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-076.webp",
+     "printing": "Welcome to Night City Common #076 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
+   "name": "Corporate Surveillance",
+   "character": null,
+   "title": "Corporate Surveillance",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "097",
+   "printings": "Welcome to Night City Uncommon 097 (beta and retail)",
+   "artists": [
+    "John Liew"
+   ],
+   "path": "cards/Corporate_Surveillance",
+   "images": [
+    {
+     "file": "set1-097.webp",
+     "printing": "Welcome to Night City Uncommon #097 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -2966,7 +4153,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 008; Night City Brawl S 1 Brawl Champ 026",
+   "printings": "Night City Brawl S 1 Nova 008; Night City Brawl S 1 Brawl Champ 026; Welcome to Night City Uncommon 067 (beta and retail)",
    "artists": [
     "Michal Ivan"
    ],
@@ -2979,6 +4166,10 @@
     {
      "file": "champ-brawl-026.webp",
      "printing": "Brawl Champ 026 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-067.webp",
+     "printing": "Welcome to Night City Uncommon #067 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -2992,15 +4183,38 @@
    ]
   },
   {
+   "name": "Deadman Transmitter",
+   "character": null,
+   "title": "Deadman Transmitter",
+   "type": "Gear",
+   "rarity": "Uncommon",
+   "number": "024",
+   "printings": "Welcome to Night City Uncommon 024 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Deadman_Transmitter",
+   "images": [
+    {
+     "file": "set1-024.webp",
+     "printing": "Welcome to Night City Uncommon #024 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "Delamain Cab",
    "character": null,
    "title": "Delamain Cab",
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 014; Night City Brawl S 1 Brawl Champ 032",
+   "printings": "Night City Brawl S 1 Nova 014; Night City Brawl S 1 Brawl Champ 032; Welcome to Night City Common 112 (beta and retail)",
    "artists": [
-    "Daniel Valaisis"
+    "Daniel Valaisis",
+    "CD PROJEKT RED"
    ],
    "path": "cards/Delamain_Cab",
    "images": [
@@ -3011,11 +4225,47 @@
     {
      "file": "champ-brawl-032.webp",
      "printing": "Brawl Champ 032 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-112.webp",
+     "printing": "Welcome to Night City Common #112 (beta and retail)"
     }
    ],
    "artstation": [],
    "link_only_art": [],
    "reveals": []
+  },
+  {
+   "name": "Detonate",
+   "character": null,
+   "title": "Detonate",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "031",
+   "printings": "Welcome to Night City Common 031 (beta and retail)",
+   "artists": [
+    "Michal Ivan"
+   ],
+   "path": "cards/Detonate",
+   "images": [
+    {
+     "file": "set1-031.webp",
+     "printing": "Welcome to Night City Common #031 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #031"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2084308929769537573",
+     "date": "2026-08-03",
+     "url": "https://x.com/Cyberpunk_TCG/status/2084308929769537573"
+    }
+   ]
   },
   {
    "name": "Disposable Analyst",
@@ -3052,7 +4302,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 016; Night City Brawl S 1 Brawl Champ 034",
+   "printings": "Night City Brawl S 1 Nova 016; Night City Brawl S 1 Brawl Champ 034; Welcome to Night City Rare 128 (beta and retail)",
    "artists": [
     "Ivan Shavrin"
    ],
@@ -3065,6 +4315,10 @@
     {
      "file": "champ-brawl-034.webp",
      "printing": "Brawl Champ 034 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-128.webp",
+     "printing": "Welcome to Night City Rare #128 (beta and retail)"
     }
    ],
    "artstation": [
@@ -3107,6 +4361,28 @@
    ]
   },
   {
+   "name": "Emergency Atlus",
+   "character": null,
+   "title": "Emergency Atlus",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "077",
+   "printings": "Welcome to Night City Common 077 (beta and retail)",
+   "artists": [
+    "Robert Sammelin"
+   ],
+   "path": "cards/Emergency_Atlus",
+   "images": [
+    {
+     "file": "set1-077.webp",
+     "printing": "Welcome to Night City Common #077 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "Fatal Exception",
    "character": null,
    "title": "Fatal Exception",
@@ -3141,7 +4417,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 002",
+   "printings": "Edgerunner Open S 1 Nova 002; Welcome to Night City Common 078 (beta and retail)",
    "artists": [
     "Michal Ivan"
    ],
@@ -3150,6 +4426,14 @@
     {
      "file": "nova-002.webp",
      "printing": "Nova Rare 002 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-078.webp",
+     "printing": "Welcome to Night City Common #078 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #078"
     }
    ],
    "artstation": [],
@@ -3169,7 +4453,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 018; Night City Brawl S 1 Brawl Champ 036",
+   "printings": "Night City Brawl S 1 Nova 018; Night City Brawl S 1 Brawl Champ 036; Welcome to Night City Common 132 (beta and retail)",
    "artists": [
     "DOFRESH"
    ],
@@ -3182,11 +4466,47 @@
     {
      "file": "champ-brawl-036.webp",
      "printing": "Brawl Champ 036 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-132.webp",
+     "printing": "Welcome to Night City Common #132 (beta and retail)"
     }
    ],
    "artstation": [],
    "link_only_art": [],
    "reveals": []
+  },
+  {
+   "name": "Fool on the Hill",
+   "character": null,
+   "title": "Fool on the Hill",
+   "type": "Program",
+   "rarity": "Rare",
+   "number": "099",
+   "printings": "Welcome to Night City Rare 099 (beta and retail)",
+   "artists": [
+    "DOFRESH"
+   ],
+   "path": "cards/Fool_on_the_Hill",
+   "images": [
+    {
+     "file": "set1-099.webp",
+     "printing": "Welcome to Night City Rare #099 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #099"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2049519947051614269",
+     "date": "2026-04-29",
+     "url": "https://x.com/Cyberpunk_TCG/status/2049519947051614269"
+    }
+   ]
   },
   {
    "name": "Found Family",
@@ -3213,6 +4533,38 @@
      "id": "2135089840425222389",
      "date": "2026-12-21",
      "url": "https://x.com/Cyberpunk_TCG/status/2135089840425222389"
+    }
+   ]
+  },
+  {
+   "name": "Gilded Matón",
+   "character": null,
+   "title": "Gilded Matón",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "045",
+   "printings": "Welcome to Night City Common 045 (beta and retail)",
+   "artists": [
+    "Josan Gonzalez (Deathburger)"
+   ],
+   "path": "cards/Gilded_Maton",
+   "images": [
+    {
+     "file": "set1-045.webp",
+     "printing": "Welcome to Night City Common #045 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #045"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2041547617130184787",
+     "date": "2026-04-07",
+     "url": "https://x.com/Cyberpunk_TCG/status/2041547617130184787"
     }
    ]
   },
@@ -3251,7 +4603,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Pre-Release Retail Nova 011",
+   "printings": "Pre-Release Retail Nova 011; Welcome to Night City Common 060 (beta and retail)",
    "artists": [
     "TOPDOG Entertainment"
    ],
@@ -3260,6 +4612,10 @@
     {
      "file": "nova-011.webp",
      "printing": "Nova Rare 011 (Pre-Release Retail)"
+    },
+    {
+     "file": "set1-060.webp",
+     "printing": "Welcome to Night City Common #060 (beta and retail)"
     }
    ],
    "artstation": [
@@ -3276,6 +4632,38 @@
      "id": "2029603124084719760",
      "date": "2026-03-05",
      "url": "https://x.com/Cyberpunk_TCG/status/2029603124084719760"
+    }
+   ]
+  },
+  {
+   "name": "Gunpoint Diplomacy",
+   "character": null,
+   "title": "Gunpoint Diplomacy",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "032",
+   "printings": "Welcome to Night City Uncommon 032 (beta and retail)",
+   "artists": [
+    "Rafael de Latorre"
+   ],
+   "path": "cards/Gunpoint_Diplomacy",
+   "images": [
+    {
+     "file": "set1-032.webp",
+     "printing": "Welcome to Night City Uncommon #032 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #032"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2027066775146311808",
+     "date": "2026-02-26",
+     "url": "https://x.com/Cyberpunk_TCG/status/2027066775146311808"
     }
    ]
   },
@@ -3337,6 +4725,38 @@
      "id": "2134697534408818773",
      "date": "2026-12-20",
      "url": "https://x.com/Cyberpunk_TCG/status/2134697534408818773"
+    }
+   ]
+  },
+  {
+   "name": "Heywood Ripperdoc",
+   "character": null,
+   "title": "Heywood Ripperdoc",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "047",
+   "printings": "Welcome to Night City Uncommon 047 (beta and retail)",
+   "artists": [
+    "Łukasz Poller"
+   ],
+   "path": "cards/Heywood_Ripperdoc",
+   "images": [
+    {
+     "file": "set1-047.webp",
+     "printing": "Welcome to Night City Uncommon #047 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #047"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2044446014963065309",
+     "date": "2026-04-15",
+     "url": "https://x.com/Cyberpunk_TCG/status/2044446014963065309"
     }
    ]
   },
@@ -3403,7 +4823,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 004; Edgerunner Open S 1 Regional stamp 008",
+   "printings": "Edgerunner Open S 1 Nova 004; Edgerunner Open S 1 Regional stamp 008; Welcome to Night City Uncommon 033 (beta and retail)",
    "artists": [
     "Alexander Dudar"
    ],
@@ -3416,6 +4836,10 @@
     {
      "file": "eor-regional-008.webp",
      "printing": "Regional stamp 008 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-033.webp",
+     "printing": "Welcome to Night City Uncommon #033 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -3447,6 +4871,38 @@
      "id": "2126149428658524458",
      "date": "2026-11-27",
      "url": "https://x.com/Cyberpunk_TCG/status/2126149428658524458"
+    }
+   ]
+  },
+  {
+   "name": "Japantown Jonin",
+   "character": null,
+   "title": "Japantown Jonin",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "010",
+   "printings": "Welcome to Night City Common 010 (beta and retail)",
+   "artists": [
+    "Michał Dziekan"
+   ],
+   "path": "cards/Japantown_Jonin",
+   "images": [
+    {
+     "file": "set1-010.webp",
+     "printing": "Welcome to Night City Common #010 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #010"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2025616810800738716",
+     "date": "2026-02-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2025616810800738716"
     }
    ]
   },
@@ -3507,6 +4963,60 @@
    ]
   },
   {
+   "name": "Kiroshi Optics",
+   "character": null,
+   "title": "Kiroshi Optics",
+   "type": "Gear",
+   "rarity": "Common",
+   "number": "061",
+   "printings": "Welcome to Night City Common 061 (beta and retail)",
+   "artists": [
+    "CD Projekt Red"
+   ],
+   "path": "cards/Kiroshi_Optics",
+   "images": [
+    {
+     "file": "set1-061.webp",
+     "printing": "Welcome to Night City Common #061 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
+   "name": "Live with the Aftermath",
+   "character": null,
+   "title": "Live with the Aftermath",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "068",
+   "printings": "Welcome to Night City Common 068 (beta and retail)",
+   "artists": [
+    "DOFRESH"
+   ],
+   "path": "cards/Live_with_the_Aftermath",
+   "images": [
+    {
+     "file": "set1-068.webp",
+     "printing": "Welcome to Night City Common #068 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #068"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2037198657649258573",
+     "date": "2026-03-26",
+     "url": "https://x.com/Cyberpunk_TCG/status/2037198657649258573"
+    }
+   ]
+  },
+  {
    "name": "Lullaby-bye",
    "character": null,
    "title": "Lullaby-bye",
@@ -3535,13 +5045,77 @@
    ]
   },
   {
+   "name": "Maelstrom Goons",
+   "character": null,
+   "title": "Maelstrom Goons",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "049",
+   "printings": "Welcome to Night City Common 049 (beta and retail)",
+   "artists": [
+    "Alexander Dudar"
+   ],
+   "path": "cards/Maelstrom_Goons",
+   "images": [
+    {
+     "file": "set1-049.webp",
+     "printing": "Welcome to Night City Common #049 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #049"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2085033882383003720",
+     "date": "2026-08-05",
+     "url": "https://x.com/Cyberpunk_TCG/status/2085033882383003720"
+    }
+   ]
+  },
+  {
+   "name": "Maelstrom Zealots",
+   "character": null,
+   "title": "Maelstrom Zealots",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "079",
+   "printings": "Welcome to Night City Common 079 (beta and retail)",
+   "artists": [
+    "Michał Dziekan"
+   ],
+   "path": "cards/Maelstrom_Zealots",
+   "images": [
+    {
+     "file": "set1-079.webp",
+     "printing": "Welcome to Night City Common #079 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #079"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2034661660535689615",
+     "date": "2026-03-19",
+     "url": "https://x.com/Cyberpunk_TCG/status/2034661660535689615"
+    }
+   ]
+  },
+  {
    "name": "Mandibular Upgrade",
    "character": null,
    "title": "Mandibular Upgrade",
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 006; Night City Brawl S 1 Brawl Champ 024",
+   "printings": "Night City Brawl S 1 Nova 006; Night City Brawl S 1 Brawl Champ 024; Welcome to Night City Common 062 (beta and retail)",
    "artists": [
     "Lea Leonowicz"
    ],
@@ -3554,6 +5128,10 @@
     {
      "file": "champ-brawl-024.webp",
      "printing": "Brawl Champ 024 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-062.webp",
+     "printing": "Welcome to Night City Common #062 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -3567,7 +5145,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Pre-Release Beta Nova 011",
+   "printings": "Pre-Release Beta Nova 011; Welcome to Night City Common 025 (beta and retail)",
    "artists": [
     "Ricardo Padierne Silvera"
    ],
@@ -3576,11 +5154,79 @@
     {
      "file": "nova-011.webp",
      "printing": "Nova Rare 011 (Pre-Release Beta)"
+    },
+    {
+     "file": "set1-025.webp",
+     "printing": "Welcome to Night City Common #025 (beta and retail)"
     }
    ],
    "artstation": [],
    "link_only_art": [],
    "reveals": []
+  },
+  {
+   "name": "MaxTac AV",
+   "character": null,
+   "title": "MaxTac AV",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "080",
+   "printings": "Welcome to Night City Common 080 (beta and retail)",
+   "artists": [
+    "Olgierd Ciszak"
+   ],
+   "path": "cards/MaxTac_AV",
+   "images": [
+    {
+     "file": "set1-080.webp",
+     "printing": "Welcome to Night City Common #080 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #080"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2054593279656653180",
+     "date": "2026-05-13",
+     "url": "https://x.com/Cyberpunk_TCG/status/2054593279656653180"
+    }
+   ]
+  },
+  {
+   "name": "MaxTac Heavy",
+   "character": null,
+   "title": "MaxTac Heavy",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "081",
+   "printings": "Welcome to Night City Uncommon 081 (beta and retail)",
+   "artists": [
+    "Olgierd Ciszak"
+   ],
+   "path": "cards/MaxTac_Heavy",
+   "images": [
+    {
+     "file": "set1-081.webp",
+     "printing": "Welcome to Night City Uncommon #081 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #081"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2041909055719911893",
+     "date": "2026-04-08",
+     "url": "https://x.com/Cyberpunk_TCG/status/2041909055719911893"
+    }
+   ]
   },
   {
    "name": "MaxTac Squadron",
@@ -3589,7 +5235,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 010; Judge Promos 002; Night City Brawl S 1 Brawl Champ 028",
+   "printings": "Night City Brawl S 1 Nova 010; Judge Promos 002; Night City Brawl S 1 Brawl Champ 028; Welcome to Night City Common 082 (beta and retail)",
    "artists": [
     "Olgierd Ciszak"
    ],
@@ -3606,6 +5252,14 @@
     {
      "file": "champ-brawl-028.webp",
      "printing": "Brawl Champ 028 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-082.webp",
+     "printing": "Welcome to Night City Common #082 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #082"
     }
    ],
    "artstation": [],
@@ -3620,6 +5274,70 @@
      "id": "2084671332193550766",
      "date": "2026-08-04",
      "url": "https://x.com/Cyberpunk_TCG/status/2084671332193550766"
+    }
+   ]
+  },
+  {
+   "name": "MaxTac Suppression Team",
+   "character": null,
+   "title": "MaxTac Suppression Team",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "050",
+   "printings": "Welcome to Night City Common 050 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/MaxTac_Suppression_Team",
+   "images": [
+    {
+     "file": "set1-050.webp",
+     "printing": "Welcome to Night City Common #050 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #050"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2053868721337168037",
+     "date": "2026-05-11",
+     "url": "https://x.com/Cyberpunk_TCG/status/2053868721337168037"
+    }
+   ]
+  },
+  {
+   "name": "Memory Relapse",
+   "character": null,
+   "title": "Memory Relapse",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "100",
+   "printings": "Welcome to Night City Uncommon 100 (beta and retail)",
+   "artists": [
+    "Max Fiumara"
+   ],
+   "path": "cards/Memory_Relapse",
+   "images": [
+    {
+     "file": "set1-100.webp",
+     "printing": "Welcome to Night City Uncommon #100 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #100"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2039372540838035659",
+     "date": "2026-04-01",
+     "url": "https://x.com/Cyberpunk_TCG/status/2039372540838035659"
     }
    ]
   },
@@ -3712,7 +5430,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 017; Night City Brawl S 1 Brawl Champ 035",
+   "printings": "Night City Brawl S 1 Nova 017; Night City Brawl S 1 Brawl Champ 035; Welcome to Night City Uncommon 129 (beta and retail)",
    "artists": [
     "Mooncolony"
    ],
@@ -3725,6 +5443,14 @@
     {
      "file": "champ-brawl-035.webp",
      "printing": "Brawl Champ 035 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-129.webp",
+     "printing": "Welcome to Night City Uncommon #129 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #129"
     }
    ],
    "artstation": [],
@@ -3738,13 +5464,141 @@
    ]
   },
   {
+   "name": "Octant",
+   "character": null,
+   "title": "Octant",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "015",
+   "printings": "Welcome to Night City Common 015 (beta and retail)",
+   "artists": [
+    "CD Projekt Red"
+   ],
+   "path": "cards/Octant",
+   "images": [
+    {
+     "file": "set1-015.webp",
+     "printing": "Welcome to Night City Common #015 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #015"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2069812954925551740",
+     "date": "2026-06-24",
+     "url": "https://x.com/Cyberpunk_TCG/status/2069812954925551740"
+    }
+   ]
+  },
+  {
+   "name": "Offduty Malfini",
+   "character": null,
+   "title": "Offduty Malfini",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "051",
+   "printings": "Welcome to Night City Common 051 (beta and retail)",
+   "artists": [
+    "Bernard Kowalczuk"
+   ],
+   "path": "cards/Offduty_Malfini",
+   "images": [
+    {
+     "file": "set1-051.webp",
+     "printing": "Welcome to Night City Common #051 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #051"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2046258099753750986",
+     "date": "2026-04-20",
+     "url": "https://x.com/Cyberpunk_TCG/status/2046258099753750986"
+    }
+   ]
+  },
+  {
+   "name": "Over the Edge",
+   "character": null,
+   "title": "Over the Edge",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "034",
+   "printings": "Welcome to Night City Common 034 (beta and retail)",
+   "artists": [
+    "Roberto Ricci"
+   ],
+   "path": "cards/Over_the_Edge",
+   "images": [
+    {
+     "file": "set1-034.webp",
+     "printing": "Welcome to Night City Common #034 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #034"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2047345336360878116",
+     "date": "2026-04-23",
+     "url": "https://x.com/Cyberpunk_TCG/status/2047345336360878116"
+    }
+   ]
+  },
+  {
+   "name": "Pacifica Netrunner",
+   "character": null,
+   "title": "Pacifica Netrunner",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "084",
+   "printings": "Welcome to Night City Common 084 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Pacifica_Netrunner",
+   "images": [
+    {
+     "file": "set1-084.webp",
+     "printing": "Welcome to Night City Common #084 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #084"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2049157474414932248",
+     "date": "2026-04-28",
+     "url": "https://x.com/Cyberpunk_TCG/status/2049157474414932248"
+    }
+   ]
+  },
+  {
    "name": "Peace Offering",
    "character": null,
    "title": "Peace Offering",
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 006; Edgerunner Open S 1 Regional stamp 010",
+   "printings": "Edgerunner Open S 1 Nova 006; Edgerunner Open S 1 Regional stamp 010; Welcome to Night City Common 101 (beta and retail)",
    "artists": [
     "Mattia De Iulis"
    ],
@@ -3757,6 +5611,10 @@
     {
      "file": "eor-regional-010.webp",
      "printing": "Regional stamp 010 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-101.webp",
+     "printing": "Welcome to Night City Common #101 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -3826,7 +5684,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 003",
+   "printings": "Edgerunner Open S 1 Nova 003; Welcome to Night City Common 087 (beta and retail)",
    "artists": [
     "Michal Ivan"
    ],
@@ -3835,6 +5693,10 @@
     {
      "file": "nova-003.webp",
      "printing": "Nova Rare 003 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-087.webp",
+     "printing": "Welcome to Night City Common #087 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -3844,6 +5706,38 @@
      "id": "2031052638674952550",
      "date": "2026-03-09",
      "url": "https://x.com/Cyberpunk_TCG/status/2031052638674952550"
+    }
+   ]
+  },
+  {
+   "name": "Rockn' Rockerboy",
+   "character": null,
+   "title": "Rockn' Rockerboy",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "052",
+   "printings": "Welcome to Night City Common 052 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Rockn_Rockerboy",
+   "images": [
+    {
+     "file": "set1-052.webp",
+     "printing": "Welcome to Night City Common #052 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #052"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2049882333587665157",
+     "date": "2026-04-30",
+     "url": "https://x.com/Cyberpunk_TCG/status/2049882333587665157"
     }
    ]
   },
@@ -3876,15 +5770,70 @@
    ]
   },
   {
+   "name": "Ruthless Lowlife",
+   "character": null,
+   "title": "Ruthless Lowlife",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "017",
+   "printings": "Welcome to Night City Common 017 (beta and retail)",
+   "artists": [
+    "Jeffrey Alan Love"
+   ],
+   "path": "cards/Ruthless_Lowlife",
+   "images": [
+    {
+     "file": "set1-017.webp",
+     "printing": "Welcome to Night City Common #017 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
+   "name": "Safety Override",
+   "character": null,
+   "title": "Safety Override",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "069",
+   "printings": "Welcome to Night City Common 069 (beta and retail)",
+   "artists": [
+    "Miguel Valderrama"
+   ],
+   "path": "cards/Safety_Override",
+   "images": [
+    {
+     "file": "set1-069.webp",
+     "printing": "Welcome to Night City Common #069 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #069"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2038648053540823263",
+     "date": "2026-03-30",
+     "url": "https://x.com/Cyberpunk_TCG/status/2038648053540823263"
+    }
+   ]
+  },
+  {
    "name": "Sandevistan",
    "character": null,
    "title": "Sandevistan",
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Showdown S1 Nova 001; Night City Showdown S1 Judge 005",
+   "printings": "Night City Showdown S1 Nova 001; Night City Showdown S1 Judge 005; Welcome to Night City Uncommon 095 (beta and retail)",
    "artists": [
-    "Envar"
+    "Envar",
+    "CD Projekt Red"
    ],
    "path": "cards/Sandevistan",
    "images": [
@@ -3895,6 +5844,14 @@
     {
      "file": "judge-showdown-005.webp",
      "printing": "Judge Promo 005 (Night City Showdown S1)"
+    },
+    {
+     "file": "set1-095.webp",
+     "printing": "Welcome to Night City Uncommon #095 (beta and retail)"
+    },
+    {
+     "file": "art-preview-promo.jpg",
+     "printing": "Set 1 art preview, promo"
     }
    ],
    "artstation": [],
@@ -3942,7 +5899,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 003; Night City Brawl S 1 Brawl Champ 021",
+   "printings": "Night City Brawl S 1 Nova 003; Night City Brawl S 1 Brawl Champ 021; Welcome to Night City Uncommon 026 (beta and retail)",
    "artists": [
     "Ivan Shavrin"
    ],
@@ -3955,6 +5912,10 @@
     {
      "file": "champ-brawl-021.webp",
      "printing": "Brawl Champ 021 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-026.webp",
+     "printing": "Welcome to Night City Uncommon #026 (beta and retail)"
     }
    ],
    "artstation": [
@@ -3975,7 +5936,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 005; Judge Promos 001; Night City Brawl S 1 Brawl Champ 023",
+   "printings": "Night City Brawl S 1 Nova 005; Judge Promos 001; Night City Brawl S 1 Brawl Champ 023; Welcome to Night City Common 053 (beta and retail)",
    "artists": [
     "Luca Claretti"
    ],
@@ -3992,6 +5953,10 @@
     {
      "file": "champ-brawl-023.webp",
      "printing": "Brawl Champ 023 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-053.webp",
+     "printing": "Welcome to Night City Common #053 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -4027,6 +5992,38 @@
    ]
   },
   {
+   "name": "Shattered Memories",
+   "character": null,
+   "title": "Shattered Memories",
+   "type": "Program",
+   "rarity": "Rare",
+   "number": "035",
+   "printings": "Welcome to Night City Rare 035 (beta and retail)",
+   "artists": [
+    "Max Fiumara"
+   ],
+   "path": "cards/Shattered_Memories",
+   "images": [
+    {
+     "file": "set1-035.webp",
+     "printing": "Welcome to Night City Rare #035 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #035"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2024167265306910888",
+     "date": "2026-02-18",
+     "url": "https://x.com/Cyberpunk_TCG/status/2024167265306910888"
+    }
+   ]
+  },
+  {
    "name": "Shingen",
    "character": null,
    "title": "Shingen",
@@ -4055,6 +6052,92 @@
    ]
   },
   {
+   "name": "Sketchy Ripper",
+   "character": null,
+   "title": "Sketchy Ripper",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "054",
+   "printings": "Welcome to Night City Common 054 (beta and retail)",
+   "artists": [
+    "Michał Dziekan"
+   ],
+   "path": "cards/Sketchy_Ripper",
+   "images": [
+    {
+     "file": "set1-054.webp",
+     "printing": "Welcome to Night City Common #054 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #054"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2035386318830686616",
+     "date": "2026-03-21",
+     "url": "https://x.com/Cyberpunk_TCG/status/2035386318830686616"
+    }
+   ]
+  },
+  {
+   "name": "Swordwise Huscle",
+   "character": null,
+   "title": "Swordwise Huscle",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "019",
+   "printings": "Welcome to Night City Common 019 (beta and retail)",
+   "artists": [
+    "Olgierd Ciszak"
+   ],
+   "path": "cards/Swordwise_Huscle",
+   "images": [
+    {
+     "file": "set1-019.webp",
+     "printing": "Welcome to Night City Common #019 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
+   "name": "The Heist",
+   "character": null,
+   "title": "The Heist",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "070",
+   "printings": "Welcome to Night City Uncommon 070 (beta and retail)",
+   "artists": [
+    "Dilara Özden"
+   ],
+   "path": "cards/The_Heist",
+   "images": [
+    {
+     "file": "set1-070.webp",
+     "printing": "Welcome to Night City Uncommon #070 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #070"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2072350185930338309",
+     "date": "2026-07-01",
+     "url": "https://x.com/Cyberpunk_TCG/status/2072350185930338309"
+    }
+   ]
+  },
+  {
    "name": "Thickskulls",
    "character": null,
    "title": "Thickskulls",
@@ -4079,6 +6162,38 @@
      "id": "2124624429879644390",
      "date": "2026-11-22",
      "url": "https://x.com/Cyberpunk_TCG/status/2124624429879644390"
+    }
+   ]
+  },
+  {
+   "name": "Trauma Team Operatives",
+   "character": null,
+   "title": "Trauma Team Operatives",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "056",
+   "printings": "Welcome to Night City Common 056 (beta and retail)",
+   "artists": [
+    "Michal Ivan"
+   ],
+   "path": "cards/Trauma_Team_Operatives",
+   "images": [
+    {
+     "file": "set1-056.webp",
+     "printing": "Welcome to Night City Common #056 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #056"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2039010514160767295",
+     "date": "2026-03-31",
+     "url": "https://x.com/Cyberpunk_TCG/status/2039010514160767295"
     }
    ]
   },
@@ -4117,7 +6232,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 007; Edgerunner Open S 1 Regional stamp 011",
+   "printings": "Edgerunner Open S 1 Nova 007; Edgerunner Open S 1 Regional stamp 011; Welcome to Night City Common 139 (beta and retail)",
    "artists": [
     "Jesús Hervás"
    ],
@@ -4130,6 +6245,14 @@
     {
      "file": "eor-regional-011.webp",
      "printing": "Regional stamp 011 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "set1-139.webp",
+     "printing": "Welcome to Night City Common #139 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #139"
     }
    ],
    "artstation": [],
@@ -4148,13 +6271,109 @@
    ]
   },
   {
+   "name": "Tyger's Whisper",
+   "character": null,
+   "title": "Tyger's Whisper",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "090",
+   "printings": "Welcome to Night City Common 090 (beta and retail)",
+   "artists": [
+    "Bernard Kowalczuk"
+   ],
+   "path": "cards/Tygers_Whisper",
+   "images": [
+    {
+     "file": "set1-090.webp",
+     "printing": "Welcome to Night City Common #090 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #090"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2066551874245767238",
+     "date": "2026-06-15",
+     "url": "https://x.com/Cyberpunk_TCG/status/2066551874245767238"
+    }
+   ]
+  },
+  {
+   "name": "Valentino Guerrera",
+   "character": null,
+   "title": "Valentino Guerrera",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "021",
+   "printings": "Welcome to Night City Common 021 (beta and retail)",
+   "artists": [
+    "Michał Dziekan"
+   ],
+   "path": "cards/Valentino_Guerrera",
+   "images": [
+    {
+     "file": "set1-021.webp",
+     "printing": "Welcome to Night City Common #021 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #021"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2038285432107004355",
+     "date": "2026-03-29",
+     "url": "https://x.com/Cyberpunk_TCG/status/2038285432107004355"
+    }
+   ]
+  },
+  {
+   "name": "Valentino Street Racer",
+   "character": null,
+   "title": "Valentino Street Racer",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "091",
+   "printings": "Welcome to Night City Common 091 (beta and retail)",
+   "artists": [
+    "Michał Dziekan"
+   ],
+   "path": "cards/Valentino_Street_Racer",
+   "images": [
+    {
+     "file": "set1-091.webp",
+     "printing": "Welcome to Night City Common #091 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #091"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2042271465517588637",
+     "date": "2026-04-09",
+     "url": "https://x.com/Cyberpunk_TCG/status/2042271465517588637"
+    }
+   ]
+  },
+  {
    "name": "We Gotta Live Together",
    "character": null,
    "title": "We Gotta Live Together",
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 013; Night City Brawl S 1 Brawl Champ 031",
+   "printings": "Night City Brawl S 1 Nova 013; Night City Brawl S 1 Brawl Champ 031; Welcome to Night City Uncommon 104 (beta and retail)",
    "artists": [
     "Olgierd Ciszak"
    ],
@@ -4167,6 +6386,14 @@
     {
      "file": "champ-brawl-031.webp",
      "printing": "Brawl Champ 031 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-104.webp",
+     "printing": "Welcome to Night City Uncommon #104 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #104"
     }
    ],
    "artstation": [],
@@ -4247,7 +6474,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 011; Night City Brawl S 1 Brawl Champ 029",
+   "printings": "Night City Brawl S 1 Nova 011; Night City Brawl S 1 Brawl Champ 029; Welcome to Night City Uncommon 092 (beta and retail)",
    "artists": [
     "Daniel Valaisis"
    ],
@@ -4260,6 +6487,14 @@
     {
      "file": "champ-brawl-029.webp",
      "printing": "Brawl Champ 029 (Night City Brawl S 1)"
+    },
+    {
+     "file": "set1-092.webp",
+     "printing": "Welcome to Night City Uncommon #092 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #092"
     }
    ],
    "artstation": [],
@@ -4269,6 +6504,38 @@
      "id": "2062203347495477663",
      "date": "2026-06-03",
      "url": "https://x.com/Cyberpunk_TCG/status/2062203347495477663"
+    }
+   ]
+  },
+  {
+   "name": "Zetatech Faceplate",
+   "character": null,
+   "title": "Zetatech Faceplate",
+   "type": "Gear",
+   "rarity": "Uncommon",
+   "number": "064",
+   "printings": "Welcome to Night City Uncommon 064 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Zetatech_Faceplate",
+   "images": [
+    {
+     "file": "set1-064.webp",
+     "printing": "Welcome to Night City Uncommon #064 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #064"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2051331596658033047",
+     "date": "2026-05-04",
+     "url": "https://x.com/Cyberpunk_TCG/status/2051331596658033047"
     }
    ]
   },
@@ -4305,17 +6572,26 @@
    "character": null,
    "title": "Delamain Rideshare AI",
    "type": "Unit",
-   "rarity": "Other",
-   "number": null,
-   "printings": "Judge Promos 003",
+   "rarity": "Uncommon",
+   "number": "111",
+   "printings": "Judge Promos 003; Welcome to Night City Uncommon 111 (beta and retail)",
    "artists": [
-    "Lukasz Wiktorzak"
+    "Lukasz Wiktorzak",
+    "Łukasz Wiktorzak"
    ],
    "path": "cards/Delamain_Rideshare_AI",
    "images": [
     {
      "file": "judge-003.webp",
      "printing": "Judge Promo 003 (Judge Promos)"
+    },
+    {
+     "file": "set1-111.webp",
+     "printing": "Welcome to Night City Uncommon #111 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #111"
     }
    ],
    "artstation": [
@@ -4327,6 +6603,303 @@
      "by": "Lukasz Wiktorzak"
     }
    ],
+   "reveals": [
+    {
+     "id": "2079960392189497748",
+     "date": "2026-07-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2079960392189497748"
+    }
+   ]
+  },
+  {
+   "name": "Hacked Corpo",
+   "character": null,
+   "title": "Hacked Corpo",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "114",
+   "printings": "Welcome to Night City Common 114 (beta and retail)",
+   "artists": [
+    "Luke Poller"
+   ],
+   "path": "cards/Hacked_Corpo",
+   "images": [
+    {
+     "file": "set1-114.webp",
+     "printing": "Welcome to Night City Common #114 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
+   "name": "Jacked-In Voodoo Boy",
+   "character": null,
+   "title": "Jacked-In Voodoo Boy",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "115",
+   "printings": "Welcome to Night City Common 115 (beta and retail)",
+   "artists": [
+    "Josan Gonzalez (Deathburger)"
+   ],
+   "path": "cards/Jacked-In_Voodoo_Boy",
+   "images": [
+    {
+     "file": "set1-115.webp",
+     "printing": "Welcome to Night City Common #115 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #115"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2041188578877665767",
+     "date": "2026-04-06",
+     "url": "https://x.com/Cyberpunk_TCG/status/2041188578877665767"
+    }
+   ]
+  },
+  {
+   "name": "Les Élémens",
+   "character": null,
+   "title": "Les Élémens",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "133",
+   "printings": "Welcome to Night City Uncommon 133 (beta and retail)",
+   "artists": [
+    "Bernard Kowalczuk"
+   ],
+   "path": "cards/Les_Elemens",
+   "images": [
+    {
+     "file": "set1-133.webp",
+     "printing": "Welcome to Night City Uncommon #133 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #133"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2048794846266044819",
+     "date": "2026-04-27",
+     "url": "https://x.com/Cyberpunk_TCG/status/2048794846266044819"
+    }
+   ]
+  },
+  {
+   "name": "Modded Kusanagi",
+   "character": null,
+   "title": "Modded Kusanagi",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "120",
+   "printings": "Welcome to Night City Common 120 (beta and retail)",
+   "artists": [
+    "Łukasz Poller"
+   ],
+   "path": "cards/Modded_Kusanagi",
+   "images": [
+    {
+     "file": "set1-120.webp",
+     "printing": "Welcome to Night City Common #120 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #120"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2025979391969251644",
+     "date": "2026-02-23",
+     "url": "https://x.com/Cyberpunk_TCG/status/2025979391969251644"
+    }
+   ]
+  },
+  {
+   "name": "Modded Muramasa",
+   "character": null,
+   "title": "Modded Muramasa",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "121",
+   "printings": "Welcome to Night City Common 121 (beta and retail)",
+   "artists": [
+    "Mooncolony"
+   ],
+   "path": "cards/Modded_Muramasa",
+   "images": [
+    {
+     "file": "set1-121.webp",
+     "printing": "Welcome to Night City Common #121 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #121"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2074162017745690728",
+     "date": "2026-07-06",
+     "url": "https://x.com/Cyberpunk_TCG/status/2074162017745690728"
+    }
+   ]
+  },
+  {
+   "name": "Mox Inciters",
+   "character": null,
+   "title": "Mox Inciters",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "122",
+   "printings": "Welcome to Night City Common 122 (beta and retail)",
+   "artists": [
+    "Michał Dziekan"
+   ],
+   "path": "cards/Mox_Inciters",
+   "images": [
+    {
+     "file": "set1-122.webp",
+     "printing": "Welcome to Night City Common #122 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #122"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2035748568795894192",
+     "date": "2026-03-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2035748568795894192"
+    }
+   ]
+  },
+  {
+   "name": "Nocturne OP55 N1",
+   "character": null,
+   "title": "Nocturne OP55 N1",
+   "type": "Program",
+   "rarity": "Rare",
+   "number": "134",
+   "printings": "Welcome to Night City Rare 134 (beta and retail)",
+   "artists": [
+    "Michał Dziekan"
+   ],
+   "path": "cards/Nocturne_OP55_N1",
+   "images": [
+    {
+     "file": "set1-134.webp",
+     "printing": "Welcome to Night City Rare #134 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #134"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2079235003779616825",
+     "date": "2026-07-20",
+     "url": "https://x.com/Cyberpunk_TCG/status/2079235003779616825"
+    }
+   ]
+  },
+  {
+   "name": "Psycho Squad",
+   "character": null,
+   "title": "Psycho Squad",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "124",
+   "printings": "Welcome to Night City Common 124 (beta and retail)",
+   "artists": [
+    "Kieran McKeown",
+    "Giada Marchisio"
+   ],
+   "path": "cards/Psycho_Squad",
+   "images": [
+    {
+     "file": "set1-124.webp",
+     "printing": "Welcome to Night City Common #124 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
+   "name": "Pyramid Song",
+   "character": null,
+   "title": "Pyramid Song",
+   "type": "Program",
+   "rarity": "Rare",
+   "number": "135",
+   "printings": "Welcome to Night City Rare 135 (beta and retail)",
+   "artists": [
+    "Elizaveta Kazakova"
+   ],
+   "path": "cards/Pyramid_Song",
+   "images": [
+    {
+     "file": "set1-135.webp",
+     "printing": "Welcome to Night City Rare #135 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #135"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2026704408801604004",
+     "date": "2026-02-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2026704408801604004"
+    }
+   ]
+  },
+  {
+   "name": "Reboot Optics",
+   "character": null,
+   "title": "Reboot Optics",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "136",
+   "printings": "Welcome to Night City Common 136 (beta and retail)",
+   "artists": [
+    "Miguel Valderrama"
+   ],
+   "path": "cards/Reboot_Optics",
+   "images": [
+    {
+     "file": "set1-136.webp",
+     "printing": "Welcome to Night City Common #136 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
    "reveals": []
   },
   {
@@ -4405,15 +6978,24 @@
    "name": "Riot Shield",
    "character": null,
    "title": "Riot Shield",
-   "type": null,
-   "rarity": "Other",
-   "number": null,
-   "printings": null,
+   "type": "Gear",
+   "rarity": "Uncommon",
+   "number": "094",
+   "printings": "Welcome to Night City Uncommon 094 (beta and retail)",
    "artists": [
     "TOPDOG Entertainment"
    ],
    "path": "cards/Riot_Shield",
-   "images": [],
+   "images": [
+    {
+     "file": "set1-094.webp",
+     "printing": "Welcome to Night City Uncommon #094 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #094"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/8vBoW6"
    ],
@@ -4423,7 +7005,237 @@
      "by": "TOPDOG Entertainment"
     }
    ],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2056405032522658180",
+     "date": "2026-05-18",
+     "url": "https://x.com/Cyberpunk_TCG/status/2056405032522658180"
+    }
+   ]
+  },
+  {
+   "name": "Synapse Burnout",
+   "character": null,
+   "title": "Synapse Burnout",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "102",
+   "printings": "Welcome to Night City Uncommon 102 (beta and retail)",
+   "artists": [
+    "Michal Ivan"
+   ],
+   "path": "cards/Synapse_Burnout",
+   "images": [
+    {
+     "file": "set1-102.webp",
+     "printing": "Welcome to Night City Uncommon #102 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #102"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2046621831323423157",
+     "date": "2026-04-21",
+     "url": "https://x.com/Cyberpunk_TCG/status/2046621831323423157"
+    }
+   ]
+  },
+  {
+   "name": "Take Control",
+   "character": null,
+   "title": "Take Control",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "103",
+   "printings": "Welcome to Night City Uncommon 103 (beta and retail)",
+   "artists": [
+    "RUDCEF"
+   ],
+   "path": "cards/Take_Control",
+   "images": [
+    {
+     "file": "set1-103.webp",
+     "printing": "Welcome to Night City Uncommon #103 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #103"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2040821959575957508",
+     "date": "2026-04-05",
+     "url": "https://x.com/Cyberpunk_TCG/status/2040821959575957508"
+    }
+   ]
+  },
+  {
+   "name": "Tetratronic Rippler",
+   "character": null,
+   "title": "Tetratronic Rippler",
+   "type": "Gear",
+   "rarity": "Common",
+   "number": "130",
+   "printings": "Welcome to Night City Common 130 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Tetratronic_Rippler",
+   "images": [
+    {
+     "file": "set1-130.webp",
+     "printing": "Welcome to Night City Common #130 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #130"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2058956268354629922",
+     "date": "2026-05-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2058956268354629922"
+    }
+   ]
+  },
+  {
+   "name": "Three Mouths, One Desire",
+   "character": null,
+   "title": "Three Mouths, One Desire",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "137",
+   "printings": "Welcome to Night City Common 137 (beta and retail)",
+   "artists": [
+    "Łukasz Poller"
+   ],
+   "path": "cards/Three_Mouths_One_Desire",
+   "images": [
+    {
+     "file": "set1-137.webp",
+     "printing": "Welcome to Night City Common #137 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #137"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2059666546620854337",
+     "date": "2026-05-27",
+     "url": "https://x.com/Cyberpunk_TCG/status/2059666546620854337"
+    }
+   ]
+  },
+  {
+   "name": "Unlikely Bond",
+   "character": null,
+   "title": "Unlikely Bond",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "140",
+   "printings": "Welcome to Night City Common 140 (beta and retail)",
+   "artists": [
+    "Fabrizio De Tommaso"
+   ],
+   "path": "cards/Unlikely_Bond",
+   "images": [
+    {
+     "file": "set1-140.webp",
+     "printing": "Welcome to Night City Common #140 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #140"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2043721103848226892",
+     "date": "2026-04-13",
+     "url": "https://x.com/Cyberpunk_TCG/status/2043721103848226892"
+    }
+   ]
+  },
+  {
+   "name": "Westbrook Netrunner",
+   "character": null,
+   "title": "Westbrook Netrunner",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "127",
+   "printings": "Welcome to Night City Common 127 (beta and retail)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Westbrook_Netrunner",
+   "images": [
+    {
+     "file": "set1-127.webp",
+     "printing": "Welcome to Night City Common #127 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #127"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2057130009593086267",
+     "date": "2026-05-20",
+     "url": "https://x.com/Cyberpunk_TCG/status/2057130009593086267"
+    }
+   ]
+  },
+  {
+   "name": "Wild in the Streets",
+   "character": null,
+   "title": "Wild in the Streets",
+   "type": "Program",
+   "rarity": "Common",
+   "number": "105",
+   "printings": "Welcome to Night City Common 105 (beta and retail)",
+   "artists": [
+    "Bernard Kowalczuk"
+   ],
+   "path": "cards/Wild_in_the_Streets",
+   "images": [
+    {
+     "file": "set1-105.webp",
+     "printing": "Welcome to Night City Common #105 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #105"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2064739983907275117",
+     "date": "2026-06-10",
+     "url": "https://x.com/Cyberpunk_TCG/status/2064739983907275117"
+    }
+   ]
   },
   {
    "name": "Westbrook Netrunner and Tetratronic Rippler",
@@ -4453,16 +7265,25 @@
    "name": "Zetatech Berserk",
    "character": null,
    "title": "Zetatech Berserk",
-   "type": null,
-   "rarity": "Other",
-   "number": null,
-   "printings": null,
+   "type": "Gear",
+   "rarity": "Common",
+   "number": "096",
+   "printings": "Welcome to Night City Common 096 (beta and retail)",
    "artists": [
     "Mooncolony",
     "Tulio Brito"
    ],
    "path": "cards/Zetatech_Berserk",
-   "images": [],
+   "images": [
+    {
+     "file": "set1-096.webp",
+     "printing": "Welcome to Night City Common #096 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #096"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/41885l",
     "https://www.artstation.com/artwork/41XdY1"
@@ -4473,7 +7294,13 @@
      "by": "Mooncolony"
     }
    ],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2076709506042454192",
+     "date": "2026-07-13",
+     "url": "https://x.com/Cyberpunk_TCG/status/2076709506042454192"
+    }
+   ]
   }
  ]
 }

@@ -2,8 +2,8 @@
 
 **Type:** Unit  
 **Rarity:** Iconic Other #159  
-**Printings:** Beta Iconic Other β159; Retail Iconic Other 159  
-**Illustrated by:** Dardo Studios, Atomhawk
+**Printings:** Beta Iconic Other β159; Retail Iconic Other 159; Welcome to Night City Epic 011 (beta and retail)  
+**Illustrated by:** Dardo Studios, Atomhawk, Łukasz Poller
 
 ## Images in this folder
 
@@ -11,8 +11,12 @@
 |---|---|
 | [beta-159.webp](beta-159.webp) | Beta Iconic #159 |
 | [retail-159.webp](retail-159.webp) | Retail Iconic #159 |
+| [set1-011.webp](set1-011.webp) | Welcome to Night City Epic #011 (beta and retail) |
+| [art-preview.jpg](art-preview.jpg) | Set 1 art preview, shared #011 |
+| [art-preview-beta-iconic.jpg](art-preview-beta-iconic.jpg) | Set 1 art preview, Beta Iconic #159 |
+| [art-preview-retail-iconic.jpg](art-preview-retail-iconic.jpg) | Set 1 art preview, Retail Iconic #159 |
 
-<p><img src="beta-159.webp" width="220" alt="Beta Iconic #159"> <img src="retail-159.webp" width="220" alt="Retail Iconic #159"></p>
+<p><img src="beta-159.webp" width="220" alt="Beta Iconic #159"> <img src="retail-159.webp" width="220" alt="Retail Iconic #159"> <img src="set1-011.webp" width="220" alt="Welcome to Night City Epic #011 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #011"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #159"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #159"></p>
 
 ## Full art (linked, not copied)
 

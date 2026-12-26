@@ -1,14 +1,15 @@
 """Rebuilds the browse pages from cards.json and marketing/x-posts/posts.csv:
     python tools/build_pages.py
 Writes browse/*.md, cards/README.md, marketing/README.md, marketing/x-posts/README.md and one README per month.
-Run it after adding cards or posts. The main README and the card pages are edited by hand."""
+Run it after adding cards or posts. If you replace a Set 1 image, delete its copy in browse/thumbs first. The main README and the card pages are edited by hand."""
 import csv, html, json, os, re
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CARDS = json.load(open(os.path.join(ROOT, "cards.json"), encoding="utf-8"))["cards"]
 MONTHS = "January February March April May June July August September October November December".split()
-SAME_ARTIST = {"Divebound Studio": "Divebound"}  # one artist credited two ways
+SAME_ARTIST = {"Divebound Studio": "Divebound", "Envar Studio": "Envar", "CD Projekt Red": "CD PROJEKT RED",
+               "Jesus Hervás": "Jesús Hervás", "Lukasz Wiktorzak": "Łukasz Wiktorzak", "Luke Poller": "Łukasz Poller"}  # credited two ways
 PROMO_SETS = ["Set 1 Promos", "Box Toppers - Retail", "Pre-Release Beta", "Pre-Release Retail",
               "Night City Brawl S 1", "Night City Showdown S1", "Edgerunner Open S 1"]
 esc = html.escape
@@ -44,22 +45,46 @@ def images(pattern):
 
 BACK = "[← Back to the gallery](../README.md)\n\n"
 
-# Welcome to Night City: beta cards first, then retail
-GROUPS = (("Iconic Legend", "Iconic Legends"), ("Iconic Other", "Iconic Others"), ("Iconic Secret", "Iconic Secrets"),
-          ("Secret", "Secrets, regular art"))
-out = [f"# Welcome to Night City\n\n{BACK}Set 1. [Beta Iconics](#beta-iconics) first, then [retail Iconics](#retail-iconics).\n\n"
-       + "\n\n".join(f"**{kind}:** " + " · ".join(f"[{h.removeprefix('Iconic ')}](#{kind.lower()}-{h.lower().replace(',', '').replace(' ', '-')})"
-                                                 for _, h in GROUPS) for kind in ("Beta", "Retail"))]
+# Welcome to Night City: Iconics by printing, then the art both printings share, then art previews
+from PIL import Image  # pip install pillow; this page has over 300 images, so it shows small copies
+
+
+def thumb(path):
+    out = "browse/thumbs/" + path.removeprefix("cards/").replace("/", "--").rsplit(".", 1)[0] + ".webp"
+    if not os.path.exists(os.path.join(ROOT, out)):
+        os.makedirs(os.path.join(ROOT, "browse/thumbs"), exist_ok=True)
+        im = Image.open(os.path.join(ROOT, path)).convert("RGBA")
+        im.thumbnail((400, 600))
+        im.save(os.path.join(ROOT, out), quality=80)
+    return "../" + out
+
+
+def cell(c, i, small):
+    used.add((c["path"], i["file"]))
+    return f"../{c['path']}", thumb(f"{c['path']}/{i['file']}"), title(c), small
+
+
+GROUPS = (("Iconic Legend", "Iconic Legends"), ("Iconic Other", "Iconic Others"), ("Iconic Secret", "Iconic Secrets"))
+PREVIEWS = (("Shared art", r"^Set 1 art preview, shared #(\w+)$"), ("Beta Iconic art", r"^Set 1 art preview, Beta Iconic #(\w+)$"),
+            ("Retail Iconic art", r"^Set 1 art preview, Retail Iconic #(\w+)$"), ("Promo and starter deck art", r"^Set 1 art preview, (promo|starter deck)$"))
+anchor = lambda h: h.lower().replace(" ", "-")
 used = set()
+out = [f"# Welcome to Night City\n\n{BACK}Set 1. Iconics first, then [the art both printings share](#art-shared-across-both-printings), then [art previews](#art-previews).\n\n"
+       + "\n\n".join(f"**{kind} Iconics:** " + " · ".join(f"[{h.removeprefix('Iconic ')}](#{kind.lower()}-{anchor(h)})" for _, h in GROUPS)
+                     for kind in ("Beta", "Retail"))
+       + "\n\n**Art previews:** " + " · ".join(f"[{h}](#{anchor(h)})" for h, _ in PREVIEWS)]
 for kind in ("Beta", "Retail"):
     out.append(f"## {kind} Iconics")
     for rarity, head in GROUPS:
-        cells = []
-        for c, i, m in sorted(images(rf"^{kind} {'Secret' if rarity == 'Secret' else 'Iconic'} #(\d+)"), key=lambda x: x[2][1]):
-            if rarity in ("Secret", c["rarity"]):
-                cells.append((f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{rarity} {'β' if kind == 'Beta' else ''}{m[1]}"))
-                used.add((c["path"], i["file"]))
-        out.append(f"### {kind} {head}\n\n{grid(cells)}")
+        found = sorted((x for x in images(rf"^{kind} Iconic #(\d+)") if x[0]["rarity"] == rarity), key=lambda x: x[2][1])
+        out.append(f"### {kind} {head}\n\n" + grid([cell(c, i, f"{rarity} {'β' if kind == 'Beta' else ''}{m[1]}") for c, i, m in found]))
+found = sorted(images(r"^Welcome to Night City (.+) #(\w+) \(beta and retail\)$"), key=lambda x: x[2][2])
+out.append("## Art shared across both printings\n\nCards 001–140 have the same art in beta and retail, so each is shown once.\n\n"
+           + grid([cell(c, i, f"{m[1]} {m[2]}") for c, i, m in found]))
+out.append("## Art previews\n\nOfficial art reveals for Set 1 cards.")
+for head, pattern in PREVIEWS:
+    found = sorted(images(pattern), key=lambda x: (x[2][1], title(x[0])))
+    out.append(f"### {head}\n\n" + grid([cell(c, i, m[1].capitalize() if m[1][0].isalpha() else m[1]) for c, i, m in found]))
 write("browse/welcome-to-night-city.md", "\n\n".join(out))
 
 # Nova promos, by the set they came from

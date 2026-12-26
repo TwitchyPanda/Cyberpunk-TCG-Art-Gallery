@@ -2,8 +2,8 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Legend #152  
-**Printings:** Beta Iconic Legend β152; Edgerunner Open S 1 Nova 044; Retail Iconic Legend 152  
-**Illustrated by:** Pandart Studio
+**Printings:** Beta Iconic Legend β152; Edgerunner Open S 1 Nova 044; Retail Iconic Legend 152; Welcome to Night City Rare 073 (beta and retail)  
+**Illustrated by:** Pandart Studio, Daniel Valaisis
 
 ## Images in this folder
 
@@ -12,8 +12,9 @@
 | [beta-152.webp](beta-152.webp) | Beta Iconic #152 |
 | [retail-152.webp](retail-152.webp) | Retail Iconic #152 |
 | [nova-044.webp](nova-044.webp) | Nova Rare 044 (Edgerunner Open S 1) |
+| [set1-073.webp](set1-073.webp) | Welcome to Night City Rare #073 (beta and retail) |
 
-<p><img src="beta-152.webp" width="220" alt="Beta Iconic #152"> <img src="retail-152.webp" width="220" alt="Retail Iconic #152"> <img src="nova-044.webp" width="220" alt="Nova Rare 044 (Edgerunner Open S 1)"></p>
+<p><img src="beta-152.webp" width="220" alt="Beta Iconic #152"> <img src="retail-152.webp" width="220" alt="Retail Iconic #152"> <img src="nova-044.webp" width="220" alt="Nova Rare 044 (Edgerunner Open S 1)"> <img src="set1-073.webp" width="220" alt="Welcome to Night City Rare #073 (beta and retail)"></p>
 
 ## Official reveals
 

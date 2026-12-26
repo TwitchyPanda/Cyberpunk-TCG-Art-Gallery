@@ -2,7 +2,7 @@
 
 **Type:** Gear  
 **Rarity:** Iconic Other #163  
-**Printings:** Beta Iconic Other β163; Retail Iconic Other 163  
+**Printings:** Beta Iconic Other β163; Retail Iconic Other 163; Welcome to Night City Epic 063 (beta and retail)  
 **Illustrated by:** Mooncolony, Łukasz Poller, Dardo Studios
 
 ## Images in this folder
@@ -11,15 +11,18 @@
 |---|---|
 | [beta-163.webp](beta-163.webp) | Beta Iconic #163 |
 | [retail-163.webp](retail-163.webp) | Retail Iconic #163 |
+| [set1-063.webp](set1-063.webp) | Welcome to Night City Epic #063 (beta and retail) |
+| [art-preview.jpg](art-preview.jpg) | Set 1 art preview, shared #063 |
+| [art-preview-beta-iconic.jpg](art-preview-beta-iconic.jpg) | Set 1 art preview, Beta Iconic #163 |
+| [art-preview-retail-iconic.jpg](art-preview-retail-iconic.jpg) | Set 1 art preview, Retail Iconic #163 |
 
-<p><img src="beta-163.webp" width="220" alt="Beta Iconic #163"> <img src="retail-163.webp" width="220" alt="Retail Iconic #163"></p>
+<p><img src="beta-163.webp" width="220" alt="Beta Iconic #163"> <img src="retail-163.webp" width="220" alt="Retail Iconic #163"> <img src="set1-063.webp" width="220" alt="Welcome to Night City Epic #063 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #063"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #163"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #163"></p>
 
 ## Full art (linked, not copied)
 
 Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
 
 - https://www.artstation.com/artwork/8vw4Kw
-- Regular printing art by Dardo Studios: not mirrored here; see the artist's own pages
 
 ## Official reveals
 
