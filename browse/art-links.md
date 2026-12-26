@@ -2,8 +2,6 @@
 
 [← Back to the gallery](../README.md)
 
-The artists' own posts of the full artwork. It's linked here, not copied.
-
 | Card | Artist | Full art |
 |---|---|---|
 | [Adam Smasher: Ender of Legends](../cards/Adam_Smasher/Ender_of_Legends) | Pandart Studio, Jacob Schade, Michał Dziekan | [ArtStation](https://www.artstation.com/artwork/O3mNay) |

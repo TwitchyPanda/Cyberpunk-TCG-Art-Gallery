@@ -33,12 +33,6 @@ This is not affiliated with or endorsed by CD PROJEKT RED or WeirdCo.
 
 Card folders are named **Character / Subtitle** (for example `Adam_Smasher/Ender_of_Legends`). Image files are named by printing and card number.
 
-## What's linked instead of uploaded
-
-Artwork the artists posted on ArtStation is **linked, not re-uploaded**, out of respect for the Artists and their agreements with ArtStation. The same goes for studio art. Each card's README lists the links.
-
-What is mirrored here is the card images themselves and images that were published as official marketing (each with its source noted).
-
 ## Credits
 
 - Cyberpunk, Cyberpunk 2077 and Cyberpunk TCG are trademarks and © CD PROJEKT RED. The game is made by WeirdCo.
