@@ -22,13 +22,13 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [Goro Takemura: Hands Unclean](../cards/Goro_Takemura/Hands_Unclean) | Vincenzo Riccardi, Bad Moon Art Studio | [ArtStation 1](https://www.artstation.com/artwork/Bk82D4) · [ArtStation 2](https://www.artstation.com/artwork/Ov8ovJ) |
 | [Goro Takemura: Vengeful Bodyguard](../cards/Goro_Takemura/Vengeful_Bodyguard) | Pandart Studio, Gaowen Fu | [ArtStation 1](https://www.artstation.com/artwork/rlxLEG) · [ArtStation 2](https://www.artstation.com/artwork/dyE10K) |
 | [Johnny Silverhand: Never Stop Fighting](../cards/Johnny_Silverhand/Never_Stop_Fighting) | Dardo Studios, Atomhawk | [ArtStation](https://www.artstation.com/artwork/lERw2k) |
-| [Johnny Silverhand: Rocking Renegade](../cards/Johnny_Silverhand/Rocking_Renegade) | Divebound | [ArtStation](https://www.artstation.com/artwork/V2wDW8) |
+| [Johnny Silverhand: Rocking Renegade](../cards/Johnny_Silverhand/Rocking_Renegade) | Divebound, Daniel Valaisis | [ArtStation](https://www.artstation.com/artwork/V2wDW8) |
 | [Judy Álvarez: Braindance Maestro](../cards/Judy_Alvarez/Braindance_Maestro) | Pandart Studio, Envar, Gautier Viller | [ArtStation](https://www.artstation.com/artwork/x3G5OY) |
-| [Judy Álvarez: Nothing to Doubt](../cards/Judy_Alvarez/Nothing_to_Doubt) | Divebound | [ArtStation](https://www.artstation.com/artwork/qJq6nz) |
+| [Judy Álvarez: Nothing to Doubt](../cards/Judy_Alvarez/Nothing_to_Doubt) | Divebound, Ilya Kuvshinov | [ArtStation](https://www.artstation.com/artwork/qJq6nz) |
 | [Kerry Eurodyne: Axe, Attitude, Audience](../cards/Kerry_Eurodyne/Axe_Attitude_Audience) | Pandart Studio, Jacob Schade | [ArtStation](https://www.artstation.com/artwork/Y8K2bb) |
 | [Maman Brigitte: Spirit of Death](../cards/Maman_Brigitte/Spirit_of_Death) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/yA4XkJ) |
 | [Modded Murumasa](../cards/Modded_Murumasa) | Mooncolony | [ArtStation](https://www.artstation.com/artwork/Wd2qx2) |
-| [Panam Palmer: Strength Through Family](../cards/Panam_Palmer/Strength_Through_Family) | Divebound | [ArtStation](https://www.artstation.com/artwork/LaeynP) |
+| [Panam Palmer: Strength Through Family](../cards/Panam_Palmer/Strength_Through_Family) | Divebound, Ilya Kuvshinov | [ArtStation](https://www.artstation.com/artwork/LaeynP) |
 | [Pepe Najarro: Working Doubles](../cards/Pepe_Najarro/Working_Doubles) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/2LB5xY) |
 | [Riot Shield](../cards/Riot_Shield) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/8vBoW6) |
 | [Rita Wheeler: No Stupid Questions](../cards/Rita_Wheeler/No_Stupid_Questions) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/1LNW1o) |
@@ -36,7 +36,7 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [Royce: Don't Call Me Simon](../cards/Royce/Dont_Call_Me_Simon) | Mooncolony | [ArtStation](https://www.artstation.com/artwork/98Y1ON) |
 | [Royce: Psycho on the Edge](../cards/Royce/Psycho_on_the_Edge) | Pandart Studio, Jacob Schade | [ArtStation 1](https://www.artstation.com/artwork/0lAPJ5) · [ArtStation 2](https://www.artstation.com/artwork/rlxLEG) |
 | [Saburo Arasaka: Stubborn Patriarch](../cards/Saburo_Arasaka/Stubborn_Patriarch) | Vincenzo Riccardi | [ArtStation](https://www.artstation.com/artwork/ZlkO2m) |
-| [Sasha Yakovleva: Won't Let You Down](../cards/Sasha_Yakovleva/Wont_Let_You_Down) | Divebound | [ArtStation](https://www.artstation.com/artwork/lERYg5) |
+| [Sasha Yakovleva: Won't Let You Down](../cards/Sasha_Yakovleva/Wont_Let_You_Down) | Divebound, Łukasz Poller | [ArtStation](https://www.artstation.com/artwork/lERYg5) |
 | [Satori: Sword of Saburo](../cards/Satori/Sword_of_Saburo) | Ivan Shavrin | [ArtStation](https://www.artstation.com/artwork/6LY1ON) |
 | [The Relic: Experimental Biochip](../cards/The_Relic/Experimental_Biochip) | Mooncolony, Łukasz Poller, Dardo Studios | [ArtStation](https://www.artstation.com/artwork/8vw4Kw) |
 | [V: Corporate Exile](../cards/V/Corporate_Exile) | Ito (Kirby's Comic Art), Envar | [ArtStation](https://www.artstation.com/artwork/rlaL9O) |

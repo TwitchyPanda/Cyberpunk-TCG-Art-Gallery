@@ -4,7 +4,7 @@
 
 Beta on the left, retail on the right. Click a card for its page.
 
-**Jump to:** [Legends](#iconic-legends) · [Others](#iconic-others) · [Secrets](#iconic-secrets)
+**Jump to:** [Legends](#iconic-legends) · [Others](#iconic-others) · [Secrets](#iconic-secrets) · [Secrets, regular art](#secrets-regular-art)
 
 ## Iconic Legends
 
@@ -112,5 +112,22 @@ Beta on the left, retail on the right. Click a card for its page.
 <td align="center" valign="top" width="25%"><a href="../cards/Panam_Palmer/Strength_Through_Family"><img src="../cards/Panam_Palmer/Strength_Through_Family/retail-170.webp" width="200" alt="Panam Palmer: Strength Through Family"></a><br><b>Panam Palmer: Strength Through Family</b><br><sub>Retail 170</sub></td>
 <td align="center" valign="top" width="25%"><a href="../cards/Judy_Alvarez/Nothing_to_Doubt"><img src="../cards/Judy_Alvarez/Nothing_to_Doubt/beta-171.webp" width="200" alt="Judy Álvarez: Nothing to Doubt"></a><br><b>Judy Álvarez: Nothing to Doubt</b><br><sub>Beta β171</sub></td>
 <td align="center" valign="top" width="25%"><a href="../cards/Judy_Alvarez/Nothing_to_Doubt"><img src="../cards/Judy_Alvarez/Nothing_to_Doubt/retail-171.webp" width="200" alt="Judy Álvarez: Nothing to Doubt"></a><br><b>Judy Álvarez: Nothing to Doubt</b><br><sub>Retail 171</sub></td>
+</tr>
+</table>
+
+## Secrets, regular art
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="../cards/Johnny_Silverhand/Rocking_Renegade"><img src="../cards/Johnny_Silverhand/Rocking_Renegade/beta-secret-003.webp" width="200" alt="Johnny Silverhand: Rocking Renegade"></a><br><b>Johnny Silverhand: Rocking Renegade</b><br><sub>Beta β003</sub></td>
+<td align="center" valign="top" width="25%"><a href="../cards/Johnny_Silverhand/Rocking_Renegade"><img src="../cards/Johnny_Silverhand/Rocking_Renegade/retail-secret-003.webp" width="200" alt="Johnny Silverhand: Rocking Renegade"></a><br><b>Johnny Silverhand: Rocking Renegade</b><br><sub>Retail 003</sub></td>
+<td align="center" valign="top" width="25%"><a href="../cards/Panam_Palmer/Strength_Through_Family"><img src="../cards/Panam_Palmer/Strength_Through_Family/beta-secret-085.webp" width="200" alt="Panam Palmer: Strength Through Family"></a><br><b>Panam Palmer: Strength Through Family</b><br><sub>Beta β085</sub></td>
+<td align="center" valign="top" width="25%"><a href="../cards/Panam_Palmer/Strength_Through_Family"><img src="../cards/Panam_Palmer/Strength_Through_Family/retail-secret-085.webp" width="200" alt="Panam Palmer: Strength Through Family"></a><br><b>Panam Palmer: Strength Through Family</b><br><sub>Retail 085</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="../cards/Sasha_Yakovleva/Wont_Let_You_Down"><img src="../cards/Sasha_Yakovleva/Wont_Let_You_Down/beta-secret-109.webp" width="200" alt="Sasha Yakovleva: Won&#x27;t Let You Down"></a><br><b>Sasha Yakovleva: Won&#x27;t Let You Down</b><br><sub>Beta β109</sub></td>
+<td align="center" valign="top" width="25%"><a href="../cards/Sasha_Yakovleva/Wont_Let_You_Down"><img src="../cards/Sasha_Yakovleva/Wont_Let_You_Down/retail-secret-109.webp" width="200" alt="Sasha Yakovleva: Won&#x27;t Let You Down"></a><br><b>Sasha Yakovleva: Won&#x27;t Let You Down</b><br><sub>Retail 109</sub></td>
+<td align="center" valign="top" width="25%"><a href="../cards/Judy_Alvarez/Nothing_to_Doubt"><img src="../cards/Judy_Alvarez/Nothing_to_Doubt/beta-secret-116.webp" width="200" alt="Judy Álvarez: Nothing to Doubt"></a><br><b>Judy Álvarez: Nothing to Doubt</b><br><sub>Beta β116</sub></td>
+<td align="center" valign="top" width="25%"><a href="../cards/Judy_Alvarez/Nothing_to_Doubt"><img src="../cards/Judy_Alvarez/Nothing_to_Doubt/retail-secret-116.webp" width="200" alt="Judy Álvarez: Nothing to Doubt"></a><br><b>Judy Álvarez: Nothing to Doubt</b><br><sub>Retail 116</sub></td>
 </tr>
 </table>

@@ -2,7 +2,7 @@
 
 **Type:** Program  
 **Rarity:** Nova  
-**Printings:** Night City Brawl S 1 Nova 007  
+**Printings:** Night City Brawl S 1 Nova 007; Night City Brawl S 1 Brawl Champ 025  
 **Illustrated by:** ADIA
 
 ## Images in this folder
@@ -10,8 +10,9 @@
 | File | Printing |
 |---|---|
 | [nova-007.webp](nova-007.webp) | Nova Rare 007 (Night City Brawl S 1) |
+| [champ-brawl-025.webp](champ-brawl-025.webp) | Brawl Champ 025 (Night City Brawl S 1) |
 
-<p><img src="nova-007.webp" width="220" alt="Nova Rare 007 (Night City Brawl S 1)"></p>
+<p><img src="nova-007.webp" width="220" alt="Nova Rare 007 (Night City Brawl S 1)"> <img src="champ-brawl-025.webp" width="220" alt="Brawl Champ 025 (Night City Brawl S 1)"></p>
 
 ## Full art (linked, not copied)
 

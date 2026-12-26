@@ -2,7 +2,7 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Legend #144  
-**Printings:** Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144; Set 1 Promos Nova 002  
+**Printings:** Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144; Set 1 Promos Nova 002; Edgerunner Open S 1 Regional stamp 017; Edgerunner Open S 1 Finalist 021; Edgerunner Open S 1 Champion 025  
 **Illustrated by:** Pandart Studio, Envar, Marta Dettlaff
 
 ## Images in this folder
@@ -13,8 +13,11 @@
 | [retail-144.webp](retail-144.webp) | Retail Iconic #144 |
 | [nova-013.webp](nova-013.webp) | Nova Rare 013 (Edgerunner Open S 1) |
 | [nova-002.webp](nova-002.webp) | Nova Rare 002 (Set 1 Promos) |
+| [eor-regional-017.webp](eor-regional-017.webp) | Regional stamp 017 (Edgerunner Open S 1) |
+| [eor-finalist-021.webp](eor-finalist-021.webp) | Finalist 021 (Edgerunner Open S 1) |
+| [eor-champion-025.webp](eor-champion-025.webp) | Champion 025 (Edgerunner Open S 1) |
 
-<p><img src="beta-144.webp" width="220" alt="Beta Iconic #144"> <img src="retail-144.webp" width="220" alt="Retail Iconic #144"> <img src="nova-013.webp" width="220" alt="Nova Rare 013 (Edgerunner Open S 1)"> <img src="nova-002.webp" width="220" alt="Nova Rare 002 (Set 1 Promos)"></p>
+<p><img src="beta-144.webp" width="220" alt="Beta Iconic #144"> <img src="retail-144.webp" width="220" alt="Retail Iconic #144"> <img src="nova-013.webp" width="220" alt="Nova Rare 013 (Edgerunner Open S 1)"> <img src="nova-002.webp" width="220" alt="Nova Rare 002 (Set 1 Promos)"> <img src="eor-regional-017.webp" width="220" alt="Regional stamp 017 (Edgerunner Open S 1)"> <img src="eor-finalist-021.webp" width="220" alt="Finalist 021 (Edgerunner Open S 1)"> <img src="eor-champion-025.webp" width="220" alt="Champion 025 (Edgerunner Open S 1)"></p>
 
 ## Official reveals
 

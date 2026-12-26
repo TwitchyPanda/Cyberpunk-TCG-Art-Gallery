@@ -2,7 +2,7 @@
 
 **Type:** Program  
 **Rarity:** Nova  
-**Printings:** Night City Brawl S 1 Nova 013  
+**Printings:** Night City Brawl S 1 Nova 013; Night City Brawl S 1 Brawl Champ 031  
 **Illustrated by:** Olgierd Ciszak
 
 ## Images in this folder
@@ -10,8 +10,9 @@
 | File | Printing |
 |---|---|
 | [nova-013.webp](nova-013.webp) | Nova Rare 013 (Night City Brawl S 1) |
+| [champ-brawl-031.webp](champ-brawl-031.webp) | Brawl Champ 031 (Night City Brawl S 1) |
 
-<p><img src="nova-013.webp" width="220" alt="Nova Rare 013 (Night City Brawl S 1)"></p>
+<p><img src="nova-013.webp" width="220" alt="Nova Rare 013 (Night City Brawl S 1)"> <img src="champ-brawl-031.webp" width="220" alt="Brawl Champ 031 (Night City Brawl S 1)"></p>
 
 ## Official reveals
 

@@ -62,7 +62,7 @@
    "type": "Unit",
    "rarity": "Iconic Other",
    "number": "160",
-   "printings": "Beta Iconic Other β160; Night City Showdown S1 Nova 002; Retail Iconic Other 160",
+   "printings": "Beta Iconic Other β160; Night City Showdown S1 Nova 002; Retail Iconic Other 160; Night City Showdown S1 Showdown Champ 004",
    "artists": [
     "Toni Infante",
     "Łukasz Poller",
@@ -81,6 +81,10 @@
     {
      "file": "nova-002.webp",
      "printing": "Nova Rare 002 (Night City Showdown S1)"
+    },
+    {
+     "file": "champ-showdown-004.webp",
+     "printing": "Showdown Champ 004 (Night City Showdown S1)"
     }
    ],
    "artstation": [
@@ -107,6 +111,34 @@
      "id": "2098517222557720787",
      "date": "2026-09-11",
      "url": "https://x.com/Cyberpunk_TCG/status/2098517222557720787"
+    }
+   ]
+  },
+  {
+   "name": "Adam Smasher - Story Ends Here",
+   "character": "Adam Smasher",
+   "title": "Story Ends Here",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Erik Ly"
+   ],
+   "path": "cards/Adam_Smasher/Story_Ends_Here",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2114477407990104211",
+     "date": "2026-10-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2114477407990104211"
     }
    ]
   },
@@ -240,13 +272,97 @@
    "reveals": []
   },
   {
+   "name": "David Martinez - Burning Bright",
+   "character": "David Martinez",
+   "title": "Burning Bright",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "TOPDOG Entertainment"
+   ],
+   "path": "cards/David_Martinez/Burning_Bright",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2127812595331531110",
+     "date": "2026-12-01",
+     "url": "https://x.com/Cyberpunk_TCG/status/2127812595331531110"
+    }
+   ]
+  },
+  {
+   "name": "David Martinez - Into the Fire",
+   "character": "David Martinez",
+   "title": "Into the Fire",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Pandart Studio"
+   ],
+   "path": "cards/David_Martinez/Into_the_Fire",
+   "images": [
+    {
+     "file": "art-preview-iconic.jpg",
+     "printing": "Burn Bright art preview (Iconic)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2133170371406753998",
+     "date": "2026-12-16",
+     "url": "https://x.com/Cyberpunk_TCG/status/2133170371406753998"
+    }
+   ]
+  },
+  {
+   "name": "Delamain - Reliable Chauffeur",
+   "character": "Delamain",
+   "title": "Reliable Chauffeur",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Dardo Studios"
+   ],
+   "path": "cards/Delamain/Reliable_Chauffeur",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2124992188824039868",
+     "date": "2026-11-23",
+     "url": "https://x.com/Cyberpunk_TCG/status/2124992188824039868"
+    }
+   ]
+  },
+  {
    "name": "Dexter DeShawn - Off the Grid",
    "character": "Dexter DeShawn",
    "title": "Off the Grid",
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "142",
-   "printings": "Beta Iconic Legend β142; Edgerunner Open S 1 Nova 012; Retail Iconic Legend 142",
+   "printings": "Beta Iconic Legend β142; Edgerunner Open S 1 Nova 012; Retail Iconic Legend 142; Edgerunner Open S 1 Regional stamp 016; Edgerunner Open S 1 Finalist 020; Edgerunner Open S 1 Champion 024",
    "artists": [
     "Pandart Studio",
     "TOPDOG Entertainment"
@@ -264,6 +380,18 @@
     {
      "file": "nova-012.webp",
      "printing": "Nova Rare 012 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-regional-016.webp",
+     "printing": "Regional stamp 016 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-finalist-020.webp",
+     "printing": "Finalist 020 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-champion-024.webp",
+     "printing": "Champion 024 (Edgerunner Open S 1)"
     }
    ],
    "artstation": [
@@ -325,6 +453,34 @@
    "reveals": []
   },
   {
+   "name": "Doc - No Questions Asked",
+   "character": "Doc",
+   "title": "No Questions Asked",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Pandart Studio"
+   ],
+   "path": "cards/Doc/No_Questions_Asked",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2116289517569138736",
+     "date": "2026-10-30",
+     "url": "https://x.com/Cyberpunk_TCG/status/2116289517569138736"
+    }
+   ]
+  },
+  {
    "name": "Dorio Gunnarsdóttir - Cold Steel",
    "character": "Dorio Gunnarsdóttir",
    "title": "Cold Steel",
@@ -344,7 +500,13 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2121725314946458095",
+     "date": "2026-11-14",
+     "url": "https://x.com/Cyberpunk_TCG/status/2121725314946458095"
+    }
+   ]
   },
   {
    "name": "Dum Dum - Maelstrom Triggerman",
@@ -465,6 +627,34 @@
    ]
   },
   {
+   "name": "Falco - Hang On Tight!",
+   "character": "Falco",
+   "title": "Hang On Tight!",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "TOPDOG Entertainment"
+   ],
+   "path": "cards/Falco/Hang_On_Tight",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2114839898226135428",
+     "date": "2026-10-26",
+     "url": "https://x.com/Cyberpunk_TCG/status/2114839898226135428"
+    }
+   ]
+  },
+  {
    "name": "Gloria Martinez - On the Clock",
    "character": "Gloria Martinez",
    "title": "On the Clock",
@@ -484,7 +674,41 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2130349551051534775",
+     "date": "2026-12-08",
+     "url": "https://x.com/Cyberpunk_TCG/status/2130349551051534775"
+    }
+   ]
+  },
+  {
+   "name": "Gloria Martinez - The Future's Price",
+   "character": "Gloria Martinez",
+   "title": "The Future's Price",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Mooncolony"
+   ],
+   "path": "cards/Gloria_Martinez/The_Futures_Price",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2113374867193987272",
+     "date": "2026-10-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2113374867193987272"
+    }
+   ]
   },
   {
    "name": "Goro Takemura - Vengeful Bodyguard",
@@ -768,7 +992,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 004",
+   "printings": "Night City Brawl S 1 Nova 004; Night City Brawl S 1 Brawl Champ 022",
    "artists": [
     "Ilya Kuvshinov"
    ],
@@ -777,6 +1001,10 @@
     {
      "file": "nova-004.webp",
      "printing": "Nova Rare 004 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-022.webp",
+     "printing": "Brawl Champ 022 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -840,9 +1068,10 @@
    "type": "Legend",
    "rarity": "Iconic Secret",
    "number": "168",
-   "printings": "Beta Iconic Secret β168; Retail Iconic Secret 168",
+   "printings": "Beta Iconic Secret β168; Retail Iconic Secret 168; Beta Secret β003; Retail Secret 003",
    "artists": [
-    "Divebound"
+    "Divebound",
+    "Daniel Valaisis"
    ],
    "path": "cards/Johnny_Silverhand/Rocking_Renegade",
    "images": [
@@ -853,6 +1082,14 @@
     {
      "file": "retail-168.webp",
      "printing": "Retail Iconic #168"
+    },
+    {
+     "file": "beta-secret-003.webp",
+     "printing": "Beta Secret #003"
+    },
+    {
+     "file": "retail-secret-003.webp",
+     "printing": "Retail Secret #003"
     }
    ],
    "artstation": [
@@ -889,7 +1126,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "157",
-   "printings": "Beta Iconic Legend β157; Edgerunner Open S 1 Nova 015; Retail Iconic Legend 157",
+   "printings": "Beta Iconic Legend β157; Edgerunner Open S 1 Nova 015; Retail Iconic Legend 157; Edgerunner Open S 1 Regional stamp 019; Edgerunner Open S 1 Finalist 023; Edgerunner Open S 1 Champion 027",
    "artists": [
     "Pandart Studio",
     "Envar",
@@ -908,6 +1145,18 @@
     {
      "file": "nova-015.webp",
      "printing": "Nova Rare 015 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-regional-019.webp",
+     "printing": "Regional stamp 019 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-finalist-023.webp",
+     "printing": "Finalist 023 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-champion-027.webp",
+     "printing": "Champion 027 (Edgerunner Open S 1)"
     }
    ],
    "artstation": [
@@ -949,9 +1198,10 @@
    "type": "Unit",
    "rarity": "Iconic Secret",
    "number": "171",
-   "printings": "Beta Iconic Secret β171; Retail Iconic Secret 171",
+   "printings": "Beta Iconic Secret β171; Retail Iconic Secret 171; Beta Secret β116; Retail Secret 116",
    "artists": [
-    "Divebound"
+    "Divebound",
+    "Ilya Kuvshinov"
    ],
    "path": "cards/Judy_Alvarez/Nothing_to_Doubt",
    "images": [
@@ -962,6 +1212,14 @@
     {
      "file": "retail-171.webp",
      "printing": "Retail Iconic #171"
+    },
+    {
+     "file": "beta-secret-116.webp",
+     "printing": "Beta Secret #116"
+    },
+    {
+     "file": "retail-secret-116.webp",
+     "printing": "Retail Secret #116"
     }
    ],
    "artstation": [
@@ -1052,7 +1310,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 001",
+   "printings": "Night City Brawl S 1 Nova 001; Night City Brawl S 1 Brawl Champ 019",
    "artists": [
     "Bogna Gawrońska"
    ],
@@ -1061,6 +1319,10 @@
     {
      "file": "nova-001.webp",
      "printing": "Nova Rare 001 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-019.webp",
+     "printing": "Brawl Champ 019 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -1093,7 +1355,13 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2124262030567711156",
+     "date": "2026-11-21",
+     "url": "https://x.com/Cyberpunk_TCG/status/2124262030567711156"
+    }
+   ]
   },
   {
    "name": "Lucyna Kushinada - Fresh Beginnings",
@@ -1129,7 +1397,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 015; Night City Brawl S 1 Judge 037",
+   "printings": "Night City Brawl S 1 Nova 015; Night City Brawl S 1 Judge 037; Night City Brawl S 1 Brawl Champ 033",
    "artists": [
     "TOPDOG Entertainment"
    ],
@@ -1142,6 +1410,10 @@
     {
      "file": "judge-brawl-037.webp",
      "printing": "Judge Promo 037 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-033.webp",
+     "printing": "Brawl Champ 033 (Night City Brawl S 1)"
     }
    ],
    "artstation": [
@@ -1158,6 +1430,34 @@
      "id": "2046983006087151712",
      "date": "2026-04-22",
      "url": "https://x.com/Cyberpunk_TCG/status/2046983006087151712"
+    }
+   ]
+  },
+  {
+   "name": "Maxim Kuznetsov - Easy First Job",
+   "character": "Maxim Kuznetsov",
+   "title": "Easy First Job",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Winking Studio"
+   ],
+   "path": "cards/Maxim_Kuznetsov/Easy_First_Job",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2128537149024633066",
+     "date": "2026-12-03",
+     "url": "https://x.com/Cyberpunk_TCG/status/2128537149024633066"
     }
    ]
   },
@@ -1201,7 +1501,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "147",
-   "printings": "Beta Iconic Legend β147; Edgerunner Open S 1 Nova 014; Retail Iconic Legend 147",
+   "printings": "Beta Iconic Legend β147; Edgerunner Open S 1 Nova 014; Retail Iconic Legend 147; Edgerunner Open S 1 Regional stamp 018; Edgerunner Open S 1 Finalist 022; Edgerunner Open S 1 Champion 026",
    "artists": [
     "Pandart Studio",
     "Envar"
@@ -1219,6 +1519,18 @@
     {
      "file": "nova-014.webp",
      "printing": "Nova Rare 014 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-regional-018.webp",
+     "printing": "Regional stamp 018 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-finalist-022.webp",
+     "printing": "Finalist 022 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-champion-026.webp",
+     "printing": "Champion 026 (Edgerunner Open S 1)"
     }
    ],
    "artstation": [],
@@ -1238,6 +1550,34 @@
      "id": "2109026480483164437",
      "date": "2026-10-10",
      "url": "https://x.com/Cyberpunk_TCG/status/2109026480483164437"
+    }
+   ]
+  },
+  {
+   "name": "Mysterious Stranger - Could Be Anybody",
+   "character": "Mysterious Stranger",
+   "title": "Could Be Anybody",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Bad Moon Art Studio"
+   ],
+   "path": "cards/Mysterious_Stranger/Could_Be_Anybody",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2132524265706488287",
+     "date": "2026-12-14",
+     "url": "https://x.com/Cyberpunk_TCG/status/2132524265706488287"
     }
    ]
   },
@@ -1335,9 +1675,10 @@
    "type": "Unit",
    "rarity": "Iconic Secret",
    "number": "170",
-   "printings": "Beta Iconic Secret β170; Retail Iconic Secret 170",
+   "printings": "Beta Iconic Secret β170; Retail Iconic Secret 170; Beta Secret β085; Retail Secret 085",
    "artists": [
-    "Divebound"
+    "Divebound",
+    "Ilya Kuvshinov"
    ],
    "path": "cards/Panam_Palmer/Strength_Through_Family",
    "images": [
@@ -1348,6 +1689,14 @@
     {
      "file": "retail-170.webp",
      "printing": "Retail Iconic #170"
+    },
+    {
+     "file": "beta-secret-085.webp",
+     "printing": "Beta Secret #085"
+    },
+    {
+     "file": "retail-secret-085.webp",
+     "printing": "Retail Secret #085"
     }
    ],
    "artstation": [
@@ -1392,6 +1741,44 @@
    "reveals": []
   },
   {
+   "name": "Pilar - Big Hands, Bigger Mouth",
+   "character": "Pilar",
+   "title": "Big Hands, Bigger Mouth",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Dardo Studios",
+    "Divebound"
+   ],
+   "path": "cards/Pilar/Big_Hands_Bigger_Mouth",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    },
+    {
+     "file": "art-preview-iconic.jpg",
+     "printing": "Burn Bright art preview (Iconic)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2119113956618908112",
+     "date": "2026-11-07",
+     "url": "https://x.com/Cyberpunk_TCG/status/2119113956618908112"
+    },
+    {
+     "id": "2132196701662245223",
+     "date": "2026-12-13",
+     "url": "https://x.com/Cyberpunk_TCG/status/2132196701662245223"
+    }
+   ]
+  },
+  {
    "name": "Rebecca - Guns and Giggles",
    "character": "Rebecca",
    "title": "Guns and Giggles",
@@ -1411,7 +1798,13 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2120201599649804321",
+     "date": "2026-11-10",
+     "url": "https://x.com/Cyberpunk_TCG/status/2120201599649804321"
+    }
+   ]
   },
   {
    "name": "Rebecca - Having a Moment",
@@ -1538,6 +1931,34 @@
      "id": "2100329277501682161",
      "date": "2026-09-16",
      "url": "https://x.com/Cyberpunk_TCG/status/2100329277501682161"
+    }
+   ]
+  },
+  {
+   "name": "Rogue Amendiares - Preem Fixer",
+   "character": "Rogue Amendiares",
+   "title": "Preem Fixer",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "ADIA"
+   ],
+   "path": "cards/Rogue_Amendiares/Preem_Fixer",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2136147750949458242",
+     "date": "2026-12-24",
+     "url": "https://x.com/Cyberpunk_TCG/status/2136147750949458242"
     }
    ]
   },
@@ -1818,9 +2239,10 @@
    "type": "Legend",
    "rarity": "Iconic Secret",
    "number": "169",
-   "printings": "Beta Iconic Secret β169; Retail Iconic Secret 169",
+   "printings": "Beta Iconic Secret β169; Retail Iconic Secret 169; Beta Secret β109; Retail Secret 109",
    "artists": [
-    "Divebound"
+    "Divebound",
+    "Łukasz Poller"
    ],
    "path": "cards/Sasha_Yakovleva/Wont_Let_You_Down",
    "images": [
@@ -1831,6 +2253,14 @@
     {
      "file": "retail-169.webp",
      "printing": "Retail Iconic #169"
+    },
+    {
+     "file": "beta-secret-109.webp",
+     "printing": "Beta Secret #109"
+    },
+    {
+     "file": "retail-secret-109.webp",
+     "printing": "Retail Secret #109"
     }
    ],
    "artstation": [
@@ -1857,7 +2287,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "144",
-   "printings": "Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144; Set 1 Promos Nova 002",
+   "printings": "Beta Iconic Legend β144; Edgerunner Open S 1 Nova 013; Retail Iconic Legend 144; Set 1 Promos Nova 002; Edgerunner Open S 1 Regional stamp 017; Edgerunner Open S 1 Finalist 021; Edgerunner Open S 1 Champion 025",
    "artists": [
     "Pandart Studio",
     "Envar",
@@ -1880,6 +2310,18 @@
     {
      "file": "nova-002.webp",
      "printing": "Nova Rare 002 (Set 1 Promos)"
+    },
+    {
+     "file": "eor-regional-017.webp",
+     "printing": "Regional stamp 017 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-finalist-021.webp",
+     "printing": "Finalist 021 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-champion-025.webp",
+     "printing": "Champion 025 (Edgerunner Open S 1)"
     }
    ],
    "artstation": [],
@@ -2164,7 +2606,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 012",
+   "printings": "Night City Brawl S 1 Nova 012; Night City Brawl S 1 Brawl Champ 030",
    "artists": [
     "Alex Eckman-Lawn"
    ],
@@ -2173,6 +2615,10 @@
     {
      "file": "nova-012.webp",
      "printing": "Nova Rare 012 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-030.webp",
+     "printing": "Brawl Champ 030 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2334,7 +2780,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 005",
+   "printings": "Edgerunner Open S 1 Nova 005; Edgerunner Open S 1 Regional stamp 009",
    "artists": [
     "Alicja Użarowska"
    ],
@@ -2343,6 +2789,10 @@
     {
      "file": "nova-005.webp",
      "printing": "Nova Rare 005 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-regional-009.webp",
+     "printing": "Regional stamp 009 (Edgerunner Open S 1)"
     }
    ],
    "artstation": [],
@@ -2356,13 +2806,41 @@
    ]
   },
   {
+   "name": "Badass Shades",
+   "character": null,
+   "title": "Badass Shades",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Winking Studio"
+   ],
+   "path": "cards/Badass_Shades",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2113012473884230137",
+     "date": "2026-10-21",
+     "url": "https://x.com/Cyberpunk_TCG/status/2113012473884230137"
+    }
+   ]
+  },
+  {
    "name": "Bootleg Black Sapphire Show",
    "character": null,
    "title": "Bootleg Black Sapphire Show",
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 007",
+   "printings": "Night City Brawl S 1 Nova 007; Night City Brawl S 1 Brawl Champ 025",
    "artists": [
     "ADIA"
    ],
@@ -2371,6 +2849,10 @@
     {
      "file": "nova-007.webp",
      "printing": "Nova Rare 007 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-025.webp",
+     "printing": "Brawl Champ 025 (Night City Brawl S 1)"
     }
    ],
    "artstation": [
@@ -2396,13 +2878,69 @@
    ]
   },
   {
+   "name": "Caught in the Crossfire",
+   "character": null,
+   "title": "Caught in the Crossfire",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Grafit Studio"
+   ],
+   "path": "cards/Caught_in_the_Crossfire",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2115202346376405088",
+     "date": "2026-10-27",
+     "url": "https://x.com/Cyberpunk_TCG/status/2115202346376405088"
+    }
+   ]
+  },
+  {
+   "name": "Clash of Wills",
+   "character": null,
+   "title": "Clash of Wills",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Zaow"
+   ],
+   "path": "cards/Clash_of_Wills",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2118027018365231430",
+     "date": "2026-11-04",
+     "url": "https://x.com/Cyberpunk_TCG/status/2118027018365231430"
+    }
+   ]
+  },
+  {
    "name": "Corpo Security",
    "character": null,
    "title": "Corpo Security",
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 009",
+   "printings": "Night City Brawl S 1 Nova 009; Night City Brawl S 1 Brawl Champ 027",
    "artists": [
     "Daniel Valaisis"
    ],
@@ -2411,6 +2949,10 @@
     {
      "file": "nova-009.webp",
      "printing": "Nova Rare 009 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-027.webp",
+     "printing": "Brawl Champ 027 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2424,7 +2966,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 008",
+   "printings": "Night City Brawl S 1 Nova 008; Night City Brawl S 1 Brawl Champ 026",
    "artists": [
     "Michal Ivan"
    ],
@@ -2433,6 +2975,10 @@
     {
      "file": "nova-008.webp",
      "printing": "Nova Rare 008 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-026.webp",
+     "printing": "Brawl Champ 026 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2452,7 +2998,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 014",
+   "printings": "Night City Brawl S 1 Nova 014; Night City Brawl S 1 Brawl Champ 032",
    "artists": [
     "Daniel Valaisis"
    ],
@@ -2461,11 +3007,43 @@
     {
      "file": "nova-014.webp",
      "printing": "Nova Rare 014 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-032.webp",
+     "printing": "Brawl Champ 032 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
    "link_only_art": [],
    "reveals": []
+  },
+  {
+   "name": "Disposable Analyst",
+   "character": null,
+   "title": "Disposable Analyst",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Mooncolony"
+   ],
+   "path": "cards/Disposable_Analyst",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2122812651185021227",
+     "date": "2026-11-17",
+     "url": "https://x.com/Cyberpunk_TCG/status/2122812651185021227"
+    }
+   ]
   },
   {
    "name": "Dying Night - V's Pistol",
@@ -2474,7 +3052,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 016",
+   "printings": "Night City Brawl S 1 Nova 016; Night City Brawl S 1 Brawl Champ 034",
    "artists": [
     "Ivan Shavrin"
    ],
@@ -2483,6 +3061,10 @@
     {
      "file": "nova-016.webp",
      "printing": "Nova Rare 016 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-034.webp",
+     "printing": "Brawl Champ 034 (Night City Brawl S 1)"
     }
    ],
    "artstation": [
@@ -2495,6 +3077,62 @@
     }
    ],
    "reveals": []
+  },
+  {
+   "name": "EM Threading",
+   "character": null,
+   "title": "EM Threading",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "TOPDOG Entertainment"
+   ],
+   "path": "cards/EM_Threading",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2131947855589843302",
+     "date": "2026-12-13",
+     "url": "https://x.com/Cyberpunk_TCG/status/2131947855589843302"
+    }
+   ]
+  },
+  {
+   "name": "Fatal Exception",
+   "character": null,
+   "title": "Fatal Exception",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Grafit Studio"
+   ],
+   "path": "cards/Fatal_Exception",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2127086693731782973",
+     "date": "2026-11-29",
+     "url": "https://x.com/Cyberpunk_TCG/status/2127086693731782973"
+    }
+   ]
   },
   {
    "name": "Field Operator",
@@ -2531,7 +3169,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 018",
+   "printings": "Night City Brawl S 1 Nova 018; Night City Brawl S 1 Brawl Champ 036",
    "artists": [
     "DOFRESH"
    ],
@@ -2540,6 +3178,10 @@
     {
      "file": "nova-018.webp",
      "printing": "Nova Rare 018 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-036.webp",
+     "printing": "Brawl Champ 036 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2566,7 +3208,41 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2135089840425222389",
+     "date": "2026-12-21",
+     "url": "https://x.com/Cyberpunk_TCG/status/2135089840425222389"
+    }
+   ]
+  },
+  {
+   "name": "Golden Mitts",
+   "character": null,
+   "title": "Golden Mitts",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Bad Moon Art Studio"
+   ],
+   "path": "cards/Golden_Mitts",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2132959964318576711",
+     "date": "2026-12-15",
+     "url": "https://x.com/Cyberpunk_TCG/status/2132959964318576711"
+    }
+   ]
   },
   {
    "name": "Gorilla Arms",
@@ -2628,7 +3304,97 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2131074421284626573",
+     "date": "2026-12-10",
+     "url": "https://x.com/Cyberpunk_TCG/status/2131074421284626573"
+    }
+   ]
+  },
+  {
+   "name": "Hammer",
+   "character": null,
+   "title": "Hammer",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Stefano Simeone (Kirby's Comic Art)"
+   ],
+   "path": "cards/Hammer",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2134697534408818773",
+     "date": "2026-12-20",
+     "url": "https://x.com/Cyberpunk_TCG/status/2134697534408818773"
+    }
+   ]
+  },
+  {
+   "name": "Hidden Blade",
+   "character": null,
+   "title": "Hidden Blade",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Grafit Studio"
+   ],
+   "path": "cards/Hidden_Blade",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2130712238595969051",
+     "date": "2026-12-09",
+     "url": "https://x.com/Cyberpunk_TCG/status/2130712238595969051"
+    }
+   ]
+  },
+  {
+   "name": "Immunoblockers - Doc's Dosage",
+   "character": null,
+   "title": "Immunoblockers - Doc's Dosage",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Envar"
+   ],
+   "path": "cards/Immunoblockers/Docs_Dosage",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2131798361875394794",
+     "date": "2026-12-12",
+     "url": "https://x.com/Cyberpunk_TCG/status/2131798361875394794"
+    }
+   ]
   },
   {
    "name": "Industrial Assembly",
@@ -2637,7 +3403,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 004",
+   "printings": "Edgerunner Open S 1 Nova 004; Edgerunner Open S 1 Regional stamp 008",
    "artists": [
     "Alexander Dudar"
    ],
@@ -2646,11 +3412,127 @@
     {
      "file": "nova-004.webp",
      "printing": "Nova Rare 004 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-regional-008.webp",
+     "printing": "Regional stamp 008 (Edgerunner Open S 1)"
     }
    ],
    "artstation": [],
    "link_only_art": [],
    "reveals": []
+  },
+  {
+   "name": "Jack In",
+   "character": null,
+   "title": "Jack In",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Winking Studio"
+   ],
+   "path": "cards/Jack_In",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2126149428658524458",
+     "date": "2026-11-27",
+     "url": "https://x.com/Cyberpunk_TCG/status/2126149428658524458"
+    }
+   ]
+  },
+  {
+   "name": "Jaw Mask - Kiwi's Voice",
+   "character": null,
+   "title": "Jaw Mask - Kiwi's Voice",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Polar Engine Studio"
+   ],
+   "path": "cards/Jaw_Mask/Kiwis_Voice",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2125349512029855930",
+     "date": "2026-11-24",
+     "url": "https://x.com/Cyberpunk_TCG/status/2125349512029855930"
+    }
+   ]
+  },
+  {
+   "name": "Jorogumo Racer",
+   "character": null,
+   "title": "Jorogumo Racer",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "TOPDOG Entertainment"
+   ],
+   "path": "cards/Jorogumo_Racer",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2126724670254657743",
+     "date": "2026-11-28",
+     "url": "https://x.com/Cyberpunk_TCG/status/2126724670254657743"
+    }
+   ]
+  },
+  {
+   "name": "Lullaby-bye",
+   "character": null,
+   "title": "Lullaby-bye",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Duckmeat Woohoo"
+   ],
+   "path": "cards/Lullaby-bye",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2135423360410562664",
+     "date": "2026-12-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2135423360410562664"
+    }
+   ]
   },
   {
    "name": "Mandibular Upgrade",
@@ -2659,7 +3541,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 006",
+   "printings": "Night City Brawl S 1 Nova 006; Night City Brawl S 1 Brawl Champ 024",
    "artists": [
     "Lea Leonowicz"
    ],
@@ -2668,6 +3550,10 @@
     {
      "file": "nova-006.webp",
      "printing": "Nova Rare 006 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-024.webp",
+     "printing": "Brawl Champ 024 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2703,7 +3589,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 010; Judge Promos 002",
+   "printings": "Night City Brawl S 1 Nova 010; Judge Promos 002; Night City Brawl S 1 Brawl Champ 028",
    "artists": [
     "Olgierd Ciszak"
    ],
@@ -2716,6 +3602,10 @@
     {
      "file": "judge-002.webp",
      "printing": "Judge Promo 002 (Judge Promos)"
+    },
+    {
+     "file": "champ-brawl-028.webp",
+     "printing": "Brawl Champ 028 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2740,7 +3630,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 002",
+   "printings": "Night City Brawl S 1 Nova 002; Night City Brawl S 1 Brawl Champ 020",
    "artists": [
     "CD PROJEKT RED"
    ],
@@ -2749,6 +3639,10 @@
     {
      "file": "nova-002.webp",
      "printing": "Nova Rare 002 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-020.webp",
+     "printing": "Brawl Champ 020 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2775,7 +3669,41 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2129261265797165347",
+     "date": "2026-12-05",
+     "url": "https://x.com/Cyberpunk_TCG/status/2129261265797165347"
+    }
+   ]
+  },
+  {
+   "name": "Multi-Optic Mount - Faraday's Vision",
+   "character": null,
+   "title": "Multi-Optic Mount - Faraday's Vision",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Dardo Studios"
+   ],
+   "path": "cards/Multi-Optic_Mount/Faradays_Vision",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2129623727516127389",
+     "date": "2026-12-06",
+     "url": "https://x.com/Cyberpunk_TCG/status/2129623727516127389"
+    }
+   ]
   },
   {
    "name": "NetWatch Netdriver",
@@ -2784,7 +3712,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 017",
+   "printings": "Night City Brawl S 1 Nova 017; Night City Brawl S 1 Brawl Champ 035",
    "artists": [
     "Mooncolony"
    ],
@@ -2793,6 +3721,10 @@
     {
      "file": "nova-017.webp",
      "printing": "Nova Rare 017 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-035.webp",
+     "printing": "Brawl Champ 035 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2812,7 +3744,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 006",
+   "printings": "Edgerunner Open S 1 Nova 006; Edgerunner Open S 1 Regional stamp 010",
    "artists": [
     "Mattia De Iulis"
    ],
@@ -2821,11 +3753,71 @@
     {
      "file": "nova-006.webp",
      "printing": "Nova Rare 006 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-regional-010.webp",
+     "printing": "Regional stamp 010 (Edgerunner Open S 1)"
     }
    ],
    "artstation": [],
    "link_only_art": [],
    "reveals": []
+  },
+  {
+   "name": "Prototype Cyberskeleton - Smasher's Reject",
+   "character": null,
+   "title": "Prototype Cyberskeleton - Smasher's Reject",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "KAINONAUT"
+   ],
+   "path": "cards/Prototype_Cyberskeleton/Smashers_Reject",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2133611913674199454",
+     "date": "2026-12-17",
+     "url": "https://x.com/Cyberpunk_TCG/status/2133611913674199454"
+    }
+   ]
+  },
+  {
+   "name": "Radical Sluggers",
+   "character": null,
+   "title": "Radical Sluggers",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Winking Studio"
+   ],
+   "path": "cards/Radical_Sluggers",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2116576776625197488",
+     "date": "2026-10-31",
+     "url": "https://x.com/Cyberpunk_TCG/status/2116576776625197488"
+    }
+   ]
   },
   {
    "name": "Riding Nomad",
@@ -2852,6 +3844,34 @@
      "id": "2031052638674952550",
      "date": "2026-03-09",
      "url": "https://x.com/Cyberpunk_TCG/status/2031052638674952550"
+    }
+   ]
+  },
+  {
+   "name": "Rustline Devil",
+   "character": null,
+   "title": "Rustline Devil",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Mooncolony"
+   ],
+   "path": "cards/Rustline_Devil",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2122450234991087649",
+     "date": "2026-11-16",
+     "url": "https://x.com/Cyberpunk_TCG/status/2122450234991087649"
     }
    ]
   },
@@ -2888,13 +3908,41 @@
    ]
   },
   {
+   "name": "Santo Domingo Netrunner",
+   "character": null,
+   "title": "Santo Domingo Netrunner",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Envar"
+   ],
+   "path": "cards/Santo_Domingo_Netrunner",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2118389494332207543",
+     "date": "2026-11-05",
+     "url": "https://x.com/Cyberpunk_TCG/status/2118389494332207543"
+    }
+   ]
+  },
+  {
    "name": "Satori - Sword of Saburo",
    "character": null,
    "title": "Satori - Sword of Saburo",
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 003",
+   "printings": "Night City Brawl S 1 Nova 003; Night City Brawl S 1 Brawl Champ 021",
    "artists": [
     "Ivan Shavrin"
    ],
@@ -2903,6 +3951,10 @@
     {
      "file": "nova-003.webp",
      "printing": "Nova Rare 003 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-021.webp",
+     "printing": "Brawl Champ 021 (Night City Brawl S 1)"
     }
    ],
    "artstation": [
@@ -2923,7 +3975,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 005; Judge Promos 001",
+   "printings": "Night City Brawl S 1 Nova 005; Judge Promos 001; Night City Brawl S 1 Brawl Champ 023",
    "artists": [
     "Luca Claretti"
    ],
@@ -2936,6 +3988,10 @@
     {
      "file": "judge-001.webp",
      "printing": "Judge Promo 001 (Judge Promos)"
+    },
+    {
+     "file": "champ-brawl-023.webp",
+     "printing": "Brawl Champ 023 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -2962,7 +4018,97 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2134335386801340591",
+     "date": "2026-12-19",
+     "url": "https://x.com/Cyberpunk_TCG/status/2134335386801340591"
+    }
+   ]
+  },
+  {
+   "name": "Shingen",
+   "character": null,
+   "title": "Shingen",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Mooncolony"
+   ],
+   "path": "cards/Shingen",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2133322179794153821",
+     "date": "2026-12-16",
+     "url": "https://x.com/Cyberpunk_TCG/status/2133322179794153821"
+    }
+   ]
+  },
+  {
+   "name": "Thickskulls",
+   "character": null,
+   "title": "Thickskulls",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Bad Moon Art Studio"
+   ],
+   "path": "cards/Thickskulls",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2124624429879644390",
+     "date": "2026-11-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2124624429879644390"
+    }
+   ]
+  },
+  {
+   "name": "Trip Mine",
+   "character": null,
+   "title": "Trip Mine",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Envar"
+   ],
+   "path": "cards/Trip_Mine",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2116939281998463190",
+     "date": "2026-11-01",
+     "url": "https://x.com/Cyberpunk_TCG/status/2116939281998463190"
+    }
+   ]
   },
   {
    "name": "Trust No One",
@@ -2971,7 +4117,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 007",
+   "printings": "Edgerunner Open S 1 Nova 007; Edgerunner Open S 1 Regional stamp 011",
    "artists": [
     "Jesús Hervás"
    ],
@@ -2980,6 +4126,10 @@
     {
      "file": "nova-007.webp",
      "printing": "Nova Rare 007 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "eor-regional-011.webp",
+     "printing": "Regional stamp 011 (Edgerunner Open S 1)"
     }
    ],
    "artstation": [],
@@ -3004,7 +4154,7 @@
    "type": "Program",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 013",
+   "printings": "Night City Brawl S 1 Nova 013; Night City Brawl S 1 Brawl Champ 031",
    "artists": [
     "Olgierd Ciszak"
    ],
@@ -3013,6 +4163,10 @@
     {
      "file": "nova-013.webp",
      "printing": "Nova Rare 013 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-031.webp",
+     "printing": "Brawl Champ 031 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],
@@ -3027,6 +4181,34 @@
      "id": "2094818256083136935",
      "date": "2026-09-01",
      "url": "https://x.com/Cyberpunk_TCG/status/2094818256083136935"
+    }
+   ]
+  },
+  {
+   "name": "Weapon Glitch",
+   "character": null,
+   "title": "Weapon Glitch",
+   "type": null,
+   "rarity": "Preview",
+   "number": null,
+   "printings": "Edgerunners: Burn Bright (art preview)",
+   "artists": [
+    "Bad Moon Art Studio"
+   ],
+   "path": "cards/Weapon_Glitch",
+   "images": [
+    {
+     "file": "art-preview.jpg",
+     "printing": "Burn Bright art preview"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2127449835443720665",
+     "date": "2026-11-30",
+     "url": "https://x.com/Cyberpunk_TCG/status/2127449835443720665"
     }
    ]
   },
@@ -3050,7 +4232,13 @@
    ],
    "artstation": [],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [
+    {
+     "id": "2122012906518622720",
+     "date": "2026-11-15",
+     "url": "https://x.com/Cyberpunk_TCG/status/2122012906518622720"
+    }
+   ]
   },
   {
    "name": "Wraith Marauders",
@@ -3059,7 +4247,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 011",
+   "printings": "Night City Brawl S 1 Nova 011; Night City Brawl S 1 Brawl Champ 029",
    "artists": [
     "Daniel Valaisis"
    ],
@@ -3068,6 +4256,10 @@
     {
      "file": "nova-011.webp",
      "printing": "Nova Rare 011 (Night City Brawl S 1)"
+    },
+    {
+     "file": "champ-brawl-029.webp",
+     "printing": "Brawl Champ 029 (Night City Brawl S 1)"
     }
    ],
    "artstation": [],

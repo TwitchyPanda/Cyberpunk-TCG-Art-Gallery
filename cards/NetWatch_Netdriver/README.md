@@ -2,7 +2,7 @@
 
 **Type:** Gear  
 **Rarity:** Nova  
-**Printings:** Night City Brawl S 1 Nova 017  
+**Printings:** Night City Brawl S 1 Nova 017; Night City Brawl S 1 Brawl Champ 035  
 **Illustrated by:** Mooncolony
 
 ## Images in this folder
@@ -10,8 +10,9 @@
 | File | Printing |
 |---|---|
 | [nova-017.webp](nova-017.webp) | Nova Rare 017 (Night City Brawl S 1) |
+| [champ-brawl-035.webp](champ-brawl-035.webp) | Brawl Champ 035 (Night City Brawl S 1) |
 
-<p><img src="nova-017.webp" width="220" alt="Nova Rare 017 (Night City Brawl S 1)"></p>
+<p><img src="nova-017.webp" width="220" alt="Nova Rare 017 (Night City Brawl S 1)"> <img src="champ-brawl-035.webp" width="220" alt="Brawl Champ 035 (Night City Brawl S 1)"></p>
 
 ## Official reveals
 

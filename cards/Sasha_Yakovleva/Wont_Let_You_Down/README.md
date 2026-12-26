@@ -2,8 +2,8 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Secret #169  
-**Printings:** Beta Iconic Secret β169; Retail Iconic Secret 169  
-**Illustrated by:** Divebound
+**Printings:** Beta Iconic Secret β169; Retail Iconic Secret 169; Beta Secret β109; Retail Secret 109  
+**Illustrated by:** Divebound, Łukasz Poller
 
 ## Images in this folder
 
@@ -11,8 +11,10 @@
 |---|---|
 | [beta-169.webp](beta-169.webp) | Beta Iconic #169 |
 | [retail-169.webp](retail-169.webp) | Retail Iconic #169 |
+| [beta-secret-109.webp](beta-secret-109.webp) | Beta Secret #109 |
+| [retail-secret-109.webp](retail-secret-109.webp) | Retail Secret #109 |
 
-<p><img src="beta-169.webp" width="220" alt="Beta Iconic #169"> <img src="retail-169.webp" width="220" alt="Retail Iconic #169"></p>
+<p><img src="beta-169.webp" width="220" alt="Beta Iconic #169"> <img src="retail-169.webp" width="220" alt="Retail Iconic #169"> <img src="beta-secret-109.webp" width="220" alt="Beta Secret #109"> <img src="retail-secret-109.webp" width="220" alt="Retail Secret #109"></p>
 
 ## Full art (linked, not copied)
 

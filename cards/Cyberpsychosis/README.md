@@ -2,7 +2,7 @@
 
 **Type:** Program  
 **Rarity:** Nova  
-**Printings:** Night City Brawl S 1 Nova 008  
+**Printings:** Night City Brawl S 1 Nova 008; Night City Brawl S 1 Brawl Champ 026  
 **Illustrated by:** Michal Ivan
 
 ## Images in this folder
@@ -10,8 +10,9 @@
 | File | Printing |
 |---|---|
 | [nova-008.webp](nova-008.webp) | Nova Rare 008 (Night City Brawl S 1) |
+| [champ-brawl-026.webp](champ-brawl-026.webp) | Brawl Champ 026 (Night City Brawl S 1) |
 
-<p><img src="nova-008.webp" width="220" alt="Nova Rare 008 (Night City Brawl S 1)"></p>
+<p><img src="nova-008.webp" width="220" alt="Nova Rare 008 (Night City Brawl S 1)"> <img src="champ-brawl-026.webp" width="220" alt="Brawl Champ 026 (Night City Brawl S 1)"></p>
 
 ## Official reveals
 

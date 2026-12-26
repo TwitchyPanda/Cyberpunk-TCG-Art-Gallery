@@ -2,7 +2,7 @@
 
 **Type:** Unit  
 **Rarity:** Iconic Other #160  
-**Printings:** Beta Iconic Other β160; Night City Showdown S1 Nova 002; Retail Iconic Other 160  
+**Printings:** Beta Iconic Other β160; Night City Showdown S1 Nova 002; Retail Iconic Other 160; Night City Showdown S1 Showdown Champ 004  
 **Illustrated by:** Toni Infante, Łukasz Poller, Dardo Studios
 
 ## Images in this folder
@@ -12,8 +12,9 @@
 | [beta-160.webp](beta-160.webp) | Beta Iconic #160 |
 | [retail-160.webp](retail-160.webp) | Retail Iconic #160 |
 | [nova-002.webp](nova-002.webp) | Nova Rare 002 (Night City Showdown S1) |
+| [champ-showdown-004.webp](champ-showdown-004.webp) | Showdown Champ 004 (Night City Showdown S1) |
 
-<p><img src="beta-160.webp" width="220" alt="Beta Iconic #160"> <img src="retail-160.webp" width="220" alt="Retail Iconic #160"> <img src="nova-002.webp" width="220" alt="Nova Rare 002 (Night City Showdown S1)"></p>
+<p><img src="beta-160.webp" width="220" alt="Beta Iconic #160"> <img src="retail-160.webp" width="220" alt="Retail Iconic #160"> <img src="nova-002.webp" width="220" alt="Nova Rare 002 (Night City Showdown S1)"> <img src="champ-showdown-004.webp" width="220" alt="Showdown Champ 004 (Night City Showdown S1)"></p>
 
 ## Full art (linked, not copied)
 

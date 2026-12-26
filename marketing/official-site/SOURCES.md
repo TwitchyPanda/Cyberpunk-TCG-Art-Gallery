@@ -48,6 +48,13 @@ Downloaded from the official Cyberpunk TCG website. General and retailer assets 
 | [general-assets](general-assets) | Wallpaper_Royce.webp | https://cyberpunktcg.com/marketing-materials |
 | [general-assets](general-assets) | Wallpaper_Smasher_Base.webp | https://cyberpunktcg.com/marketing-materials |
 | [general-assets](general-assets) | Welcome_to_Night_City_Logo.webp | https://cyberpunktcg.com/marketing-materials |
+| [general-assets](general-assets) | EDG-MS02_Pre_Release_Kit.webp | https://cyberpunktcg.com/marketing-materials (saved as WebP) |
+| [general-assets](general-assets) | Booster_Pack_Set_2.webp | https://cyberpunktcg.com/marketing-materials (saved as WebP) |
+| [general-assets](general-assets) | Booster_Box_Set_2.webp | https://cyberpunktcg.com/marketing-materials (saved as WebP) |
+| [general-assets](general-assets) | Burn_Bright_Logo.webp | https://cyberpunktcg.com/marketing-materials (saved as WebP) |
+| [general-assets](general-assets) | Recruitment_Poster_Arasaka.webp | https://cyberpunktcg.com/marketing-materials (saved as WebP, 2000 px wide; the original is print size) |
+| [general-assets](general-assets) | Recruitment_Poster_Aldecaldos.webp | https://cyberpunktcg.com/marketing-materials (saved as WebP, 2000 px wide; the original is print size) |
+| [general-assets](general-assets) | Recruitment_Poster_Maelstrom.webp | https://cyberpunktcg.com/marketing-materials (saved as WebP, 2000 px wide; the original is print size) |
 | [retailer-assets](retailer-assets) | Available_Now_POP_Assets_Now_Available_1080_1080.webp | https://cyberpunktcg.com/marketing-materials |
 | [retailer-assets](retailer-assets) | Available_Now_POP_Assets_Now_Available_1080_1920.webp | https://cyberpunktcg.com/marketing-materials |
 | [retailer-assets](retailer-assets) | Available_Now_POP_Assets_Now_Available_1920_1080.webp | https://cyberpunktcg.com/marketing-materials |

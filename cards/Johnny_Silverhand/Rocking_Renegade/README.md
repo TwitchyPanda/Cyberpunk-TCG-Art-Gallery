@@ -2,8 +2,8 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Secret #168  
-**Printings:** Beta Iconic Secret β168; Retail Iconic Secret 168  
-**Illustrated by:** Divebound
+**Printings:** Beta Iconic Secret β168; Retail Iconic Secret 168; Beta Secret β003; Retail Secret 003  
+**Illustrated by:** Divebound, Daniel Valaisis
 
 ## Images in this folder
 
@@ -11,8 +11,10 @@
 |---|---|
 | [beta-168.webp](beta-168.webp) | Beta Iconic #168 |
 | [retail-168.webp](retail-168.webp) | Retail Iconic #168 |
+| [beta-secret-003.webp](beta-secret-003.webp) | Beta Secret #003 |
+| [retail-secret-003.webp](retail-secret-003.webp) | Retail Secret #003 |
 
-<p><img src="beta-168.webp" width="220" alt="Beta Iconic #168"> <img src="retail-168.webp" width="220" alt="Retail Iconic #168"></p>
+<p><img src="beta-168.webp" width="220" alt="Beta Iconic #168"> <img src="retail-168.webp" width="220" alt="Retail Iconic #168"> <img src="beta-secret-003.webp" width="220" alt="Beta Secret #003"> <img src="retail-secret-003.webp" width="220" alt="Retail Secret #003"></p>
 
 ## Full art (linked, not copied)
 

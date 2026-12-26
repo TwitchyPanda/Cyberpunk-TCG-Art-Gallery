@@ -46,7 +46,7 @@ BACK = "[← Back to the gallery](../README.md)\n\n"
 
 # Iconics: beta and retail side by side
 out = ["# Iconics\n\n" + BACK + "Beta on the left, retail on the right. Click a card for its page.\n\n"
-       "**Jump to:** [Legends](#iconic-legends) · [Others](#iconic-others) · [Secrets](#iconic-secrets)"]
+       "**Jump to:** [Legends](#iconic-legends) · [Others](#iconic-others) · [Secrets](#iconic-secrets) · [Secrets, regular art](#secrets-regular-art)"]
 used = set()
 for rarity, head in (("Iconic Legend", "Iconic Legends"), ("Iconic Other", "Iconic Others"), ("Iconic Secret", "Iconic Secrets")):
     cells = []
@@ -57,6 +57,11 @@ for rarity, head in (("Iconic Legend", "Iconic Legends"), ("Iconic Other", "Icon
                     cells.append((f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{kind} {'β' if kind == 'Beta' else ''}{c['number']}"))
                     used.add((c["path"], i["file"]))
     out.append(f"## {head}\n\n{grid(cells)}")
+cells = []
+for c, i, m in sorted(images(r"^(Beta|Retail) Secret #(\d+)$"), key=lambda x: (x[2][2], x[2][1])):
+    cells.append((f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{m[1]} {'β' if m[1] == 'Beta' else ''}{m[2]}"))
+    used.add((c["path"], i["file"]))
+out.append(f"## Secrets, regular art\n\n{grid(cells)}")
 write("browse/iconics.md", "\n\n".join(out))
 
 # Nova promos, by the set they came from
@@ -74,12 +79,31 @@ write("browse/nova-promos.md", "\n\n".join(out))
 
 # Edgerunners: Burn Bright and Judge Promos
 for path, head, intro, pattern, small in (
-        ("burn-bright", "Edgerunners: Burn Bright", "Set 2, cards revealed so far.", r"^Edgerunners: Burn Bright (.+) #(\d+)$", lambda m: f"{m[1]} {m[2]}"),
+        ("burn-bright", "Edgerunners: Burn Bright", "Set 2. Full cards first, then [art previews](#art-previews).", r"^Edgerunners: Burn Bright (.+) #(\d+)$", lambda m: f"{m[1]} {m[2]}"),
         ("judge-promos", "Judge promos", "Cards with the JUDGE stamp, from the Judge Promos, Night City Brawl and Night City Showdown sets.", r"^Judge Promo (\d+) \((.+)\)", lambda m: f"{m[2]} {m[1]}")):
     found = sorted(images(pattern), key=lambda x: x[2].groups()[::-1] if path == "judge-promos" else x[2][2])
     used |= {(c["path"], i["file"]) for c, i, _ in found}
     write(f"browse/{path}.md", f"# {head}\n\n{BACK}{intro}\n\n" + grid(
         [(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), small(m)) for c, i, m in found]))
+
+# Burn Bright art shown before the full cards, oldest first (added under the full cards)
+previews = sorted(images(r"^Burn Bright art preview( \(Iconic\))?$"), key=lambda x: x[0]["reveals"][0]["date"])
+used |= {(c["path"], i["file"]) for c, i, _ in previews}
+with open(os.path.join(ROOT, "browse/burn-bright.md"), "a", encoding="utf-8", newline="\n") as f:
+    f.write("\n## Art previews\n\nOfficial art for cards that haven't been shown in full yet.\n\n" + grid(
+        [(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), "Iconic art" if m[1] else "Art") for c, i, m in previews]) + "\n")
+
+# Prize and event stamps
+STAMPS = (("Night City Brawl Champ", r"^Brawl Champ (\d+)"), ("Night City Showdown Champ", r"^Showdown Champ (\d+)"),
+          ("Edgerunner Open Regional", r"^Regional stamp (\d+)"), ("Edgerunner Open Finalist", r"^Finalist (\d+)"),
+          ("Edgerunner Open Champion", r"^Champion (\d+)"))
+out = [f"# Prize stamps\n\n{BACK}Promos with a prize or event stamp on art that's also on the regular promo.\n\n**Jump to:** "
+       + " · ".join(f"[{h}](#{slug(h)})" for h, _ in STAMPS)]
+for head, pattern in STAMPS:
+    found = sorted(images(pattern), key=lambda x: x[2][1])
+    used |= {(c["path"], i["file"]) for c, i, _ in found}
+    out.append(f"## {head}\n\n" + grid([(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), m[1]) for c, i, m in found]))
+write("browse/prize-stamps.md", "\n\n".join(out))
 
 missing = [(c["path"], i["file"]) for c in CARDS for i in c["images"] if (c["path"], i["file"]) not in used]
 if missing:
@@ -130,7 +154,7 @@ for m, ps in months.items():
           "| Date | Post | Card | Links |\n|---|---|---|---|\n" + "\n".join(rows))
 order = sorted(months, reverse=True)
 write("marketing/x-posts/README.md", f"# Official X posts\n\n[← Back to marketing](../README.md)\n\nImages from {len(posts)} posts by "
-      "[@Cyberpunk_TCG](https://x.com/Cyberpunk_TCG), sorted by month. The full list is in [posts.csv](posts.csv).\n\n| Month | Posts |\n|---|---|\n"
+      "[@Cyberpunk_TCG](https://x.com/Cyberpunk_TCG), sorted by month. From October 25, 2026 on, only the card art reveals are saved. The full list is in [posts.csv](posts.csv).\n\n| Month | Posts |\n|---|---|\n"
       + "\n".join(f"| [{label(m)}]({m}) | {len(months[m])} |" for m in order))
 write("marketing/README.md", "# Official marketing images\n\n[← Back to the gallery](../README.md)\n\n| Folder | What's in it |\n|---|---|\n"
       f"| [X posts](x-posts) | {len(posts)} posts from the official account, {label(order[-1])} to {label(order[0])}, by month |\n"

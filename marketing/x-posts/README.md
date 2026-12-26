@@ -2,11 +2,13 @@
 
 [← Back to marketing](../README.md)
 
-Images from 366 posts by [@Cyberpunk_TCG](https://x.com/Cyberpunk_TCG), sorted by month. The full list is in [posts.csv](posts.csv).
+Images from 408 posts by [@Cyberpunk_TCG](https://x.com/Cyberpunk_TCG), sorted by month. From October 25, 2026 on, only the card art reveals are saved. The full list is in [posts.csv](posts.csv).
 
 | Month | Posts |
 |---|---|
-| [October 2026](2026-10) | 36 |
+| [December 2026](2026-12) | 20 |
+| [November 2026](2026-11) | 17 |
+| [October 2026](2026-10) | 41 |
 | [September 2026](2026-09) | 37 |
 | [August 2026](2026-08) | 42 |
 | [July 2026](2026-07) | 41 |

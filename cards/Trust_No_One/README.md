@@ -2,7 +2,7 @@
 
 **Type:** Program  
 **Rarity:** Nova  
-**Printings:** Edgerunner Open S 1 Nova 007  
+**Printings:** Edgerunner Open S 1 Nova 007; Edgerunner Open S 1 Regional stamp 011  
 **Illustrated by:** Jesús Hervás
 
 ## Images in this folder
@@ -10,8 +10,9 @@
 | File | Printing |
 |---|---|
 | [nova-007.webp](nova-007.webp) | Nova Rare 007 (Edgerunner Open S 1) |
+| [eor-regional-011.webp](eor-regional-011.webp) | Regional stamp 011 (Edgerunner Open S 1) |
 
-<p><img src="nova-007.webp" width="220" alt="Nova Rare 007 (Edgerunner Open S 1)"></p>
+<p><img src="nova-007.webp" width="220" alt="Nova Rare 007 (Edgerunner Open S 1)"> <img src="eor-regional-011.webp" width="220" alt="Regional stamp 011 (Edgerunner Open S 1)"></p>
 
 ## Official reveals
 
