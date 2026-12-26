@@ -24,7 +24,7 @@ This is not affiliated with or endorsed by CD PROJEKT RED or WeirdCo.
 
 | Looking for | Go to |
 |---|---|
-| A card by name | [All cards, A to Z](cards) |
+| Individual Cards by Name | [All cards, A to Z](cards) |
 | An artist | [Artists](browse/artists.md) |
 | Full artwork | [ArtStation links](browse/art-links.md) |
 | Every Iconic in one image | [beta and retail](grids/beta-retail-iconics-watermarked-2026-10-29.jpg) · [beta](grids/beta-iconics.jpg) · [retail](grids/retail-iconics-2026-10-29.jpg) |
