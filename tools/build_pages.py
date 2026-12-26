@@ -44,25 +44,23 @@ def images(pattern):
 
 BACK = "[← Back to the gallery](../README.md)\n\n"
 
-# Iconics: beta and retail side by side
-out = ["# Iconics\n\n" + BACK + "Beta on the left, retail on the right. Click a card for its page.\n\n"
-       "**Jump to:** [Legends](#iconic-legends) · [Others](#iconic-others) · [Secrets](#iconic-secrets) · [Secrets, regular art](#secrets-regular-art)"]
+# Welcome to Night City: beta cards first, then retail
+GROUPS = (("Iconic Legend", "Iconic Legends"), ("Iconic Other", "Iconic Others"), ("Iconic Secret", "Iconic Secrets"),
+          ("Secret", "Secrets, regular art"))
+out = [f"# Welcome to Night City\n\n{BACK}Set 1. [Beta Iconics](#beta-iconics) first, then [retail Iconics](#retail-iconics).\n\n"
+       + "\n\n".join(f"**{kind}:** " + " · ".join(f"[{h.removeprefix('Iconic ')}](#{kind.lower()}-{h.lower().replace(',', '').replace(' ', '-')})"
+                                                 for _, h in GROUPS) for kind in ("Beta", "Retail"))]
 used = set()
-for rarity, head in (("Iconic Legend", "Iconic Legends"), ("Iconic Other", "Iconic Others"), ("Iconic Secret", "Iconic Secrets")):
-    cells = []
-    for c in sorted((c for c in CARDS if c["rarity"] == rarity), key=lambda c: c["number"]):
-        for kind in ("Beta", "Retail"):
-            for i in c["images"]:
-                if i["printing"].startswith(kind + " Iconic"):
-                    cells.append((f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{kind} {'β' if kind == 'Beta' else ''}{c['number']}"))
-                    used.add((c["path"], i["file"]))
-    out.append(f"## {head}\n\n{grid(cells)}")
-cells = []
-for c, i, m in sorted(images(r"^(Beta|Retail) Secret #(\d+)$"), key=lambda x: (x[2][2], x[2][1])):
-    cells.append((f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{m[1]} {'β' if m[1] == 'Beta' else ''}{m[2]}"))
-    used.add((c["path"], i["file"]))
-out.append(f"## Secrets, regular art\n\n{grid(cells)}")
-write("browse/iconics.md", "\n\n".join(out))
+for kind in ("Beta", "Retail"):
+    out.append(f"## {kind} Iconics")
+    for rarity, head in GROUPS:
+        cells = []
+        for c, i, m in sorted(images(rf"^{kind} {'Secret' if rarity == 'Secret' else 'Iconic'} #(\d+)"), key=lambda x: x[2][1]):
+            if rarity in ("Secret", c["rarity"]):
+                cells.append((f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{rarity} {'β' if kind == 'Beta' else ''}{m[1]}"))
+                used.add((c["path"], i["file"]))
+        out.append(f"### {kind} {head}\n\n{grid(cells)}")
+write("browse/welcome-to-night-city.md", "\n\n".join(out))
 
 # Nova promos, by the set they came from
 groups = defaultdict(list)
