@@ -8,10 +8,11 @@ This is not affiliated with or endorsed by CD PROJEKT RED or WeirdCo.
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="browse/welcome-to-night-city.md"><img src="cards/Johnny_Silverhand/Rocking_Renegade/retail-168.webp" width="190" alt="Welcome to Night City"></a><br><b><a href="browse/welcome-to-night-city.md">Welcome to Night City</a></b><br><sub>Set 1 cards and art previews for both beta + retail arts</sub></td>
-<td align="center" valign="top" width="25%"><a href="browse/burn-bright.md"><img src="cards/See_What_I_See/burn-bright-147.webp" width="190" alt="Edgerunners: Burn Bright"></a><br><b><a href="browse/burn-bright.md">Edgerunners: Burn Bright</a></b><br><sub>Set 2 cards and art previews</sub></td>
-<td align="center" valign="top" width="25%"><a href="browse/nova-promos.md"><img src="cards/David_Martinez/Built_Different/nova-003.webp" width="190" alt="Nova promos"></a><br><b><a href="browse/nova-promos.md">Nova promos</a></b><br><sub>Grouped by promo set</sub></td>
-<td align="center" valign="top" width="25%"><a href="browse/judge-promos.md"><img src="cards/MaxTac_Squadron/judge-002.webp" width="190" alt="Judge promos"></a><br><b><a href="browse/judge-promos.md">Judge promos</a></b><br><sub>Judge-stamped cards</sub></td>
+<td align="center" valign="top" width="20%"><a href="browse/welcome-to-night-city.md"><img src="cards/Johnny_Silverhand/Rocking_Renegade/retail-168.webp" width="160" alt="Welcome to Night City"></a><br><b><a href="browse/welcome-to-night-city.md">Welcome to Night City</a></b><br><sub>Set 1 cards and art previews for both beta + retail arts</sub></td>
+<td align="center" valign="top" width="20%"><a href="browse/burn-bright.md"><img src="cards/See_What_I_See/burn-bright-147.webp" width="160" alt="Edgerunners: Burn Bright"></a><br><b><a href="browse/burn-bright.md">Edgerunners: Burn Bright</a></b><br><sub>Set 2 cards and art previews</sub></td>
+<td align="center" valign="top" width="20%"><a href="browse/nova-promos.md"><img src="cards/David_Martinez/Built_Different/nova-003.webp" width="160" alt="Nova promos"></a><br><b><a href="browse/nova-promos.md">Nova promos</a></b><br><sub>Grouped by promo set</sub></td>
+<td align="center" valign="top" width="20%"><a href="browse/judge-promos.md"><img src="cards/MaxTac_Squadron/judge-002.webp" width="160" alt="Judge promos"></a><br><b><a href="browse/judge-promos.md">Judge promos</a></b><br><sub>Judge-stamped cards</sub></td>
+<td align="center" valign="top" width="20%"><a href="browse/edgerunner-open-serialized.md"><img src="cards/V/Streetkid/eor-serialized-033.webp" width="160" alt="Edgerunner Open Serialized Cards"></a><br><b><a href="browse/edgerunner-open-serialized.md">Edgerunner Open Serialized Cards</a></b><br><sub>Serialized Cards from EOR events</sub></td>
 </tr>
 </table>
 

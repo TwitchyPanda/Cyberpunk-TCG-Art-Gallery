@@ -2,7 +2,7 @@
 
 **Type:** Legend  
 **Rarity:** Nova  
-**Printings:** Box Toppers - Retail Nova 001  
+**Printings:** Box Toppers - Retail Nova 001; Edgerunner Open S 1 Serialized /99 034  
 **Illustrated by:** Vincenzo Riccardi
 
 ## Images in this folder
@@ -10,8 +10,9 @@
 | File | Printing |
 |---|---|
 | [nova-001.webp](nova-001.webp) | Nova Rare 001 (Box Toppers - Retail) |
+| [eor-serialized-034.webp](eor-serialized-034.webp) | Serialized /99 034 (Edgerunner Open S 1) |
 
-<p><img src="nova-001.webp" width="220" alt="Nova Rare 001 (Box Toppers - Retail)"></p>
+<p><img src="nova-001.webp" width="220" alt="Nova Rare 001 (Box Toppers - Retail)"> <img src="eor-serialized-034.webp" width="220" alt="Serialized /99 034 (Edgerunner Open S 1)"></p>
 
 ## Full art (linked, not copied)
 

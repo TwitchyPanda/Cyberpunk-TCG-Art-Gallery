@@ -116,6 +116,12 @@ with open(os.path.join(ROOT, "browse/burn-bright.md"), "a", encoding="utf-8", ne
     f.write("\n## Art previews\n\nOfficial art for cards that haven't been shown in full yet.\n\n" + grid(
         [(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), "Iconic art" if m[1] else "Art") for c, i, m in previews]) + "\n")
 
+# Serialized Edgerunner Open cards. 028 and 029-054 are numbered; some of them are also listed as Nova promos
+found = sorted(((c, i, m) for c, i, m in images(r"^(?:Serialized /99|Nova Rare) (\d+) \(Edgerunner Open S 1\)$") if "028" <= m[1] <= "054"), key=lambda x: x[2][1])
+used |= {(c["path"], i["file"]) for c, i, _ in found}
+write("browse/edgerunner-open-serialized.md", f"# Edgerunner Open Serialized Cards\n\n{BACK}Serialized Cards from EOR events\n\n" + grid(
+    [(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{m[1]}, numbered /{200 if m[1] == '028' else 99}") for c, i, m in found]))
+
 # Prize and event stamps
 STAMPS = (("Night City Brawl Champ", r"^Brawl Champ (\d+)"), ("Night City Showdown Champ", r"^Showdown Champ (\d+)"),
           ("Edgerunner Open Regional", r"^Regional stamp (\d+)"), ("Edgerunner Open Finalist", r"^Finalist (\d+)"),

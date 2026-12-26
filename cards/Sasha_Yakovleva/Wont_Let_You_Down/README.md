@@ -2,7 +2,7 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Secret #169  
-**Printings:** Beta Iconic Secret β169; Retail Iconic Secret 169; Welcome to Night City Secret 109 (beta and retail)  
+**Printings:** Beta Iconic Secret β169; Retail Iconic Secret 169; Welcome to Night City Secret 109 (beta and retail); Edgerunner Open S 1 Serialized /99 052  
 **Illustrated by:** Divebound, Łukasz Poller
 
 ## Images in this folder
@@ -12,9 +12,10 @@
 | [beta-169.webp](beta-169.webp) | Beta Iconic #169 |
 | [retail-169.webp](retail-169.webp) | Retail Iconic #169 |
 | [set1-109.webp](set1-109.webp) | Welcome to Night City Secret #109 (beta and retail) |
+| [eor-serialized-052.webp](eor-serialized-052.webp) | Serialized /99 052 (Edgerunner Open S 1) |
 | [art-preview.jpg](art-preview.jpg) | Set 1 art preview, shared #109 |
 
-<p><img src="beta-169.webp" width="220" alt="Beta Iconic #169"> <img src="retail-169.webp" width="220" alt="Retail Iconic #169"> <img src="set1-109.webp" width="220" alt="Welcome to Night City Secret #109 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #109"></p>
+<p><img src="beta-169.webp" width="220" alt="Beta Iconic #169"> <img src="retail-169.webp" width="220" alt="Retail Iconic #169"> <img src="set1-109.webp" width="220" alt="Welcome to Night City Secret #109 (beta and retail)"> <img src="eor-serialized-052.webp" width="220" alt="Serialized /99 052 (Edgerunner Open S 1)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #109"></p>
 
 ## Full art (linked, not copied)
 

@@ -2,7 +2,7 @@
 
 **Type:** Legend  
 **Rarity:** Nova  
-**Printings:** Box Toppers - Retail Nova 005  
+**Printings:** Box Toppers - Retail Nova 005; Edgerunner Open S 1 Serialized /99 050  
 **Illustrated by:** Ito (Kirby's Comic Art), Envar
 
 ## Images in this folder
@@ -10,8 +10,9 @@
 | File | Printing |
 |---|---|
 | [nova-005.webp](nova-005.webp) | Nova Rare 005 (Box Toppers - Retail) |
+| [eor-serialized-050.webp](eor-serialized-050.webp) | Serialized /99 050 (Edgerunner Open S 1) |
 
-<p><img src="nova-005.webp" width="220" alt="Nova Rare 005 (Box Toppers - Retail)"></p>
+<p><img src="nova-005.webp" width="220" alt="Nova Rare 005 (Box Toppers - Retail)"> <img src="eor-serialized-050.webp" width="220" alt="Serialized /99 050 (Edgerunner Open S 1)"></p>
 
 ## Full art (linked, not copied)
 
