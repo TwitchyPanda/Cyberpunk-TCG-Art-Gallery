@@ -434,7 +434,6 @@
    "number": "111",
    "printings": "Judge Promos 003; Welcome to Night City Uncommon 111 (beta and retail)",
    "artists": [
-    "Lukasz Wiktorzak",
     "Łukasz Wiktorzak"
    ],
    "path": "cards/Delamain/Rideshare_AI",
@@ -1261,8 +1260,15 @@
      "printing": "The Heist Starter Deck Epic #011 (beta and retail)"
     }
    ],
-   "artstation": [],
-   "link_only_art": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/rlaL9O"
+   ],
+   "link_only_art": [
+    {
+     "what": "Full art (ArtStation)",
+     "by": "ArtStation"
+    }
+   ],
    "reveals": [
     {
      "id": "2018036649968443888",
@@ -3312,8 +3318,15 @@
      "printing": "The Heist Starter Deck Epic #001 (beta and retail)"
     }
    ],
-   "artstation": [],
-   "link_only_art": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/rlaL9O"
+   ],
+   "link_only_art": [
+    {
+     "what": "Full art (ArtStation)",
+     "by": "ArtStation"
+    }
+   ],
    "reveals": [
     {
      "id": "2018369166386880651",

@@ -13,7 +13,7 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [Bootleg Black Sapphire Show](../cards/Bootleg_Black_Sapphire_Show) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
 | [Caught in the Crossfire](../cards/Caught_in_the_Crossfire) | Grafit Studio | [ArtStation](https://www.artstation.com/artwork/QxxJZE) |
 | [Delamain Cab](../cards/Delamain_Cab) | Daniel Valaisis, CD PROJEKT RED | [ArtStation](https://www.artstation.com/artwork/18k3P2) |
-| [Delamain: Rideshare AI](../cards/Delamain/Rideshare_AI) | Lukasz Wiktorzak, Łukasz Wiktorzak | [ArtStation](https://www.artstation.com/artwork/mOA9z9) |
+| [Delamain: Rideshare AI](../cards/Delamain/Rideshare_AI) | Łukasz Wiktorzak | [ArtStation](https://www.artstation.com/artwork/mOA9z9) |
 | [Dexter DeShawn: Off the Grid](../cards/Dexter_DeShawn/Off_the_Grid) | Pandart Studio, TOPDOG Entertainment, Envar | [ArtStation](https://www.artstation.com/artwork/Y8Gzed) |
 | [Dexter DeShawn: One Last Chance](../cards/Dexter_DeShawn/One_Last_Chance) | Gabriel Rubio, Mooncolony | [ArtStation 1](https://www.artstation.com/artwork/5WNGNO) · [ArtStation 2](https://www.artstation.com/artwork/a0AOO2) |
 | [Dum Dum: Maelstrom Triggerman](../cards/Dum_Dum/Maelstrom_Triggerman) | Pandart Studio, Kuya Jaypi, Gaowen Fu, Łukasz Poller | [ArtStation 1](https://www.artstation.com/artwork/DYLV1O) · [ArtStation 2](https://www.artstation.com/artwork/rlxLEG) · [ArtStation 3](https://www.artstation.com/artwork/4NAZbY) |
@@ -22,6 +22,7 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [Gorilla Arms](../cards/Gorilla_Arms) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/a0ARK8) |
 | [Goro Takemura: Hands Unclean](../cards/Goro_Takemura/Hands_Unclean) | Vincenzo Riccardi, Bad Moon Art Studio | [ArtStation 1](https://www.artstation.com/artwork/Bk82D4) · [ArtStation 2](https://www.artstation.com/artwork/Ov8ovJ) |
 | [Goro Takemura: Vengeful Bodyguard](../cards/Goro_Takemura/Vengeful_Bodyguard) | Pandart Studio, Gaowen Fu, Daniel Valaisis | [ArtStation 1](https://www.artstation.com/artwork/rlxLEG) · [ArtStation 2](https://www.artstation.com/artwork/dyE10K) |
+| [Jackie Welles: Pour One Out For Me](../cards/Jackie_Welles/Pour_One_Out_For_Me) | Ito (Kirby's Comic Art), Envar | [ArtStation](https://www.artstation.com/artwork/rlaL9O) |
 | [Johnny Silverhand: Never Stop Fighting](../cards/Johnny_Silverhand/Never_Stop_Fighting) | Dardo Studios, Atomhawk, Łukasz Poller | [ArtStation](https://www.artstation.com/artwork/lERw2k) |
 | [Johnny Silverhand: Rocking Renegade](../cards/Johnny_Silverhand/Rocking_Renegade) | Divebound, Daniel Valaisis | [ArtStation](https://www.artstation.com/artwork/V2wDW8) |
 | [Judy Álvarez: Braindance Maestro](../cards/Judy_Alvarez/Braindance_Maestro) | Pandart Studio, Envar, Gautier Viller | [ArtStation](https://www.artstation.com/artwork/x3G5OY) |
@@ -44,6 +45,7 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [V: Corporate Exile](../cards/V/Corporate_Exile) | Ito (Kirby's Comic Art), Envar | [ArtStation](https://www.artstation.com/artwork/rlaL9O) |
 | [V: Roamer of the Badlands](../cards/V/Roamer_of_the_Badlands) | Dardo Studios | [ArtStation](https://www.artstation.com/artwork/Xa1ZZy) |
 | [Viktor Vektor: Drop Your Illusions](../cards/Viktor_Vektor/Drop_Your_Illusions) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/31EroY) |
+| [Viktor Vektor: Sit Down and Relax](../cards/Viktor_Vektor/Sit_Down_and_Relax) | Ito (Kirby's Comic Art), Envar | [ArtStation](https://www.artstation.com/artwork/rlaL9O) |
 | [Westbrook Netrunner](../cards/Westbrook_Netrunner) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
 | [Yorinobu Arasaka: Embracing Destruction](../cards/Yorinobu_Arasaka/Embracing_Destruction) | Vincenzo Riccardi, ADIA | [ArtStation](https://www.artstation.com/artwork/gRaOdm) |
 | [Yorinobu Arasaka: Steel Dragon](../cards/Yorinobu_Arasaka/Steel_Dragon) | Mooncolony, Tulio Brito | [ArtStation 1](https://www.artstation.com/artwork/Ez3V84) · [ArtStation 2](https://www.artstation.com/artwork/1NAJ8X) |

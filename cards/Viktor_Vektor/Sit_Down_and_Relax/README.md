@@ -15,6 +15,12 @@
 
 <p><img src="nova-002.webp" width="220" alt="Nova Rare 002 (Box Toppers - Retail)"> <img src="eor-serialized-040.webp" width="220" alt="Serialized /99 040 (Edgerunner Open S 1)"> <img src="starter-the-heist-001.webp" width="220" alt="The Heist Starter Deck Epic #001 (beta and retail)"></p>
 
+## Full art (linked, not copied)
+
+Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+
+- https://www.artstation.com/artwork/rlaL9O
+
 ## Official reveals
 
 - 2026-02-02: [post on X](https://x.com/Cyberpunk_TCG/status/2018369166386880651) · [images in this repo](../../../marketing/x-posts/2026-02/2026-02-02-2018369166386880651)

@@ -3,7 +3,7 @@
 **Type:** Unit  
 **Rarity:** Uncommon #111  
 **Printings:** Judge Promos 003; Welcome to Night City Uncommon 111 (beta and retail)  
-**Illustrated by:** Lukasz Wiktorzak, Łukasz Wiktorzak
+**Illustrated by:** Łukasz Wiktorzak
 
 ## Images in this folder
 
