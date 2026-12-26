@@ -1,4 +1,4 @@
-# Full art on ArtStation
+# Full Artwork + Extras
 
 [← Back to the gallery](../README.md)
 

@@ -160,7 +160,7 @@ if missing:
 # Art links
 rows = [f"| [{title(c)}](../{c['path']}) | {', '.join(c['artists'])} | " + " · ".join(f"[ArtStation {n}]({u})" if len(c["artstation"]) > 1 else f"[ArtStation]({u})"
         for n, u in enumerate(c["artstation"], 1)) + " |" for c in sorted(CARDS, key=title) if c["artstation"]]
-write("browse/art-links.md", f"# Full art on ArtStation\n\n{BACK}"
+write("browse/art-links.md", f"# Full Artwork + Extras\n\n{BACK}"
       "| Card | Artist | Full art |\n|---|---|---|\n" + "\n".join(rows))
 
 # Artists
