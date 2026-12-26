@@ -1129,7 +1129,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 015",
+   "printings": "Night City Brawl S 1 Nova 015; Night City Brawl S 1 Judge 037",
    "artists": [
     "TOPDOG Entertainment"
    ],
@@ -1138,6 +1138,10 @@
     {
      "file": "nova-015.webp",
      "printing": "Nova Rare 015 (Night City Brawl S 1)"
+    },
+    {
+     "file": "judge-brawl-037.webp",
+     "printing": "Judge Promo 037 (Night City Brawl S 1)"
     }
    ],
    "artstation": [
@@ -2858,7 +2862,7 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Showdown S1 Nova 001",
+   "printings": "Night City Showdown S1 Nova 001; Night City Showdown S1 Judge 005",
    "artists": [
     "Envar"
    ],
@@ -2867,6 +2871,10 @@
     {
      "file": "nova-001.webp",
      "printing": "Nova Rare 001 (Night City Showdown S1)"
+    },
+    {
+     "file": "judge-showdown-005.webp",
+     "printing": "Judge Promo 005 (Night City Showdown S1)"
     }
    ],
    "artstation": [],

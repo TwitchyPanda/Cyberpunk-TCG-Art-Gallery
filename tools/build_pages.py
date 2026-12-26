@@ -75,8 +75,8 @@ write("browse/nova-promos.md", "\n\n".join(out))
 # Edgerunners: Burn Bright and Judge Promos
 for path, head, intro, pattern, small in (
         ("burn-bright", "Edgerunners: Burn Bright", "Set 2, cards revealed so far.", r"^Edgerunners: Burn Bright (.+) #(\d+)$", lambda m: f"{m[1]} {m[2]}"),
-        ("judge-promos", "Judge promos", "Stamped cards given to judges.", r"^Judge Promo (\d+)", lambda m: f"Judge {m[1]}")):
-    found = sorted(images(pattern), key=lambda x: x[2][x[2].re.groups])
+        ("judge-promos", "Judge promos", "Cards with the JUDGE stamp, from the Judge Promos, Night City Brawl and Night City Showdown sets.", r"^Judge Promo (\d+) \((.+)\)", lambda m: f"{m[2]} {m[1]}")):
+    found = sorted(images(pattern), key=lambda x: x[2].groups()[::-1] if path == "judge-promos" else x[2][2])
     used |= {(c["path"], i["file"]) for c, i, _ in found}
     write(f"browse/{path}.md", f"# {head}\n\n{BACK}{intro}\n\n" + grid(
         [(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), small(m)) for c, i, m in found]))
