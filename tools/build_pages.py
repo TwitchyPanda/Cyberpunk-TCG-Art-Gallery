@@ -1,7 +1,8 @@
 """Rebuilds the browse pages from cards.json and marketing/x-posts/posts.csv:
     python tools/build_pages.py
 Writes browse/*.md, cards/README.md, marketing/README.md, marketing/x-posts/README.md and one README per month.
-Run it after adding cards or posts. If you replace a Set 1 image, delete its copy in browse/thumbs first. The main README and the card pages are edited by hand."""
+Run it after adding cards or posts. If you replace a Set 1 image, delete its copy in browse/thumbs first. Set "generated" in cards.json to the day of the update first: it fills in the front page's "Last updated" line.
+The rest of the main README and the card pages are edited by hand."""
 import csv, html, json, os, re
 from collections import defaultdict
 
@@ -122,11 +123,19 @@ used |= {(c["path"], i["file"]) for c, i, _ in found}
 write("browse/edgerunner-open-serialized.md", f"# Edgerunner Open Serialized Cards\n\n{BACK}Serialized Cards from EOR events\n\n" + grid(
     [(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{m[1]}, numbered /{200 if m[1] == '028' else 99}") for c, i, m in found]))
 
+# Starter deck exclusives
+out = [f"# Starter Deck Exclusives\n\n{BACK}Cards from the Set 1 starter decks that aren't in Welcome to Night City boosters. Beta and retail have the same art, so each is shown once."]
+for deck in ("Embracing Power", "The Heist"):
+    found = sorted(images(rf"^{deck} Starter Deck (.+) #(\d+) \(beta and retail\)$"), key=lambda x: x[2][2])
+    used |= {(c["path"], i["file"]) for c, i, _ in found}
+    out.append(f"## {deck}\n\n" + grid([(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{m[1]} {m[2]}") for c, i, m in found]))
+write("browse/starter-deck-exclusives.md", "\n\n".join(out))
+
 # Prize and event stamps
 STAMPS = (("Night City Brawl Champ", r"^Brawl Champ (\d+)"), ("Night City Showdown Champ", r"^Showdown Champ (\d+)"),
           ("Edgerunner Open Regional", r"^Regional stamp (\d+)"), ("Edgerunner Open Finalist", r"^Finalist (\d+)"),
           ("Edgerunner Open Champion", r"^Champion (\d+)"))
-out = [f"# Prize stamps\n\n{BACK}Promos with a prize or event stamp on art that's also on the regular promo.\n\n**Jump to:** "
+out = [f"# Prize Stamped Cards\n\n{BACK}Promos with a prize or event stamp on art that's also on the regular promo.\n\n**Jump to:** "
        + " · ".join(f"[{h}](#{slug(h)})" for h, _ in STAMPS)]
 for head, pattern in STAMPS:
     found = sorted(images(pattern), key=lambda x: x[2][1])
@@ -189,4 +198,8 @@ write("marketing/README.md", "# Official marketing images\n\n[← Back to the ga
       f"| [X posts](x-posts) | {len(posts)} posts from the official account, {label(order[-1])} to {label(order[0])}, by month |\n"
       "| [Kickstarter](kickstarter/SOURCES.md) | Campaign page images and backer updates |\n"
       "| [Official site](official-site/SOURCES.md) | Blog art, wallpapers, logos, product renders and store assets |")
+# The "Last updated" line on the front page, from the "generated" date in cards.json
+y, m, d = json.load(open(os.path.join(ROOT, "cards.json"), encoding="utf-8"))["generated"].split("-")
+front = open(os.path.join(ROOT, "README.md"), encoding="utf-8").read()
+write("README.md", re.sub(r"(?m)^\*\*Last updated:\*\* .*$", f"**Last updated:** {MONTHS[int(m) - 1]} {int(d)}, {y}", front, count=1))
 print("Pages rebuilt.")

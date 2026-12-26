@@ -585,6 +585,10 @@
    "path": "cards/Dexter_DeShawn/One_Last_Chance",
    "images": [
     {
+     "file": "starter-the-heist-002.webp",
+     "printing": "The Heist Starter Deck Uncommon #002 (beta and retail)"
+    },
+    {
      "file": "art-preview.jpg",
      "printing": "Set 1 art preview, starter deck"
     }
@@ -999,7 +1003,7 @@
    "type": "Legend",
    "rarity": "Nova",
    "number": null,
-   "printings": "Box Toppers - Retail Nova 003; Edgerunner Open S 1 Serialized /99 041",
+   "printings": "Box Toppers - Retail Nova 003; Edgerunner Open S 1 Serialized /99 041; Embracing Power Starter Deck Epic 012 (beta and retail)",
    "artists": [
     "Vincenzo Riccardi",
     "Bad Moon Art Studio"
@@ -1013,6 +1017,10 @@
     {
      "file": "eor-serialized-041.webp",
      "printing": "Serialized /99 041 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "starter-embracing-power-012.webp",
+     "printing": "Embracing Power Starter Deck Epic #012 (beta and retail)"
     }
    ],
    "artstation": [
@@ -1023,10 +1031,6 @@
     {
      "what": "Full art (ArtStation)",
      "by": "ArtStation"
-    },
-    {
-     "what": "Starter deck art",
-     "by": "Bad Moon Studio"
     }
    ],
    "reveals": [
@@ -1036,6 +1040,28 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2033951340641022284"
     }
    ]
+  },
+  {
+   "name": "Goro Takemura - Losing His Way",
+   "character": "Goro Takemura",
+   "title": "Losing His Way",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "017",
+   "printings": "Embracing Power Starter Deck Uncommon 017 (beta and retail)",
+   "artists": [
+    "Ilya Kuvshinov"
+   ],
+   "path": "cards/Goro_Takemura/Losing_His_Way",
+   "images": [
+    {
+     "file": "starter-embracing-power-017.webp",
+     "printing": "Embracing Power Starter Deck Uncommon #017 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "Hanako Arasaka - Daughter of the Emperor",
@@ -1215,7 +1241,7 @@
    "type": "Legend",
    "rarity": "Nova",
    "number": null,
-   "printings": "Box Toppers - Retail Nova 005; Edgerunner Open S 1 Serialized /99 050",
+   "printings": "Box Toppers - Retail Nova 005; Edgerunner Open S 1 Serialized /99 050; The Heist Starter Deck Epic 011 (beta and retail)",
    "artists": [
     "Ito (Kirby's Comic Art)",
     "Envar"
@@ -1229,15 +1255,14 @@
     {
      "file": "eor-serialized-050.webp",
      "printing": "Serialized /99 050 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "starter-the-heist-011.webp",
+     "printing": "The Heist Starter Deck Epic #011 (beta and retail)"
     }
    ],
    "artstation": [],
-   "link_only_art": [
-    {
-     "what": "Starter deck art",
-     "by": "Envar"
-    }
-   ],
+   "link_only_art": [],
    "reveals": [
     {
      "id": "2018036649968443888",
@@ -2788,9 +2813,10 @@
    "type": "Legend",
    "rarity": "Nova",
    "number": null,
-   "printings": "Box Toppers - Retail Nova 004; Edgerunner Open S 1 Serialized /99 047",
+   "printings": "Box Toppers - Retail Nova 004; Edgerunner Open S 1 Serialized /99 047; Embracing Power Starter Deck Epic 013 (beta and retail)",
    "artists": [
-    "Vincenzo Riccardi"
+    "Vincenzo Riccardi",
+    "ADIA"
    ],
    "path": "cards/Saburo_Arasaka/Stubborn_Patriarch",
    "images": [
@@ -2801,6 +2827,10 @@
     {
      "file": "eor-serialized-047.webp",
      "printing": "Serialized /99 047 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "starter-embracing-power-013.webp",
+     "printing": "Embracing Power Starter Deck Epic #013 (beta and retail)"
     }
    ],
    "artstation": [
@@ -3140,7 +3170,7 @@
    "type": "Legend",
    "rarity": "Nova",
    "number": null,
-   "printings": "Box Toppers - Retail Nova 006; Edgerunner Open S 1 Serialized /99 053",
+   "printings": "Box Toppers - Retail Nova 006; Edgerunner Open S 1 Serialized /99 053; The Heist Starter Deck Epic 012 (beta and retail)",
    "artists": [
     "Ito (Kirby's Comic Art)",
     "Envar"
@@ -3154,17 +3184,16 @@
     {
      "file": "eor-serialized-053.webp",
      "printing": "Serialized /99 053 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "starter-the-heist-012.webp",
+     "printing": "The Heist Starter Deck Epic #012 (beta and retail)"
     }
    ],
    "artstation": [
     "https://www.artstation.com/artwork/rlaL9O"
    ],
-   "link_only_art": [
-    {
-     "what": "Starter deck art",
-     "by": "Envar"
-    }
-   ],
+   "link_only_art": [],
    "reveals": [
     {
      "id": "2033938481387303391",
@@ -3263,7 +3292,7 @@
    "type": "Legend",
    "rarity": "Nova",
    "number": null,
-   "printings": "Box Toppers - Retail Nova 002; Edgerunner Open S 1 Serialized /99 040",
+   "printings": "Box Toppers - Retail Nova 002; Edgerunner Open S 1 Serialized /99 040; The Heist Starter Deck Epic 001 (beta and retail)",
    "artists": [
     "Ito (Kirby's Comic Art)",
     "Envar"
@@ -3277,15 +3306,14 @@
     {
      "file": "eor-serialized-040.webp",
      "printing": "Serialized /99 040 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "starter-the-heist-001.webp",
+     "printing": "The Heist Starter Deck Epic #001 (beta and retail)"
     }
    ],
    "artstation": [],
-   "link_only_art": [
-    {
-     "what": "Starter deck art",
-     "by": "Envar"
-    }
-   ],
+   "link_only_art": [],
    "reveals": [
     {
      "id": "2018369166386880651",
@@ -3392,9 +3420,10 @@
    "type": "Legend",
    "rarity": "Nova",
    "number": null,
-   "printings": "Box Toppers - Retail Nova 001; Edgerunner Open S 1 Serialized /99 034",
+   "printings": "Box Toppers - Retail Nova 001; Edgerunner Open S 1 Serialized /99 034; Embracing Power Starter Deck Epic 001 (beta and retail)",
    "artists": [
-    "Vincenzo Riccardi"
+    "Vincenzo Riccardi",
+    "ADIA"
    ],
    "path": "cards/Yorinobu_Arasaka/Embracing_Destruction",
    "images": [
@@ -3405,6 +3434,10 @@
     {
      "file": "eor-serialized-034.webp",
      "printing": "Serialized /99 034 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "starter-embracing-power-001.webp",
+     "printing": "Embracing Power Starter Deck Epic #001 (beta and retail)"
     }
    ],
    "artstation": [
@@ -5458,7 +5491,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 002; Night City Brawl S 1 Brawl Champ 020",
+   "printings": "Night City Brawl S 1 Nova 002; Night City Brawl S 1 Brawl Champ 020; Embracing Power Starter Deck Uncommon 003 (beta and retail)",
    "artists": [
     "CD PROJEKT RED"
    ],
@@ -5471,6 +5504,10 @@
     {
      "file": "champ-brawl-020.webp",
      "printing": "Brawl Champ 020 (Night City Brawl S 1)"
+    },
+    {
+     "file": "starter-embracing-power-003.webp",
+     "printing": "Embracing Power Starter Deck Uncommon #003 (beta and retail)"
     }
    ],
    "artstation": [],
@@ -6865,6 +6902,28 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2035748568795894192"
     }
    ]
+  },
+  {
+   "name": "MT0D12 Flathead",
+   "character": null,
+   "title": "MT0D12 Flathead",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "015",
+   "printings": "The Heist Starter Deck Uncommon 015 (beta and retail)",
+   "artists": [
+    "Federico Sabbatini"
+   ],
+   "path": "cards/MT0D12_Flathead",
+   "images": [
+    {
+     "file": "starter-the-heist-015.webp",
+     "printing": "The Heist Starter Deck Uncommon #015 (beta and retail)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "Nocturne OP55 N1",

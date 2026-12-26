@@ -9,9 +9,10 @@
 
 | File | Printing |
 |---|---|
+| [starter-the-heist-002.webp](starter-the-heist-002.webp) | The Heist Starter Deck Uncommon #002 (beta and retail) |
 | [art-preview.jpg](art-preview.jpg) | Set 1 art preview, starter deck |
 
-<p><img src="art-preview.jpg" width="220" alt="Set 1 art preview, starter deck"></p>
+<p><img src="starter-the-heist-002.webp" width="220" alt="The Heist Starter Deck Uncommon #002 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, starter deck"></p>
 
 ## Full art (linked, not copied)
 

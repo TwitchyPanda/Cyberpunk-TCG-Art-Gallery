@@ -2,7 +2,7 @@
 
 **Type:** Legend  
 **Rarity:** Nova  
-**Printings:** Box Toppers - Retail Nova 006; Edgerunner Open S 1 Serialized /99 053  
+**Printings:** Box Toppers - Retail Nova 006; Edgerunner Open S 1 Serialized /99 053; The Heist Starter Deck Epic 012 (beta and retail)  
 **Illustrated by:** Ito (Kirby's Comic Art), Envar
 
 ## Images in this folder
@@ -11,15 +11,15 @@
 |---|---|
 | [nova-006.webp](nova-006.webp) | Nova Rare 006 (Box Toppers - Retail) |
 | [eor-serialized-053.webp](eor-serialized-053.webp) | Serialized /99 053 (Edgerunner Open S 1) |
+| [starter-the-heist-012.webp](starter-the-heist-012.webp) | The Heist Starter Deck Epic #012 (beta and retail) |
 
-<p><img src="nova-006.webp" width="220" alt="Nova Rare 006 (Box Toppers - Retail)"> <img src="eor-serialized-053.webp" width="220" alt="Serialized /99 053 (Edgerunner Open S 1)"></p>
+<p><img src="nova-006.webp" width="220" alt="Nova Rare 006 (Box Toppers - Retail)"> <img src="eor-serialized-053.webp" width="220" alt="Serialized /99 053 (Edgerunner Open S 1)"> <img src="starter-the-heist-012.webp" width="220" alt="The Heist Starter Deck Epic #012 (beta and retail)"></p>
 
 ## Full art (linked, not copied)
 
 Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
 
 - https://www.artstation.com/artwork/rlaL9O
-- Starter deck art by Envar: not mirrored here; see the artist's own pages
 
 ## Official reveals
 

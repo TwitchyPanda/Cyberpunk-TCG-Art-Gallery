@@ -4,22 +4,27 @@ An unofficial, fan-run collection of card art and official marketing images for 
 
 This is not affiliated with or endorsed by CD PROJEKT RED or WeirdCo.
 
+**Last updated:** December 26, 2026
+
 ## Browse the cards
 
 <table>
 <tr>
-<td align="center" valign="top" width="20%"><a href="browse/welcome-to-night-city.md"><img src="cards/Johnny_Silverhand/Rocking_Renegade/retail-168.webp" width="160" alt="Welcome to Night City"></a><br><b><a href="browse/welcome-to-night-city.md">Welcome to Night City</a></b><br><sub>Set 1 cards and art previews for both beta + retail arts</sub></td>
-<td align="center" valign="top" width="20%"><a href="browse/burn-bright.md"><img src="cards/See_What_I_See/burn-bright-147.webp" width="160" alt="Edgerunners: Burn Bright"></a><br><b><a href="browse/burn-bright.md">Edgerunners: Burn Bright</a></b><br><sub>Set 2 cards and art previews</sub></td>
-<td align="center" valign="top" width="20%"><a href="browse/nova-promos.md"><img src="cards/David_Martinez/Built_Different/nova-003.webp" width="160" alt="Nova promos"></a><br><b><a href="browse/nova-promos.md">Nova promos</a></b><br><sub>Grouped by promo set</sub></td>
-<td align="center" valign="top" width="20%"><a href="browse/judge-promos.md"><img src="cards/MaxTac_Squadron/judge-002.webp" width="160" alt="Judge promos"></a><br><b><a href="browse/judge-promos.md">Judge promos</a></b><br><sub>Judge-stamped cards</sub></td>
-<td align="center" valign="top" width="20%"><a href="browse/edgerunner-open-serialized.md"><img src="cards/V/Streetkid/eor-serialized-033.webp" width="160" alt="Edgerunner Open Serialized Cards"></a><br><b><a href="browse/edgerunner-open-serialized.md">Edgerunner Open Serialized Cards</a></b><br><sub>Serialized Cards from EOR events</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/welcome-to-night-city.md"><img src="cards/Johnny_Silverhand/Rocking_Renegade/retail-168.webp" width="190" alt="Welcome to Night City"></a><br><b><a href="browse/welcome-to-night-city.md">Welcome to Night City</a></b><br><sub>Set 1 cards and art previews for both beta + retail arts</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/burn-bright.md"><img src="cards/See_What_I_See/burn-bright-147.webp" width="190" alt="Edgerunners: Burn Bright"></a><br><b><a href="browse/burn-bright.md">Edgerunners: Burn Bright</a></b><br><sub>Set 2 cards and art previews</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/starter-deck-exclusives.md"><img src="cards/Goro_Takemura/Losing_His_Way/starter-embracing-power-017.webp" width="190" alt="Starter Deck Exclusives"></a><br><b><a href="browse/starter-deck-exclusives.md">Starter Deck Exclusives</a></b><br><sub>Cards only in the Set 1 starter decks</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/nova-promos.md"><img src="cards/David_Martinez/Built_Different/nova-003.webp" width="190" alt="Nova promos"></a><br><b><a href="browse/nova-promos.md">Nova promos</a></b><br><sub>Grouped by promo set</sub></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="browse/judge-promos.md"><img src="cards/MaxTac_Squadron/judge-002.webp" width="190" alt="Judge promos"></a><br><b><a href="browse/judge-promos.md">Judge promos</a></b><br><sub>Judge-stamped cards</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/prize-stamps.md"><img src="cards/Adam_Smasher/Metal_Over_Meat/champ-showdown-004.webp" width="190" alt="Prize Stamped Cards"></a><br><b><a href="browse/prize-stamps.md">Prize Stamped Cards</a></b><br><sub>Champ, Finalist and event stamps</sub></td>
+<td align="center" valign="top" width="25%"><a href="browse/edgerunner-open-serialized.md"><img src="cards/V/Streetkid/eor-serialized-033.webp" width="190" alt="Edgerunner Open Serialized Cards"></a><br><b><a href="browse/edgerunner-open-serialized.md">Edgerunner Open Serialized Cards</a></b><br><sub>Serialized Cards from EOR events</sub></td>
 </tr>
 </table>
 
 | Looking for | Go to |
 |---|---|
 | A card by name | [All cards, A to Z](cards) |
-| Champ, Finalist and event stamps | [Prize stamps](browse/prize-stamps.md) |
 | An artist | [Artists](browse/artists.md) |
 | Full artwork | [ArtStation links](browse/art-links.md) |
 | Every Iconic in one image | [beta and retail](grids/beta-retail-iconics-watermarked-2026-10-29.jpg) · [beta](grids/beta-iconics.jpg) · [retail](grids/retail-iconics-2026-10-29.jpg) |
@@ -29,7 +34,7 @@ Card folders are named **Character / Subtitle** (for example `Adam_Smasher/Ender
 
 ## What's linked instead of uploaded
 
-Artwork the artists posted on ArtStation is **linked, not re-uploaded**, out of respect for the Artists and their agreements with ArtStation. The same goes for studio art and starter deck art. Each card's README lists the links.
+Artwork the artists posted on ArtStation is **linked, not re-uploaded**, out of respect for the Artists and their agreements with ArtStation. The same goes for studio art. Each card's README lists the links.
 
 What is mirrored here is the card images themselves and images that were published as official marketing (each with its source noted).
 

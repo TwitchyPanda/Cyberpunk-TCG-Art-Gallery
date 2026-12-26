@@ -36,7 +36,7 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [Rogue Amendiares: Queen of the Afterlife](../cards/Rogue_Amendiares/Queen_of_the_Afterlife) | ADIA, Dardo Studios, Mooncolony | [ArtStation](https://www.artstation.com/artwork/ZlNbDm) |
 | [Royce: Don't Call Me Simon](../cards/Royce/Dont_Call_Me_Simon) | Mooncolony | [ArtStation](https://www.artstation.com/artwork/98Y1ON) |
 | [Royce: Psycho on the Edge](../cards/Royce/Psycho_on_the_Edge) | Pandart Studio, Jacob Schade, Michal Ivan | [ArtStation 1](https://www.artstation.com/artwork/0lAPJ5) · [ArtStation 2](https://www.artstation.com/artwork/rlxLEG) |
-| [Saburo Arasaka: Stubborn Patriarch](../cards/Saburo_Arasaka/Stubborn_Patriarch) | Vincenzo Riccardi | [ArtStation](https://www.artstation.com/artwork/ZlkO2m) |
+| [Saburo Arasaka: Stubborn Patriarch](../cards/Saburo_Arasaka/Stubborn_Patriarch) | Vincenzo Riccardi, ADIA | [ArtStation](https://www.artstation.com/artwork/ZlkO2m) |
 | [Sasha Yakovleva: Won't Let You Down](../cards/Sasha_Yakovleva/Wont_Let_You_Down) | Divebound, Łukasz Poller | [ArtStation](https://www.artstation.com/artwork/lERYg5) |
 | [Satori: Sword of Saburo](../cards/Satori/Sword_of_Saburo) | Ivan Shavrin | [ArtStation](https://www.artstation.com/artwork/6LY1ON) |
 | [Tetratronic Rippler](../cards/Tetratronic_Rippler) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
@@ -45,6 +45,6 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [V: Roamer of the Badlands](../cards/V/Roamer_of_the_Badlands) | Dardo Studios | [ArtStation](https://www.artstation.com/artwork/Xa1ZZy) |
 | [Viktor Vektor: Drop Your Illusions](../cards/Viktor_Vektor/Drop_Your_Illusions) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/31EroY) |
 | [Westbrook Netrunner](../cards/Westbrook_Netrunner) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
-| [Yorinobu Arasaka: Embracing Destruction](../cards/Yorinobu_Arasaka/Embracing_Destruction) | Vincenzo Riccardi | [ArtStation](https://www.artstation.com/artwork/gRaOdm) |
+| [Yorinobu Arasaka: Embracing Destruction](../cards/Yorinobu_Arasaka/Embracing_Destruction) | Vincenzo Riccardi, ADIA | [ArtStation](https://www.artstation.com/artwork/gRaOdm) |
 | [Yorinobu Arasaka: Steel Dragon](../cards/Yorinobu_Arasaka/Steel_Dragon) | Mooncolony, Tulio Brito | [ArtStation 1](https://www.artstation.com/artwork/Ez3V84) · [ArtStation 2](https://www.artstation.com/artwork/1NAJ8X) |
 | [Zetatech Berserk](../cards/Zetatech_Berserk) | Mooncolony, Tulio Brito | [ArtStation 1](https://www.artstation.com/artwork/41885l) · [ArtStation 2](https://www.artstation.com/artwork/41XdY1) |

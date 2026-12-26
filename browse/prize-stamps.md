@@ -1,4 +1,4 @@
-# Prize stamps
+# Prize Stamped Cards
 
 [← Back to the gallery](../README.md)
 
