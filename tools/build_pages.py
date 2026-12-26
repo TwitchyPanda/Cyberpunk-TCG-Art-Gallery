@@ -131,9 +131,10 @@ for deck in ("Embracing Power", "The Heist"):
     out.append(f"## {deck}\n\n" + grid([(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{m[1]} {m[2]}") for c, i, m in found]))
 write("browse/starter-deck-exclusives.md", "\n\n".join(out))
 
-# Pre-release promos. 011 in each set is a Nova promo, so it's also on that page
-out = [f"# Pre-Release Promos\n\n{BACK}Cards from the Welcome to Night City pre-release events. Beta cards have a β stamp and retail cards have a WTNC 2026 stamp.\n\n**Jump to:** [Beta](#beta) · [Welcome to Night City - Pre-Release](#welcome-to-night-city---pre-release)"]
-for kind, head in (("Beta", "Beta"), ("Retail", "Welcome to Night City - Pre-Release")):
+# Pre-release promos. 011 in each set is a Nova promo, so it's also on that page. For a new set, add (name used in "printing", heading) here
+PRERELEASES = (("Beta", "Beta"), ("Retail", "Welcome to Night City - Pre-Release"))
+out = [f"# Pre-Release Promos\n\n{BACK}Cards from pre-release events, grouped by set.\n\n**Jump to:** " + " · ".join(f"[{h}](#{slug(h)})" for _, h in PRERELEASES)]
+for kind, head in PRERELEASES:
     found = sorted([(c, i, m[2], m[1]) for c, i, m in images(rf"^Pre-Release {kind} (.+) #(\d+)$")]
                    + [(c, i, m[1], "Nova") for c, i, m in images(rf"^Nova Rare (\d+) \(Pre-Release {kind}\)$")], key=lambda x: x[2])
     used |= {(c["path"], i["file"]) for c, i, _, _ in found}

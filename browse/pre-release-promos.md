@@ -2,7 +2,7 @@
 
 [← Back to the gallery](../README.md)
 
-Cards from the Welcome to Night City pre-release events. Beta cards have a β stamp and retail cards have a WTNC 2026 stamp.
+Cards from pre-release events, grouped by set.
 
 **Jump to:** [Beta](#beta) · [Welcome to Night City - Pre-Release](#welcome-to-night-city---pre-release)
 
