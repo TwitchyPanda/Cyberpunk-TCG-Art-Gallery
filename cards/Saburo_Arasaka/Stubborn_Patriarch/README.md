@@ -17,7 +17,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/ZlkO2m
+- **Nova Rare 004 (Box Toppers - Retail), Serialized /99 047 (Edgerunner Open S 1)**: [Vincenzo Riccardi on ArtStation](https://www.artstation.com/artwork/ZlkO2m)
 
 ## Official reveals
 

@@ -17,8 +17,8 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/Bk82D4
-- https://www.artstation.com/artwork/Ov8ovJ
+- **Nova Rare 003 (Box Toppers - Retail), Serialized /99 041 (Edgerunner Open S 1)**: [Vincenzo Riccardi on ArtStation](https://www.artstation.com/artwork/Bk82D4)
+- **Embracing Power Starter Deck Epic #012 (beta and retail)**: [Bad Moon Art Studio on ArtStation](https://www.artstation.com/artwork/Ov8ovJ)
 
 ## Official reveals
 

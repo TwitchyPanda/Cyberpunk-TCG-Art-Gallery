@@ -18,7 +18,9 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/qJq6nz
+- **Beta Iconic #171**: [Divebound on ArtStation](https://www.artstation.com/artwork/qJq6nz)
+- **Beta Iconic #171**: [Riz Yangpeiv on ArtStation](https://www.artstation.com/artwork/KREOrx)
+- **Retail Iconic #171**: [Divebound on ArtStation](https://www.artstation.com/artwork/P4493Z)
 
 ## Official reveals
 

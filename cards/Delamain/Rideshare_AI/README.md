@@ -17,7 +17,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/mOA9z9
+- **Welcome to Night City Uncommon #111 (beta and retail)**: [Łukasz Wiktorzak on ArtStation](https://www.artstation.com/artwork/mOA9z9)
 
 ## Official reveals
 

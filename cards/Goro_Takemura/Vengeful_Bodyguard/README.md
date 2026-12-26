@@ -21,8 +21,8 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/rlxLEG
-- https://www.artstation.com/artwork/dyE10K
+- **Beta Iconic #150**: [Gaowen Fu on ArtStation](https://www.artstation.com/artwork/dyE10K)
+- **Beta Iconic #150**: [Pandart Studio on ArtStation](https://www.artstation.com/artwork/rlxLEG)
 
 ## Official reveals
 

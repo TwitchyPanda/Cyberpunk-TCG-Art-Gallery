@@ -16,7 +16,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/O3yZQ8
+- **Welcome to Night City Common #130 (beta and retail)**: [ADIA on ArtStation](https://www.artstation.com/artwork/O3yZQ8)
 
 ## Official reveals
 

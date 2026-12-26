@@ -16,7 +16,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/a0ARK8
+- **Welcome to Night City Common #060 (beta and retail), Nova Rare 011 (Pre-Release Retail)**: [TOPDOG Entertainment on ArtStation](https://www.artstation.com/artwork/a0ARK8)
 
 ## Official reveals
 

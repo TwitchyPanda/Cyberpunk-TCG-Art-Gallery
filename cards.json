@@ -70,6 +70,13 @@
      "date": "2026-10-07",
      "url": "https://x.com/Cyberpunk_TCG/status/2107939305108750802"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/O3mNay",
+     "by": "Jacob Schade",
+     "for": "Beta Iconic #141"
+    }
    ]
   },
   {
@@ -135,6 +142,13 @@
      "id": "2098517222557720787",
      "date": "2026-09-11",
      "url": "https://x.com/Cyberpunk_TCG/status/2098517222557720787"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/q0QDWz",
+     "by": "Dardo Studios",
+     "for": "Welcome to Night City Epic #041 (beta and retail)"
     }
    ]
   },
@@ -221,8 +235,9 @@
    ],
    "artstation": [
     "https://www.artstation.com/artwork/o0bZvz",
+    "https://www.artstation.com/artwork/gRkzkZ",
     "https://www.artstation.com/artwork/rlxLEG",
-    "https://www.artstation.com/artwork/gRkzkZ"
+    "https://www.artstation.com/artwork/x31AZO"
    ],
    "link_only_art": [
     {
@@ -255,6 +270,28 @@
      "id": "2097067661733626090",
      "date": "2026-09-07",
      "url": "https://x.com/Cyberpunk_TCG/status/2097067661733626090"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/o0bZvz",
+     "by": "Reinaldo Indrajaya",
+     "for": "Beta Iconic #155"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/gRkzkZ",
+     "by": "Radiance Li",
+     "for": "Retail Iconic #155, Nova Rare 048 (Edgerunner Open S 1)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/rlxLEG",
+     "by": "Pandart Studio",
+     "for": "Retail Iconic #155, Nova Rare 048 (Edgerunner Open S 1)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/x31AZO",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Rare #106 (beta and retail), Pre-Release Beta Rare #009, Pre-Release Retail Rare #009"
     }
    ]
   },
@@ -309,6 +346,13 @@
      "id": "2109751422153572685",
      "date": "2026-10-12",
      "url": "https://x.com/Cyberpunk_TCG/status/2109751422153572685"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/2LqEEa",
+     "by": "Dardo Studios",
+     "for": "Beta Iconic #161"
     }
    ]
   },
@@ -375,13 +419,22 @@
      "printing": "Burn Bright art preview"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/XaGJdL"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2127812595331531110",
      "date": "2026-12-01",
      "url": "https://x.com/Cyberpunk_TCG/status/2127812595331531110"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/XaGJdL",
+     "by": "TOPDOG Entertainment",
+     "for": "Burn Bright art preview"
     }
    ]
   },
@@ -481,6 +534,13 @@
      "id": "2079960392189497748",
      "date": "2026-07-22",
      "url": "https://x.com/Cyberpunk_TCG/status/2079960392189497748"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/mOA9z9",
+     "by": "Łukasz Wiktorzak",
+     "for": "Welcome to Night City Uncommon #111 (beta and retail)"
     }
    ]
   },
@@ -587,6 +647,13 @@
      "date": "2026-10-17",
      "url": "https://x.com/Cyberpunk_TCG/status/2111488415476695263"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Y8Gzed",
+     "by": "TOPDOG Entertainment",
+     "for": "Nova Rare 012 (Edgerunner Open S 1), Regional stamp 016 (Edgerunner Open S 1), Finalist 020 (Edgerunner Open S 1), Champion 024 (Edgerunner Open S 1)"
+    }
    ]
   },
   {
@@ -627,6 +694,18 @@
      "id": "2020180981425074352",
      "date": "2026-02-07",
      "url": "https://x.com/Cyberpunk_TCG/status/2020180981425074352"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/5WNGNO",
+     "by": "Mooncolony",
+     "for": "The Heist Starter Deck Uncommon #002 (beta and retail)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/a0AOO2",
+     "by": "Gabriel Rubio",
+     "for": "The Heist Starter Deck Uncommon #002 (beta and retail)"
     }
    ]
   },
@@ -732,9 +811,9 @@
     }
    ],
    "artstation": [
-    "https://www.artstation.com/artwork/DYLV1O",
+    "https://www.artstation.com/artwork/4NAZbY",
     "https://www.artstation.com/artwork/rlxLEG",
-    "https://www.artstation.com/artwork/4NAZbY"
+    "https://www.artstation.com/artwork/DYLV1O"
    ],
    "link_only_art": [
     {
@@ -762,6 +841,23 @@
      "id": "2106127498182266985",
      "date": "2026-10-02",
      "url": "https://x.com/Cyberpunk_TCG/status/2106127498182266985"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/4NAZbY",
+     "by": "Gaowen Fu",
+     "for": "Beta Iconic #145"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/rlxLEG",
+     "by": "Pandart Studio",
+     "for": "Beta Iconic #145"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/DYLV1O",
+     "by": "Kuya Jaypi",
+     "for": "Retail Iconic #145, Nova Rare 035 (Edgerunner Open S 1)"
     }
    ]
   },
@@ -893,13 +989,22 @@
      "printing": "Burn Bright art preview"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/XaPYbD"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2114839898226135428",
      "date": "2026-10-26",
      "url": "https://x.com/Cyberpunk_TCG/status/2114839898226135428"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/XaPYbD",
+     "by": "TOPDOG Entertainment",
+     "for": "Burn Bright art preview"
     }
    ]
   },
@@ -949,13 +1054,22 @@
      "printing": "Burn Bright art preview"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/JwwmJn"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2113374867193987272",
      "date": "2026-10-22",
      "url": "https://x.com/Cyberpunk_TCG/status/2113374867193987272"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/JwwmJn",
+     "by": "Mooncolony",
+     "for": "Burn Bright art preview"
     }
    ]
   },
@@ -1004,8 +1118,8 @@
     }
    ],
    "artstation": [
-    "https://www.artstation.com/artwork/rlxLEG",
-    "https://www.artstation.com/artwork/dyE10K"
+    "https://www.artstation.com/artwork/dyE10K",
+    "https://www.artstation.com/artwork/rlxLEG"
    ],
    "link_only_art": [
     {
@@ -1028,6 +1142,18 @@
      "id": "2045533145534021700",
      "date": "2026-04-18",
      "url": "https://x.com/Cyberpunk_TCG/status/2045533145534021700"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/dyE10K",
+     "by": "Gaowen Fu",
+     "for": "Beta Iconic #150"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/rlxLEG",
+     "by": "Pandart Studio",
+     "for": "Beta Iconic #150"
     }
    ]
   },
@@ -1073,6 +1199,18 @@
      "id": "2033951340641022284",
      "date": "2026-03-17",
      "url": "https://x.com/Cyberpunk_TCG/status/2033951340641022284"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Bk82D4",
+     "by": "Vincenzo Riccardi",
+     "for": "Nova Rare 003 (Box Toppers - Retail), Serialized /99 041 (Edgerunner Open S 1)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/Ov8ovJ",
+     "by": "Bad Moon Art Studio",
+     "for": "Embracing Power Starter Deck Epic #012 (beta and retail)"
     }
    ]
   },
@@ -1141,7 +1279,9 @@
      "printing": "Set 1 art preview, Retail Iconic #151"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/0aaqeG"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -1168,6 +1308,13 @@
      "id": "2108664183344566457",
      "date": "2026-10-09",
      "url": "https://x.com/Cyberpunk_TCG/status/2108664183344566457"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/0aaqeG",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Rare #072 (beta and retail)"
     }
    ]
   },
@@ -1203,7 +1350,10 @@
      "printing": "Set 1 art preview, Beta Iconic #162"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/ayEb8J",
+    "https://www.artstation.com/artwork/8B9NgG"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -1220,6 +1370,18 @@
      "id": "2112963529288380547",
      "date": "2026-10-21",
      "url": "https://x.com/Cyberpunk_TCG/status/2112963529288380547"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/ayEb8J",
+     "by": "Dardo Studios",
+     "for": "Beta Iconic #162"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/8B9NgG",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Rare #046 (beta and retail)"
     }
    ]
   },
@@ -1258,7 +1420,9 @@
      "printing": "Pre-Release Beta Rare #007"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/WXeqPD"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -1270,6 +1434,13 @@
      "id": "2099529479051735210",
      "date": "2026-09-14",
      "url": "https://x.com/Cyberpunk_TCG/status/2099529479051735210"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/WXeqPD",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Rare #073 (beta and retail), Pre-Release Beta Rare #007"
     }
    ]
   },
@@ -1319,6 +1490,13 @@
      "id": "2034057942924767293",
      "date": "2026-03-18",
      "url": "https://x.com/Cyberpunk_TCG/status/2034057942924767293"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/rlaL9O",
+     "by": "Envar",
+     "for": "The Heist Starter Deck Epic #011 (beta and retail)"
     }
    ]
   },
@@ -1417,6 +1595,13 @@
      "date": "2026-10-14",
      "url": "https://x.com/Cyberpunk_TCG/status/2110476165089493325"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/lERw2k",
+     "by": "Dardo Studios",
+     "for": "Beta Iconic #159"
+    }
    ]
   },
   {
@@ -1455,7 +1640,9 @@
     }
    ],
    "artstation": [
-    "https://www.artstation.com/artwork/V2wDW8"
+    "https://www.artstation.com/artwork/V2wDW8",
+    "https://www.artstation.com/artwork/8vvx8E",
+    "https://www.artstation.com/artwork/5WNA4g"
    ],
    "link_only_art": [
     {
@@ -1478,6 +1665,23 @@
      "id": "2083221600720035868",
      "date": "2026-07-31",
      "url": "https://x.com/Cyberpunk_TCG/status/2083221600720035868"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/V2wDW8",
+     "by": "Divebound",
+     "for": "Beta Iconic #168"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/8vvx8E",
+     "by": "Divebound",
+     "for": "Retail Iconic #168, Serialized /99 031 (Edgerunner Open S 1)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/5WNA4g",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Secret #003 (beta and retail)"
     }
    ]
   },
@@ -1571,6 +1775,13 @@
      "date": "2026-09-25",
      "url": "https://x.com/Cyberpunk_TCG/status/2103590771404210338"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/x3G5OY",
+     "by": "Gautier Viller",
+     "for": "Welcome to Night City Epic #108 (beta and retail), Pre-Release Beta Epic #010"
+    }
    ]
   },
   {
@@ -1605,7 +1816,9 @@
     }
    ],
    "artstation": [
-    "https://www.artstation.com/artwork/qJq6nz"
+    "https://www.artstation.com/artwork/qJq6nz",
+    "https://www.artstation.com/artwork/KREOrx",
+    "https://www.artstation.com/artwork/P4493Z"
    ],
    "link_only_art": [
     {
@@ -1623,6 +1836,23 @@
      "id": "2021630638747517219",
      "date": "2026-02-11",
      "url": "https://x.com/Cyberpunk_TCG/status/2021630638747517219"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/qJq6nz",
+     "by": "Divebound",
+     "for": "Beta Iconic #171"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/KREOrx",
+     "by": "Riz Yangpeiv",
+     "for": "Beta Iconic #171"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/P4493Z",
+     "by": "Divebound",
+     "for": "Retail Iconic #171"
     }
    ]
   },
@@ -1704,6 +1934,13 @@
      "id": "2103877778680451582",
      "date": "2026-09-26",
      "url": "https://x.com/Cyberpunk_TCG/status/2103877778680451582"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Y8K2bb",
+     "by": "Jacob Schade",
+     "for": "Beta Iconic #146"
     }
    ]
   },
@@ -1825,13 +2062,22 @@
      "printing": "Edgerunners: Burn Bright Common #126"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/JwbrDz"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2124262030567711156",
      "date": "2026-11-21",
      "url": "https://x.com/Cyberpunk_TCG/status/2124262030567711156"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/JwbrDz",
+     "by": "TOPDOG Entertainment",
+     "for": "Edgerunners: Burn Bright Common #126"
     }
    ]
   },
@@ -1858,9 +2104,18 @@
      "printing": "Nova Rare 028 (Edgerunner Open S 1)"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/rlxLEG"
+   ],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/rlxLEG",
+     "by": "Pandart Studio",
+     "for": "Nova Rare 004a / 004b (Set 1 Promos)"
+    }
+   ]
   },
   {
    "name": "Maman Brigitte - Spirit of Death",
@@ -1911,6 +2166,13 @@
      "date": "2026-04-22",
      "url": "https://x.com/Cyberpunk_TCG/status/2046983006087151712"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/yA4XkJ",
+     "by": "TOPDOG Entertainment",
+     "for": "Welcome to Night City Uncommon #118 (beta and retail), Nova Rare 015 (Night City Brawl S 1), Judge Promo 037 (Night City Brawl S 1), Brawl Champ 033 (Night City Brawl S 1)"
+    }
    ]
   },
   {
@@ -1959,9 +2221,18 @@
      "printing": "Welcome to Night City Rare #014 (beta and retail)"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/Ez3eze"
+   ],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Ez3eze",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Rare #014 (beta and retail)"
+    }
+   ]
   },
   {
    "name": "Misty Olszewski - Mender of Broken Spirits",
@@ -2255,7 +2526,9 @@
      "printing": "Pre-Release Beta Epic #008"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/ndZgBo"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -2272,6 +2545,13 @@
      "id": "2111200971942515172",
      "date": "2026-10-16",
      "url": "https://x.com/Cyberpunk_TCG/status/2111200971942515172"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/ndZgBo",
+     "by": "Bin Ye",
+     "for": "Retail Iconic #154, Nova Rare 046 (Edgerunner Open S 1)"
     }
    ]
   },
@@ -2307,7 +2587,9 @@
     }
    ],
    "artstation": [
-    "https://www.artstation.com/artwork/LaeynP"
+    "https://www.artstation.com/artwork/LaeynP",
+    "https://www.artstation.com/artwork/gwo88G",
+    "https://www.artstation.com/artwork/WddZLE"
    ],
    "link_only_art": [
     {
@@ -2320,6 +2602,23 @@
      "id": "2052781140792983695",
      "date": "2026-05-08",
      "url": "https://x.com/Cyberpunk_TCG/status/2052781140792983695"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/LaeynP",
+     "by": "Divebound",
+     "for": "Beta Iconic #170"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/gwo88G",
+     "by": "Riz Yangpeiv",
+     "for": "Beta Iconic #170"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/WddZLE",
+     "by": "Divebound",
+     "for": "Retail Iconic #170"
     }
    ]
   },
@@ -2359,6 +2658,13 @@
      "id": "2064015235690688960",
      "date": "2026-06-08",
      "url": "https://x.com/Cyberpunk_TCG/status/2064015235690688960"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/2LB5xY",
+     "by": "TOPDOG Entertainment",
+     "for": "Welcome to Night City Uncommon #086 (beta and retail)"
     }
    ]
   },
@@ -2418,9 +2724,24 @@
      "printing": "Welcome to Night City Rare #123 (beta and retail)"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/kNY3Lx",
+    "https://www.artstation.com/artwork/oJ4L2B"
+   ],
    "link_only_art": [],
-   "reveals": []
+   "reveals": [],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/kNY3Lx",
+     "by": "Mooncolony",
+     "for": "Welcome to Night City Rare #123 (beta and retail)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/oJ4L2B",
+     "by": "Tulio Brito",
+     "for": "Welcome to Night City Rare #123 (beta and retail)"
+    }
+   ]
   },
   {
    "name": "Rebecca - Guns and Giggles",
@@ -2540,6 +2861,13 @@
      "date": "2026-03-25",
      "url": "https://x.com/Cyberpunk_TCG/status/2036836216558043269"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/1LNW1o",
+     "by": "TOPDOG Entertainment",
+     "for": "Welcome to Night City Common #125 (beta and retail)"
+    }
    ]
   },
   {
@@ -2585,7 +2913,9 @@
      "printing": "Pre-Release Beta Rare #004"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/4NmBDq"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -2607,6 +2937,13 @@
      "id": "2100329277501682161",
      "date": "2026-09-16",
      "url": "https://x.com/Cyberpunk_TCG/status/2100329277501682161"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/4NmBDq",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Rare #039 (beta and retail), Pre-Release Beta Rare #004"
     }
    ]
   },
@@ -2752,6 +3089,7 @@
     }
    ],
    "artstation": [
+    "https://www.artstation.com/artwork/41aq9k",
     "https://www.artstation.com/artwork/ZlNbDm"
    ],
    "link_only_art": [],
@@ -2770,6 +3108,18 @@
      "id": "2113737680513089633",
      "date": "2026-10-23",
      "url": "https://x.com/Cyberpunk_TCG/status/2113737680513089633"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/41aq9k",
+     "by": "Dardo Studios",
+     "for": "Retail Iconic #166"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/ZlNbDm",
+     "by": "Mooncolony",
+     "for": "Welcome to Night City Epic #126 (beta and retail)"
     }
    ]
   },
@@ -2843,6 +3193,18 @@
      "date": "2026-09-18",
      "url": "https://x.com/Cyberpunk_TCG/status/2101053995686957497"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/0lAPJ5",
+     "by": "Jacob Schade",
+     "for": "Beta Iconic #143"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/rlxLEG",
+     "by": "Pandart Studio",
+     "for": "Beta Iconic #143"
+    }
    ]
   },
   {
@@ -2885,6 +3247,13 @@
      "id": "2027791210220286426",
      "date": "2026-02-28",
      "url": "https://x.com/Cyberpunk_TCG/status/2027791210220286426"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/98Y1ON",
+     "by": "Mooncolony",
+     "for": "Welcome to Night City Uncommon #016 (beta and retail), Nova Rare 001 (Edgerunner Open S 1)"
     }
    ]
   },
@@ -2930,6 +3299,13 @@
      "date": "2026-03-19",
      "url": "https://x.com/Cyberpunk_TCG/status/2034511375859331359"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/ZlkO2m",
+     "by": "Vincenzo Riccardi",
+     "for": "Nova Rare 004 (Box Toppers - Retail), Serialized /99 047 (Edgerunner Open S 1)"
+    }
    ]
   },
   {
@@ -2968,7 +3344,10 @@
      "printing": "Set 1 art preview, Retail Iconic #164"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/8vmGLG",
+    "https://www.artstation.com/artwork/XaPaGY"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -2980,6 +3359,18 @@
      "id": "2112288133609881679",
      "date": "2026-10-19",
      "url": "https://x.com/Cyberpunk_TCG/status/2112288133609881679"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/8vmGLG",
+     "by": "Dardo Studios",
+     "for": "Beta Iconic #164"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/XaPaGY",
+     "by": "Mooncolony",
+     "for": "Retail Iconic #164"
     }
    ]
   },
@@ -3019,7 +3410,10 @@
     }
    ],
    "artstation": [
-    "https://www.artstation.com/artwork/lERYg5"
+    "https://www.artstation.com/artwork/lERYg5",
+    "https://www.artstation.com/artwork/2Lyq8x",
+    "https://www.artstation.com/artwork/G11wQB",
+    "https://www.artstation.com/artwork/P4Gemr"
    ],
    "link_only_art": [
     {
@@ -3032,6 +3426,28 @@
      "id": "2045171624224207074",
      "date": "2026-04-17",
      "url": "https://x.com/Cyberpunk_TCG/status/2045171624224207074"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/lERYg5",
+     "by": "Divebound",
+     "for": "Beta Iconic #169"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/2Lyq8x",
+     "by": "Riz Yangpeiv",
+     "for": "Beta Iconic #169"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/G11wQB",
+     "by": "Divebound",
+     "for": "Retail Iconic #169, Serialized /99 052 (Edgerunner Open S 1)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/P4Gemr",
+     "by": "Riz Yangpeiv",
+     "for": "Retail Iconic #169, Serialized /99 052 (Edgerunner Open S 1)"
     }
    ]
   },
@@ -3287,6 +3703,13 @@
      "date": "2026-03-18",
      "url": "https://x.com/Cyberpunk_TCG/status/2034288592231567627"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/rlaL9O",
+     "by": "Envar",
+     "for": "The Heist Starter Deck Epic #012 (beta and retail)"
+    }
    ]
   },
   {
@@ -3326,6 +3749,13 @@
      "date": "2026-06-26",
      "url": "https://x.com/Cyberpunk_TCG/status/2070613320214737213"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Xa1ZZy",
+     "by": "Dardo Studios",
+     "for": "Welcome to Night City Epic #020 (beta and retail)"
+    }
    ]
   },
   {
@@ -3364,6 +3794,13 @@
      "id": "2060270129846329422",
      "date": "2026-05-29",
      "url": "https://x.com/Cyberpunk_TCG/status/2060270129846329422"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/31EroY",
+     "by": "TOPDOG Entertainment",
+     "for": "Welcome to Night City Epic #057 (beta and retail)"
     }
    ]
   },
@@ -3413,6 +3850,13 @@
      "id": "2036141611822797069",
      "date": "2026-03-23",
      "url": "https://x.com/Cyberpunk_TCG/status/2036141611822797069"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/rlaL9O",
+     "by": "Envar",
+     "for": "The Heist Starter Deck Epic #001 (beta and retail)"
     }
    ]
   },
@@ -3491,7 +3935,9 @@
      "printing": "Pre-Release Retail Rare #010"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/DYAEeA"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -3503,6 +3949,13 @@
      "id": "2114025313596215785",
      "date": "2026-10-24",
      "url": "https://x.com/Cyberpunk_TCG/status/2114025313596215785"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/DYAEeA",
+     "by": "Mooncolony",
+     "for": "Welcome to Night City Rare #110 (beta and retail), Pre-Release Retail Rare #010"
     }
    ]
   },
@@ -3542,7 +3995,14 @@
      "by": "ArtStation"
     }
    ],
-   "reveals": []
+   "reveals": [],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/gRaOdm",
+     "by": "Vincenzo Riccardi",
+     "for": "Nova Rare 001 (Box Toppers - Retail), Serialized /99 034 (Edgerunner Open S 1)"
+    }
+   ]
   },
   {
    "name": "Yorinobu Arasaka - Steel Dragon",
@@ -3582,6 +4042,18 @@
      "id": "2039734999889363298",
      "date": "2026-04-02",
      "url": "https://x.com/Cyberpunk_TCG/status/2039734999889363298"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Ez3V84",
+     "by": "Mooncolony",
+     "for": "Welcome to Night City Rare #022 (beta and retail)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/1NAJ8X",
+     "by": "Tulio Brito",
+     "for": "Welcome to Night City Rare #022 (beta and retail)"
     }
    ]
   },
@@ -3652,13 +4124,22 @@
      "printing": "Set 1 art preview, shared #006"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/1LLQ3X"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2067351848676180061",
      "date": "2026-06-17",
      "url": "https://x.com/Cyberpunk_TCG/status/2067351848676180061"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/1LLQ3X",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Common #006 (beta and retail)"
     }
    ]
   },
@@ -3725,6 +4206,7 @@
     }
    ],
    "artstation": [
+    "https://www.artstation.com/artwork/31b5nm",
     "https://www.artstation.com/artwork/8vw4Kw"
    ],
    "link_only_art": [],
@@ -3743,6 +4225,18 @@
      "id": "2102066423174414620",
      "date": "2026-09-21",
      "url": "https://x.com/Cyberpunk_TCG/status/2102066423174414620"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/31b5nm",
+     "by": "Mooncolony",
+     "for": "Beta Iconic #163"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/8vw4Kw",
+     "by": "Dardo Studios",
+     "for": "Welcome to Night City Epic #063 (beta and retail)"
     }
    ]
   },
@@ -3786,7 +4280,9 @@
      "printing": "Set 1 art preview, Retail Iconic #165"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/o0xlym"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -3808,6 +4304,13 @@
      "id": "2105328187806814508",
      "date": "2026-09-30",
      "url": "https://x.com/Cyberpunk_TCG/status/2105328187806814508"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/o0xlym",
+     "by": "Dardo Studios",
+     "for": "Retail Iconic #165"
     }
    ]
   },
@@ -3839,7 +4342,9 @@
      "printing": "Welcome to Night City Epic #138 (beta and retail)"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/rzXdvJ"
+   ],
    "link_only_art": [],
    "reveals": [
     {
@@ -3851,6 +4356,13 @@
      "id": "2102865823610146948",
      "date": "2026-09-23",
      "url": "https://x.com/Cyberpunk_TCG/status/2102865823610146948"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/rzXdvJ",
+     "by": "Dardo Studios",
+     "for": "Welcome to Night City Epic #138 (beta and retail)"
     }
    ]
   },
@@ -4161,6 +4673,13 @@
      "date": "2026-06-11",
      "url": "https://x.com/Cyberpunk_TCG/status/2065102493466431920"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/O3yZQ8",
+     "by": "ADIA",
+     "for": "Welcome to Night City Uncommon #066 (beta and retail), Nova Rare 007 (Night City Brawl S 1), Brawl Champ 025 (Night City Brawl S 1)"
+    }
    ]
   },
   {
@@ -4227,6 +4746,13 @@
      "id": "2115202346376405088",
      "date": "2026-10-27",
      "url": "https://x.com/Cyberpunk_TCG/status/2115202346376405088"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/QxxJZE",
+     "by": "Grafit Studio",
+     "for": "Burn Bright art preview"
     }
    ]
   },
@@ -4469,7 +4995,14 @@
      "by": "ArtStation"
     }
    ],
-   "reveals": []
+   "reveals": [],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/18k3P2",
+     "by": "Daniel Valaisis",
+     "for": "Delamain ad"
+    }
+   ]
   },
   {
    "name": "Detonate",
@@ -4566,7 +5099,14 @@
      "by": "ArtStation"
     }
    ],
-   "reveals": []
+   "reveals": [],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/DL0WEe",
+     "by": "Ivan Shavrin",
+     "for": "Welcome to Night City Rare #128 (beta and retail), Nova Rare 016 (Night City Brawl S 1), Brawl Champ 034 (Night City Brawl S 1)"
+    }
+   ]
   },
   {
    "name": "EM Threading",
@@ -4586,13 +5126,22 @@
      "printing": "Burn Bright art preview"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/rzWlO6"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2131947855589843302",
      "date": "2026-12-13",
      "url": "https://x.com/Cyberpunk_TCG/status/2131947855589843302"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/rzWlO6",
+     "by": "TOPDOG Entertainment",
+     "for": "Burn Bright art preview"
     }
    ]
   },
@@ -4873,6 +5422,13 @@
      "id": "2029603124084719760",
      "date": "2026-03-05",
      "url": "https://x.com/Cyberpunk_TCG/status/2029603124084719760"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/a0ARK8",
+     "by": "TOPDOG Entertainment",
+     "for": "Welcome to Night City Common #060 (beta and retail), Nova Rare 011 (Pre-Release Retail)"
     }
    ]
   },
@@ -5198,13 +5754,22 @@
      "printing": "Burn Bright art preview"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/rzWlOL"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2126724670254657743",
      "date": "2026-11-28",
      "url": "https://x.com/Cyberpunk_TCG/status/2126724670254657743"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/rzWlOL",
+     "by": "TOPDOG Entertainment",
+     "for": "Burn Bright art preview"
     }
    ]
   },
@@ -6182,7 +6747,14 @@
      "by": "ArtStation"
     }
    ],
-   "reveals": []
+   "reveals": [],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/6LY1ON",
+     "by": "Ivan Shavrin",
+     "for": "Welcome to Night City Uncommon #026 (beta and retail), Nova Rare 003 (Night City Brawl S 1), Brawl Champ 021 (Night City Brawl S 1)"
+    }
+   ]
   },
   {
    "name": "Secondhand Bombus",
@@ -6757,13 +7329,22 @@
      "printing": "Set 1 art preview, shared #092"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/Jwwq3D"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2062203347495477663",
      "date": "2026-06-03",
      "url": "https://x.com/Cyberpunk_TCG/status/2062203347495477663"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Jwwq3D",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Uncommon #092 (beta and retail), Nova Rare 011 (Night City Brawl S 1), Brawl Champ 029 (Night City Brawl S 1)"
     }
    ]
   },
@@ -6982,6 +7563,13 @@
      "date": "2026-07-06",
      "url": "https://x.com/Cyberpunk_TCG/status/2074162017745690728"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Wd2qx2",
+     "by": "Mooncolony",
+     "for": "Welcome to Night City Common #121 (beta and retail)"
+    }
    ]
   },
   {
@@ -7060,13 +7648,22 @@
      "printing": "Set 1 art preview, shared #134"
     }
    ],
-   "artstation": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/Z00mxG"
+   ],
    "link_only_art": [],
    "reveals": [
     {
      "id": "2079235003779616825",
      "date": "2026-07-20",
      "url": "https://x.com/Cyberpunk_TCG/status/2079235003779616825"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/Z00mxG",
+     "by": "Daniel Valaisis",
+     "for": "Welcome to Night City Rare #134 (beta and retail)"
     }
    ]
   },
@@ -7169,7 +7766,14 @@
      "by": "Grafit Studio"
     }
    ],
-   "reveals": []
+   "reveals": [],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/QxxJZE",
+     "by": "Grafit Studio",
+     "for": "Full art"
+    }
+   ]
   },
   {
    "name": "Riot Shield",
@@ -7207,6 +7811,13 @@
      "id": "2056405032522658180",
      "date": "2026-05-18",
      "url": "https://x.com/Cyberpunk_TCG/status/2056405032522658180"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/8vBoW6",
+     "by": "TOPDOG Entertainment",
+     "for": "Welcome to Night City Uncommon #094 (beta and retail)"
     }
    ]
   },
@@ -7311,6 +7922,13 @@
      "date": "2026-05-25",
      "url": "https://x.com/Cyberpunk_TCG/status/2058956268354629922"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/O3yZQ8",
+     "by": "ADIA",
+     "for": "Welcome to Night City Common #130 (beta and retail)"
+    }
    ]
   },
   {
@@ -7414,6 +8032,13 @@
      "date": "2026-05-20",
      "url": "https://x.com/Cyberpunk_TCG/status/2057130009593086267"
     }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/O3yZQ8",
+     "by": "ADIA",
+     "for": "Welcome to Night City Common #127 (beta and retail)"
+    }
    ]
   },
   {
@@ -7486,6 +8111,18 @@
      "id": "2076709506042454192",
      "date": "2026-07-13",
      "url": "https://x.com/Cyberpunk_TCG/status/2076709506042454192"
+    }
+   ],
+   "art_links": [
+    {
+     "url": "https://www.artstation.com/artwork/41885l",
+     "by": "Mooncolony",
+     "for": "Welcome to Night City Common #096 (beta and retail)"
+    },
+    {
+     "url": "https://www.artstation.com/artwork/41XdY1",
+     "by": "Tulio Brito",
+     "for": "Welcome to Night City Common #096 (beta and retail)"
     }
    ]
   }

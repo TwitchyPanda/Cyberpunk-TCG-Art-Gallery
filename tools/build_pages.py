@@ -158,10 +158,10 @@ if missing:
     raise SystemExit(f"These images aren't on any browse page: {missing}")
 
 # Art links
-rows = [f"| [{title(c)}](../{c['path']}) | {', '.join(c['artists'])} | " + " · ".join(f"[ArtStation {n}]({u})" if len(c["artstation"]) > 1 else f"[ArtStation]({u})"
-        for n, u in enumerate(c["artstation"], 1)) + " |" for c in sorted(CARDS, key=title) if c["artstation"]]
+rows = [f"| [{title(c)}](../{c['path']}) | " + "<br>".join(f"{x['for']}: [{x['by']}]({x['url']})" for x in c["art_links"]) + " |"
+        for c in sorted(CARDS, key=title) if c.get("art_links")]
 write("browse/art-links.md", f"# Full Artwork + Extras\n\n{BACK}"
-      "| Card | Artist | Full art |\n|---|---|---|\n" + "\n".join(rows))
+      "| Card | Full art |\n|---|---|\n" + "\n".join(rows))
 
 # Artists
 by = defaultdict(set)

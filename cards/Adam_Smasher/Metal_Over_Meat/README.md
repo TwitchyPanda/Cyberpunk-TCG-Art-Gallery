@@ -21,7 +21,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/q0QDWz
+- **Welcome to Night City Epic #041 (beta and retail)**: [Dardo Studios on ArtStation](https://www.artstation.com/artwork/q0QDWz)
 
 ## Official reveals
 

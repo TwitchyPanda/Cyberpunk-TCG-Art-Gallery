@@ -19,6 +19,10 @@
 
 <p><img src="beta-158.webp" width="220" alt="Beta Iconic #158"> <img src="retail-158.webp" width="220" alt="Retail Iconic #158"> <img src="nova-054.webp" width="220" alt="Nova Rare 054 (Edgerunner Open S 1)"> <img src="set1-110.webp" width="220" alt="Welcome to Night City Rare #110 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #110"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #158"> <img src="prerelease-retail-010.webp" width="220" alt="Pre-Release Retail Rare #010"></p>
 
+## Full Artwork + Extras
+
+- **Welcome to Night City Rare #110 (beta and retail), Pre-Release Retail Rare #010**: [Mooncolony on ArtStation](https://www.artstation.com/artwork/DYAEeA)
+
 ## Official reveals
 
 - 2026-07-31: [post on X](https://x.com/Cyberpunk_TCG/status/2083296876770599100) · [images in this repo](../../../marketing/x-posts/2026-07/2026-07-31-2083296876770599100)

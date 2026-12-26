@@ -18,6 +18,10 @@
 
 <p><img src="beta-165.webp" width="220" alt="Beta Iconic #165"> <img src="retail-165.webp" width="220" alt="Retail Iconic #165"> <img src="set1-093.webp" width="220" alt="Welcome to Night City Epic #093 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #093"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #165"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #165"></p>
 
+## Full Artwork + Extras
+
+- **Retail Iconic #165**: [Dardo Studios on ArtStation](https://www.artstation.com/artwork/o0xlym)
+
 ## Official reveals
 
 - 2026-05-01: [post on X](https://x.com/Cyberpunk_TCG/status/2050244362987094194) · [images in this repo](../../../marketing/x-posts/2026-05/2026-05-01-2050244362987094194)

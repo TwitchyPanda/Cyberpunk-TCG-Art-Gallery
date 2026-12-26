@@ -17,4 +17,4 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/18k3P2
+- **Delamain ad**: [Daniel Valaisis on ArtStation](https://www.artstation.com/artwork/18k3P2)

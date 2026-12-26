@@ -21,8 +21,8 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/0lAPJ5
-- https://www.artstation.com/artwork/rlxLEG
+- **Beta Iconic #143**: [Jacob Schade on ArtStation](https://www.artstation.com/artwork/0lAPJ5)
+- **Beta Iconic #143**: [Pandart Studio on ArtStation](https://www.artstation.com/artwork/rlxLEG)
 
 ## Official reveals
 

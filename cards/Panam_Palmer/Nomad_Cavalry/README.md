@@ -18,6 +18,10 @@
 
 <p><img src="beta-154.webp" width="220" alt="Beta Iconic #154"> <img src="retail-154.webp" width="220" alt="Retail Iconic #154"> <img src="nova-046.webp" width="220" alt="Nova Rare 046 (Edgerunner Open S 1)"> <img src="set1-075.webp" width="220" alt="Welcome to Night City Epic #075 (beta and retail)"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #154"> <img src="prerelease-beta-008.webp" width="220" alt="Pre-Release Beta Epic #008"></p>
 
+## Full Artwork + Extras
+
+- **Retail Iconic #154, Nova Rare 046 (Edgerunner Open S 1)**: [Bin Ye on ArtStation](https://www.artstation.com/artwork/ndZgBo)
+
 ## Official reveals
 
 - 2026-03-13: [post on X](https://x.com/Cyberpunk_TCG/status/2032487269597139092) · [images in this repo](../../../marketing/x-posts/2026-03/2026-03-13-2032487269597139092)

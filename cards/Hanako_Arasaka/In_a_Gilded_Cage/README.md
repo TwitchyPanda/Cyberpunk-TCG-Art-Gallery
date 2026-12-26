@@ -16,6 +16,11 @@
 
 <p><img src="beta-162.webp" width="220" alt="Beta Iconic #162"> <img src="retail-162.webp" width="220" alt="Retail Iconic #162"> <img src="set1-046.webp" width="220" alt="Welcome to Night City Rare #046 (beta and retail)"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #162"></p>
 
+## Full Artwork + Extras
+
+- **Beta Iconic #162**: [Dardo Studios on ArtStation](https://www.artstation.com/artwork/ayEb8J)
+- **Welcome to Night City Rare #046 (beta and retail)**: [Daniel Valaisis on ArtStation](https://www.artstation.com/artwork/8B9NgG)
+
 ## Official reveals
 
 - 2026-03-12: [post on X](https://x.com/Cyberpunk_TCG/status/2032124919866167585) · [images in this repo](../../../marketing/x-posts/2026-03/2026-03-12-2032124919866167585)

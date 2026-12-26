@@ -21,9 +21,9 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/DYLV1O
-- https://www.artstation.com/artwork/rlxLEG
-- https://www.artstation.com/artwork/4NAZbY
+- **Beta Iconic #145**: [Gaowen Fu on ArtStation](https://www.artstation.com/artwork/4NAZbY)
+- **Beta Iconic #145**: [Pandart Studio on ArtStation](https://www.artstation.com/artwork/rlxLEG)
+- **Retail Iconic #145, Nova Rare 035 (Edgerunner Open S 1)**: [Kuya Jaypi on ArtStation](https://www.artstation.com/artwork/DYLV1O)
 
 ## Official reveals
 

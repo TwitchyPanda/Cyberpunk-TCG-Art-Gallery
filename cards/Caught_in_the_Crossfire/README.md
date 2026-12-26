@@ -13,7 +13,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/QxxJZE
+- **Burn Bright art preview**: [Grafit Studio on ArtStation](https://www.artstation.com/artwork/QxxJZE)
 
 ## Official reveals
 

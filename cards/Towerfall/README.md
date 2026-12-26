@@ -15,6 +15,10 @@
 
 <p><img src="beta-167.webp" width="220" alt="Beta Iconic #167"> <img src="retail-167.webp" width="220" alt="Retail Iconic #167"> <img src="set1-138.webp" width="220" alt="Welcome to Night City Epic #138 (beta and retail)"></p>
 
+## Full Artwork + Extras
+
+- **Welcome to Night City Epic #138 (beta and retail)**: [Dardo Studios on ArtStation](https://www.artstation.com/artwork/rzXdvJ)
+
 ## Official reveals
 
 - 2026-09-03: [post on X](https://x.com/Cyberpunk_TCG/status/2095618132257722560) · [images in this repo](../../marketing/x-posts/2026-09/2026-09-03-2095618132257722560)

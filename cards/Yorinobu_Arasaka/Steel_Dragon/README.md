@@ -16,8 +16,8 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/Ez3V84
-- https://www.artstation.com/artwork/1NAJ8X
+- **Welcome to Night City Rare #022 (beta and retail)**: [Mooncolony on ArtStation](https://www.artstation.com/artwork/Ez3V84)
+- **Welcome to Night City Rare #022 (beta and retail)**: [Tulio Brito on ArtStation](https://www.artstation.com/artwork/1NAJ8X)
 
 ## Official reveals
 

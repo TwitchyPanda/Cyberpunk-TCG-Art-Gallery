@@ -23,9 +23,10 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/o0bZvz
-- https://www.artstation.com/artwork/rlxLEG
-- https://www.artstation.com/artwork/gRkzkZ
+- **Beta Iconic #155**: [Reinaldo Indrajaya on ArtStation](https://www.artstation.com/artwork/o0bZvz)
+- **Retail Iconic #155, Nova Rare 048 (Edgerunner Open S 1)**: [Radiance Li on ArtStation](https://www.artstation.com/artwork/gRkzkZ)
+- **Retail Iconic #155, Nova Rare 048 (Edgerunner Open S 1)**: [Pandart Studio on ArtStation](https://www.artstation.com/artwork/rlxLEG)
+- **Welcome to Night City Rare #106 (beta and retail), Pre-Release Beta Rare #009, Pre-Release Retail Rare #009**: [Daniel Valaisis on ArtStation](https://www.artstation.com/artwork/x31AZO)
 
 ## Official reveals
 

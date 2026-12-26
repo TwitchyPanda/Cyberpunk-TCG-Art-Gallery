@@ -20,7 +20,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/lERw2k
+- **Beta Iconic #159**: [Dardo Studios on ArtStation](https://www.artstation.com/artwork/lERw2k)
 
 ## Official reveals
 

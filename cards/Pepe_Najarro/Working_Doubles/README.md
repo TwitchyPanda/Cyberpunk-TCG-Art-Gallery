@@ -16,7 +16,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/2LB5xY
+- **Welcome to Night City Uncommon #086 (beta and retail)**: [TOPDOG Entertainment on ArtStation](https://www.artstation.com/artwork/2LB5xY)
 
 ## Official reveals
 

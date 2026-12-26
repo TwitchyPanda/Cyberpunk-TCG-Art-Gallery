@@ -17,6 +17,11 @@
 
 <p><img src="beta-164.webp" width="220" alt="Beta Iconic #164"> <img src="retail-164.webp" width="220" alt="Retail Iconic #164"> <img src="set1-088.webp" width="220" alt="Welcome to Night City Rare #088 (beta and retail)"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #164"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #164"></p>
 
+## Full Artwork + Extras
+
+- **Beta Iconic #164**: [Dardo Studios on ArtStation](https://www.artstation.com/artwork/8vmGLG)
+- **Retail Iconic #164**: [Mooncolony on ArtStation](https://www.artstation.com/artwork/XaPaGY)
+
 ## Official reveals
 
 - 2026-08-17: [post on X](https://x.com/Cyberpunk_TCG/status/2089382469891989912) · [images in this repo](../../../marketing/x-posts/2026-08/2026-08-17-2089382469891989912)

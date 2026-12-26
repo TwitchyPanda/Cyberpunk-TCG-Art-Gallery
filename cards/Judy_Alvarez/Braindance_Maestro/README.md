@@ -25,7 +25,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/x3G5OY
+- **Welcome to Night City Epic #108 (beta and retail), Pre-Release Beta Epic #010**: [Gautier Viller on ArtStation](https://www.artstation.com/artwork/x3G5OY)
 
 ## Official reveals
 

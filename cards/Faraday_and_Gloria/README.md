@@ -4,4 +4,4 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/QxxJZE
+- **Full art**: [Grafit Studio on ArtStation](https://www.artstation.com/artwork/QxxJZE)

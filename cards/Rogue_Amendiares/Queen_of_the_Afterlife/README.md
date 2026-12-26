@@ -18,7 +18,8 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/ZlNbDm
+- **Retail Iconic #166**: [Dardo Studios on ArtStation](https://www.artstation.com/artwork/41aq9k)
+- **Welcome to Night City Epic #126 (beta and retail)**: [Mooncolony on ArtStation](https://www.artstation.com/artwork/ZlNbDm)
 
 ## Official reveals
 

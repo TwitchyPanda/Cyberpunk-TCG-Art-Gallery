@@ -16,8 +16,8 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/41885l
-- https://www.artstation.com/artwork/41XdY1
+- **Welcome to Night City Common #096 (beta and retail)**: [Mooncolony on ArtStation](https://www.artstation.com/artwork/41885l)
+- **Welcome to Night City Common #096 (beta and retail)**: [Tulio Brito on ArtStation](https://www.artstation.com/artwork/41XdY1)
 
 ## Official reveals
 

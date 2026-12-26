@@ -16,7 +16,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/Wd2qx2
+- **Welcome to Night City Common #121 (beta and retail)**: [Mooncolony on ArtStation](https://www.artstation.com/artwork/Wd2qx2)
 
 ## Official reveals
 

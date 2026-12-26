@@ -18,7 +18,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/2LqEEa
+- **Beta Iconic #161**: [Dardo Studios on ArtStation](https://www.artstation.com/artwork/2LqEEa)
 
 ## Official reveals
 

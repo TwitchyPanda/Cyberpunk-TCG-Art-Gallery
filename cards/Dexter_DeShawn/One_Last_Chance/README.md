@@ -16,8 +16,8 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/5WNGNO
-- https://www.artstation.com/artwork/a0AOO2
+- **The Heist Starter Deck Uncommon #002 (beta and retail)**: [Mooncolony on ArtStation](https://www.artstation.com/artwork/5WNGNO)
+- **The Heist Starter Deck Uncommon #002 (beta and retail)**: [Gabriel Rubio on ArtStation](https://www.artstation.com/artwork/a0AOO2)
 
 ## Official reveals
 

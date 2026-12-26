@@ -18,7 +18,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/O3yZQ8
+- **Welcome to Night City Uncommon #066 (beta and retail), Nova Rare 007 (Night City Brawl S 1), Brawl Champ 025 (Night City Brawl S 1)**: [ADIA on ArtStation](https://www.artstation.com/artwork/O3yZQ8)
 
 ## Official reveals
 

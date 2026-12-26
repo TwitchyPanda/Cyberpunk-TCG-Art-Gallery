@@ -17,7 +17,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/rlaL9O
+- **The Heist Starter Deck Epic #001 (beta and retail)**: [Envar on ArtStation](https://www.artstation.com/artwork/rlaL9O)
 
 ## Official reveals
 

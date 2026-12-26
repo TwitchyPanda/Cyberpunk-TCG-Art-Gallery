@@ -2,49 +2,70 @@
 
 [← Back to the gallery](../README.md)
 
-| Card | Artist | Full art |
-|---|---|---|
-| [Adam Smasher: Ender of Legends](../cards/Adam_Smasher/Ender_of_Legends) | Pandart Studio, Jacob Schade, Michał Dziekan | [ArtStation](https://www.artstation.com/artwork/O3mNay) |
-| [Adam Smasher: Metal Over Meat](../cards/Adam_Smasher/Metal_Over_Meat) | Toni Infante, Łukasz Poller, Dardo Studios | [ArtStation](https://www.artstation.com/artwork/q0QDWz) |
-| [Alt Cunningham: Mother of Daemons](../cards/Alt_Cunningham/Mother_of_Daemons) | Dardo Studios, Łukasz Poller, Mooncolony | [ArtStation](https://www.artstation.com/artwork/2LqEEa) |
-| [Alt Cunningham: Soulkiller Architect](../cards/Alt_Cunningham/Soulkiller_Architect) | Pandart Studio, Radiance Li, Reinaldo Indrajaya, Daniel Valaisis | [ArtStation 1](https://www.artstation.com/artwork/o0bZvz) · [ArtStation 2](https://www.artstation.com/artwork/rlxLEG) · [ArtStation 3](https://www.artstation.com/artwork/gRkzkZ) |
-| [Bootleg Black Sapphire Show](../cards/Bootleg_Black_Sapphire_Show) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
-| [Caught in the Crossfire](../cards/Caught_in_the_Crossfire) | Grafit Studio | [ArtStation](https://www.artstation.com/artwork/QxxJZE) |
-| [Delamain Cab](../cards/Delamain_Cab) | Daniel Valaisis, CD PROJEKT RED | [ArtStation](https://www.artstation.com/artwork/18k3P2) |
-| [Delamain: Rideshare AI](../cards/Delamain/Rideshare_AI) | Łukasz Wiktorzak | [ArtStation](https://www.artstation.com/artwork/mOA9z9) |
-| [Dexter DeShawn: Off the Grid](../cards/Dexter_DeShawn/Off_the_Grid) | Pandart Studio, TOPDOG Entertainment, Envar | [ArtStation](https://www.artstation.com/artwork/Y8Gzed) |
-| [Dexter DeShawn: One Last Chance](../cards/Dexter_DeShawn/One_Last_Chance) | Gabriel Rubio, Mooncolony | [ArtStation 1](https://www.artstation.com/artwork/5WNGNO) · [ArtStation 2](https://www.artstation.com/artwork/a0AOO2) |
-| [Dum Dum: Maelstrom Triggerman](../cards/Dum_Dum/Maelstrom_Triggerman) | Pandart Studio, Kuya Jaypi, Gaowen Fu, Łukasz Poller | [ArtStation 1](https://www.artstation.com/artwork/DYLV1O) · [ArtStation 2](https://www.artstation.com/artwork/rlxLEG) · [ArtStation 3](https://www.artstation.com/artwork/4NAZbY) |
-| [Dying Night: V's Pistol](../cards/Dying_Night/Vs_Pistol) | Ivan Shavrin | [ArtStation](https://www.artstation.com/artwork/DL0WEe) |
-| [Faraday and Gloria](../cards/Faraday_and_Gloria) | Grafit Studio | [ArtStation](https://www.artstation.com/artwork/QxxJZE) |
-| [Gorilla Arms](../cards/Gorilla_Arms) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/a0ARK8) |
-| [Goro Takemura: Hands Unclean](../cards/Goro_Takemura/Hands_Unclean) | Vincenzo Riccardi, Bad Moon Art Studio | [ArtStation 1](https://www.artstation.com/artwork/Bk82D4) · [ArtStation 2](https://www.artstation.com/artwork/Ov8ovJ) |
-| [Goro Takemura: Vengeful Bodyguard](../cards/Goro_Takemura/Vengeful_Bodyguard) | Pandart Studio, Gaowen Fu, Daniel Valaisis | [ArtStation 1](https://www.artstation.com/artwork/rlxLEG) · [ArtStation 2](https://www.artstation.com/artwork/dyE10K) |
-| [Jackie Welles: Pour One Out For Me](../cards/Jackie_Welles/Pour_One_Out_For_Me) | Ito (Kirby's Comic Art), Envar | [ArtStation](https://www.artstation.com/artwork/rlaL9O) |
-| [Johnny Silverhand: Never Stop Fighting](../cards/Johnny_Silverhand/Never_Stop_Fighting) | Dardo Studios, Atomhawk, Łukasz Poller | [ArtStation](https://www.artstation.com/artwork/lERw2k) |
-| [Johnny Silverhand: Rocking Renegade](../cards/Johnny_Silverhand/Rocking_Renegade) | Divebound, Daniel Valaisis | [ArtStation](https://www.artstation.com/artwork/V2wDW8) |
-| [Judy Álvarez: Braindance Maestro](../cards/Judy_Alvarez/Braindance_Maestro) | Pandart Studio, Envar, Gautier Viller | [ArtStation](https://www.artstation.com/artwork/x3G5OY) |
-| [Judy Álvarez: Nothing to Doubt](../cards/Judy_Alvarez/Nothing_to_Doubt) | Divebound, Ilya Kuvshinov | [ArtStation](https://www.artstation.com/artwork/qJq6nz) |
-| [Kerry Eurodyne: Axe, Attitude, Audience](../cards/Kerry_Eurodyne/Axe_Attitude_Audience) | Pandart Studio, Jacob Schade, Daniel Valaisis | [ArtStation](https://www.artstation.com/artwork/Y8K2bb) |
-| [Maman Brigitte: Spirit of Death](../cards/Maman_Brigitte/Spirit_of_Death) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/yA4XkJ) |
-| [Modded Muramasa](../cards/Modded_Muramasa) | Mooncolony | [ArtStation](https://www.artstation.com/artwork/Wd2qx2) |
-| [Panam Palmer: Strength Through Family](../cards/Panam_Palmer/Strength_Through_Family) | Divebound, Ilya Kuvshinov | [ArtStation](https://www.artstation.com/artwork/LaeynP) |
-| [Pepe Najarro: Working Doubles](../cards/Pepe_Najarro/Working_Doubles) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/2LB5xY) |
-| [Riot Shield](../cards/Riot_Shield) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/8vBoW6) |
-| [Rita Wheeler: No Stupid Questions](../cards/Rita_Wheeler/No_Stupid_Questions) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/1LNW1o) |
-| [Rogue Amendiares: Queen of the Afterlife](../cards/Rogue_Amendiares/Queen_of_the_Afterlife) | ADIA, Dardo Studios, Mooncolony | [ArtStation](https://www.artstation.com/artwork/ZlNbDm) |
-| [Royce: Don't Call Me Simon](../cards/Royce/Dont_Call_Me_Simon) | Mooncolony | [ArtStation](https://www.artstation.com/artwork/98Y1ON) |
-| [Royce: Psycho on the Edge](../cards/Royce/Psycho_on_the_Edge) | Pandart Studio, Jacob Schade, Michal Ivan | [ArtStation 1](https://www.artstation.com/artwork/0lAPJ5) · [ArtStation 2](https://www.artstation.com/artwork/rlxLEG) |
-| [Saburo Arasaka: Stubborn Patriarch](../cards/Saburo_Arasaka/Stubborn_Patriarch) | Vincenzo Riccardi, ADIA | [ArtStation](https://www.artstation.com/artwork/ZlkO2m) |
-| [Sasha Yakovleva: Won't Let You Down](../cards/Sasha_Yakovleva/Wont_Let_You_Down) | Divebound, Łukasz Poller | [ArtStation](https://www.artstation.com/artwork/lERYg5) |
-| [Satori: Sword of Saburo](../cards/Satori/Sword_of_Saburo) | Ivan Shavrin | [ArtStation](https://www.artstation.com/artwork/6LY1ON) |
-| [Tetratronic Rippler](../cards/Tetratronic_Rippler) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
-| [The Relic: Experimental Biochip](../cards/The_Relic/Experimental_Biochip) | Mooncolony, Łukasz Poller, Dardo Studios | [ArtStation](https://www.artstation.com/artwork/8vw4Kw) |
-| [V: Corporate Exile](../cards/V/Corporate_Exile) | Ito (Kirby's Comic Art), Envar | [ArtStation](https://www.artstation.com/artwork/rlaL9O) |
-| [V: Roamer of the Badlands](../cards/V/Roamer_of_the_Badlands) | Dardo Studios | [ArtStation](https://www.artstation.com/artwork/Xa1ZZy) |
-| [Viktor Vektor: Drop Your Illusions](../cards/Viktor_Vektor/Drop_Your_Illusions) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/31EroY) |
-| [Viktor Vektor: Sit Down and Relax](../cards/Viktor_Vektor/Sit_Down_and_Relax) | Ito (Kirby's Comic Art), Envar | [ArtStation](https://www.artstation.com/artwork/rlaL9O) |
-| [Westbrook Netrunner](../cards/Westbrook_Netrunner) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
-| [Yorinobu Arasaka: Embracing Destruction](../cards/Yorinobu_Arasaka/Embracing_Destruction) | Vincenzo Riccardi, ADIA | [ArtStation](https://www.artstation.com/artwork/gRaOdm) |
-| [Yorinobu Arasaka: Steel Dragon](../cards/Yorinobu_Arasaka/Steel_Dragon) | Mooncolony, Tulio Brito | [ArtStation 1](https://www.artstation.com/artwork/Ez3V84) · [ArtStation 2](https://www.artstation.com/artwork/1NAJ8X) |
-| [Zetatech Berserk](../cards/Zetatech_Berserk) | Mooncolony, Tulio Brito | [ArtStation 1](https://www.artstation.com/artwork/41885l) · [ArtStation 2](https://www.artstation.com/artwork/41XdY1) |
+| Card | Full art |
+|---|---|
+| [6th Street Recruits](../cards/6th_Street_Recruits) | Welcome to Night City Common #006 (beta and retail): [Daniel Valaisis](https://www.artstation.com/artwork/1LLQ3X) |
+| [Adam Smasher: Ender of Legends](../cards/Adam_Smasher/Ender_of_Legends) | Beta Iconic #141: [Jacob Schade](https://www.artstation.com/artwork/O3mNay) |
+| [Adam Smasher: Metal Over Meat](../cards/Adam_Smasher/Metal_Over_Meat) | Welcome to Night City Epic #041 (beta and retail): [Dardo Studios](https://www.artstation.com/artwork/q0QDWz) |
+| [Alt Cunningham: Mother of Daemons](../cards/Alt_Cunningham/Mother_of_Daemons) | Beta Iconic #161: [Dardo Studios](https://www.artstation.com/artwork/2LqEEa) |
+| [Alt Cunningham: Soulkiller Architect](../cards/Alt_Cunningham/Soulkiller_Architect) | Beta Iconic #155: [Reinaldo Indrajaya](https://www.artstation.com/artwork/o0bZvz)<br>Retail Iconic #155, Nova Rare 048 (Edgerunner Open S 1): [Radiance Li](https://www.artstation.com/artwork/gRkzkZ)<br>Retail Iconic #155, Nova Rare 048 (Edgerunner Open S 1): [Pandart Studio](https://www.artstation.com/artwork/rlxLEG)<br>Welcome to Night City Rare #106 (beta and retail), Pre-Release Beta Rare #009, Pre-Release Retail Rare #009: [Daniel Valaisis](https://www.artstation.com/artwork/x31AZO) |
+| [Bootleg Black Sapphire Show](../cards/Bootleg_Black_Sapphire_Show) | Welcome to Night City Uncommon #066 (beta and retail), Nova Rare 007 (Night City Brawl S 1), Brawl Champ 025 (Night City Brawl S 1): [ADIA](https://www.artstation.com/artwork/O3yZQ8) |
+| [Caught in the Crossfire](../cards/Caught_in_the_Crossfire) | Burn Bright art preview: [Grafit Studio](https://www.artstation.com/artwork/QxxJZE) |
+| [David Martinez: Burning Bright](../cards/David_Martinez/Burning_Bright) | Burn Bright art preview: [TOPDOG Entertainment](https://www.artstation.com/artwork/XaGJdL) |
+| [Delamain Cab](../cards/Delamain_Cab) | Delamain ad: [Daniel Valaisis](https://www.artstation.com/artwork/18k3P2) |
+| [Delamain: Rideshare AI](../cards/Delamain/Rideshare_AI) | Welcome to Night City Uncommon #111 (beta and retail): [Łukasz Wiktorzak](https://www.artstation.com/artwork/mOA9z9) |
+| [Dexter DeShawn: Off the Grid](../cards/Dexter_DeShawn/Off_the_Grid) | Nova Rare 012 (Edgerunner Open S 1), Regional stamp 016 (Edgerunner Open S 1), Finalist 020 (Edgerunner Open S 1), Champion 024 (Edgerunner Open S 1): [TOPDOG Entertainment](https://www.artstation.com/artwork/Y8Gzed) |
+| [Dexter DeShawn: One Last Chance](../cards/Dexter_DeShawn/One_Last_Chance) | The Heist Starter Deck Uncommon #002 (beta and retail): [Mooncolony](https://www.artstation.com/artwork/5WNGNO)<br>The Heist Starter Deck Uncommon #002 (beta and retail): [Gabriel Rubio](https://www.artstation.com/artwork/a0AOO2) |
+| [Dum Dum: Maelstrom Triggerman](../cards/Dum_Dum/Maelstrom_Triggerman) | Beta Iconic #145: [Gaowen Fu](https://www.artstation.com/artwork/4NAZbY)<br>Beta Iconic #145: [Pandart Studio](https://www.artstation.com/artwork/rlxLEG)<br>Retail Iconic #145, Nova Rare 035 (Edgerunner Open S 1): [Kuya Jaypi](https://www.artstation.com/artwork/DYLV1O) |
+| [Dying Night: V's Pistol](../cards/Dying_Night/Vs_Pistol) | Welcome to Night City Rare #128 (beta and retail), Nova Rare 016 (Night City Brawl S 1), Brawl Champ 034 (Night City Brawl S 1): [Ivan Shavrin](https://www.artstation.com/artwork/DL0WEe) |
+| [EM Threading](../cards/EM_Threading) | Burn Bright art preview: [TOPDOG Entertainment](https://www.artstation.com/artwork/rzWlO6) |
+| [Falco: Hang On Tight!](../cards/Falco/Hang_On_Tight) | Burn Bright art preview: [TOPDOG Entertainment](https://www.artstation.com/artwork/XaPYbD) |
+| [Faraday and Gloria](../cards/Faraday_and_Gloria) | Full art: [Grafit Studio](https://www.artstation.com/artwork/QxxJZE) |
+| [Gloria Martinez: The Future's Price](../cards/Gloria_Martinez/The_Futures_Price) | Burn Bright art preview: [Mooncolony](https://www.artstation.com/artwork/JwwmJn) |
+| [Gorilla Arms](../cards/Gorilla_Arms) | Welcome to Night City Common #060 (beta and retail), Nova Rare 011 (Pre-Release Retail): [TOPDOG Entertainment](https://www.artstation.com/artwork/a0ARK8) |
+| [Goro Takemura: Hands Unclean](../cards/Goro_Takemura/Hands_Unclean) | Nova Rare 003 (Box Toppers - Retail), Serialized /99 041 (Edgerunner Open S 1): [Vincenzo Riccardi](https://www.artstation.com/artwork/Bk82D4)<br>Embracing Power Starter Deck Epic #012 (beta and retail): [Bad Moon Art Studio](https://www.artstation.com/artwork/Ov8ovJ) |
+| [Goro Takemura: Vengeful Bodyguard](../cards/Goro_Takemura/Vengeful_Bodyguard) | Beta Iconic #150: [Gaowen Fu](https://www.artstation.com/artwork/dyE10K)<br>Beta Iconic #150: [Pandart Studio](https://www.artstation.com/artwork/rlxLEG) |
+| [Hanako Arasaka: Daughter of the Emperor](../cards/Hanako_Arasaka/Daughter_of_the_Emperor) | Welcome to Night City Rare #072 (beta and retail): [Daniel Valaisis](https://www.artstation.com/artwork/0aaqeG) |
+| [Hanako Arasaka: In a Gilded Cage](../cards/Hanako_Arasaka/In_a_Gilded_Cage) | Beta Iconic #162: [Dardo Studios](https://www.artstation.com/artwork/ayEb8J)<br>Welcome to Night City Rare #046 (beta and retail): [Daniel Valaisis](https://www.artstation.com/artwork/8B9NgG) |
+| [Jackie Welles: Mama's Favorite](../cards/Jackie_Welles/Mamas_Favorite) | Welcome to Night City Rare #073 (beta and retail), Pre-Release Beta Rare #007: [Daniel Valaisis](https://www.artstation.com/artwork/WXeqPD) |
+| [Jackie Welles: Pour One Out For Me](../cards/Jackie_Welles/Pour_One_Out_For_Me) | The Heist Starter Deck Epic #011 (beta and retail): [Envar](https://www.artstation.com/artwork/rlaL9O) |
+| [Johnny Silverhand: Never Stop Fighting](../cards/Johnny_Silverhand/Never_Stop_Fighting) | Beta Iconic #159: [Dardo Studios](https://www.artstation.com/artwork/lERw2k) |
+| [Johnny Silverhand: Rocking Renegade](../cards/Johnny_Silverhand/Rocking_Renegade) | Beta Iconic #168: [Divebound](https://www.artstation.com/artwork/V2wDW8)<br>Retail Iconic #168, Serialized /99 031 (Edgerunner Open S 1): [Divebound](https://www.artstation.com/artwork/8vvx8E)<br>Welcome to Night City Secret #003 (beta and retail): [Daniel Valaisis](https://www.artstation.com/artwork/5WNA4g) |
+| [Jorogumo Racer](../cards/Jorogumo_Racer) | Burn Bright art preview: [TOPDOG Entertainment](https://www.artstation.com/artwork/rzWlOL) |
+| [Judy Álvarez: Braindance Maestro](../cards/Judy_Alvarez/Braindance_Maestro) | Welcome to Night City Epic #108 (beta and retail), Pre-Release Beta Epic #010: [Gautier Viller](https://www.artstation.com/artwork/x3G5OY) |
+| [Judy Álvarez: Nothing to Doubt](../cards/Judy_Alvarez/Nothing_to_Doubt) | Beta Iconic #171: [Divebound](https://www.artstation.com/artwork/qJq6nz)<br>Beta Iconic #171: [Riz Yangpeiv](https://www.artstation.com/artwork/KREOrx)<br>Retail Iconic #171: [Divebound](https://www.artstation.com/artwork/P4493Z) |
+| [Kerry Eurodyne: Axe, Attitude, Audience](../cards/Kerry_Eurodyne/Axe_Attitude_Audience) | Beta Iconic #146: [Jacob Schade](https://www.artstation.com/artwork/Y8K2bb) |
+| [Lucyna Kushinada: Arasaka Prodigy](../cards/Lucyna_Kushinada/Arasaka_Prodigy) | Edgerunners: Burn Bright Common #126: [TOPDOG Entertainment](https://www.artstation.com/artwork/JwbrDz) |
+| [Lucyna Kushinada: Fresh Beginnings](../cards/Lucyna_Kushinada/Fresh_Beginnings) | Nova Rare 004a / 004b (Set 1 Promos): [Pandart Studio](https://www.artstation.com/artwork/rlxLEG) |
+| [Maman Brigitte: Spirit of Death](../cards/Maman_Brigitte/Spirit_of_Death) | Welcome to Night City Uncommon #118 (beta and retail), Nova Rare 015 (Night City Brawl S 1), Judge Promo 037 (Night City Brawl S 1), Brawl Champ 033 (Night City Brawl S 1): [TOPDOG Entertainment](https://www.artstation.com/artwork/yA4XkJ) |
+| [Meredith Stout: Stone Cold Corpo](../cards/Meredith_Stout/Stone_Cold_Corpo) | Welcome to Night City Rare #014 (beta and retail): [Daniel Valaisis](https://www.artstation.com/artwork/Ez3eze) |
+| [Modded Muramasa](../cards/Modded_Muramasa) | Welcome to Night City Common #121 (beta and retail): [Mooncolony](https://www.artstation.com/artwork/Wd2qx2) |
+| [Nocturne OP55 N1](../cards/Nocturne_OP55_N1) | Welcome to Night City Rare #134 (beta and retail): [Daniel Valaisis](https://www.artstation.com/artwork/Z00mxG) |
+| [Overwatch: Panam's Gift](../cards/Overwatch/Panams_Gift) | Retail Iconic #165: [Dardo Studios](https://www.artstation.com/artwork/o0xlym) |
+| [Panam Palmer: Nomad Cavalry](../cards/Panam_Palmer/Nomad_Cavalry) | Retail Iconic #154, Nova Rare 046 (Edgerunner Open S 1): [Bin Ye](https://www.artstation.com/artwork/ndZgBo) |
+| [Panam Palmer: Strength Through Family](../cards/Panam_Palmer/Strength_Through_Family) | Beta Iconic #170: [Divebound](https://www.artstation.com/artwork/LaeynP)<br>Beta Iconic #170: [Riz Yangpeiv](https://www.artstation.com/artwork/gwo88G)<br>Retail Iconic #170: [Divebound](https://www.artstation.com/artwork/WddZLE) |
+| [Pepe Najarro: Working Doubles](../cards/Pepe_Najarro/Working_Doubles) | Welcome to Night City Uncommon #086 (beta and retail): [TOPDOG Entertainment](https://www.artstation.com/artwork/2LB5xY) |
+| [Placide: Voodoo Sentinel](../cards/Placide/Voodoo_Sentinel) | Welcome to Night City Rare #123 (beta and retail): [Mooncolony](https://www.artstation.com/artwork/kNY3Lx)<br>Welcome to Night City Rare #123 (beta and retail): [Tulio Brito](https://www.artstation.com/artwork/oJ4L2B) |
+| [Riot Shield](../cards/Riot_Shield) | Welcome to Night City Uncommon #094 (beta and retail): [TOPDOG Entertainment](https://www.artstation.com/artwork/8vBoW6) |
+| [Rita Wheeler: No Stupid Questions](../cards/Rita_Wheeler/No_Stupid_Questions) | Welcome to Night City Common #125 (beta and retail): [TOPDOG Entertainment](https://www.artstation.com/artwork/1LNW1o) |
+| [River Ward: Detective on the Hunt](../cards/River_Ward/Detective_on_the_Hunt) | Welcome to Night City Rare #039 (beta and retail), Pre-Release Beta Rare #004: [Daniel Valaisis](https://www.artstation.com/artwork/4NmBDq) |
+| [Rogue Amendiares: Queen of the Afterlife](../cards/Rogue_Amendiares/Queen_of_the_Afterlife) | Retail Iconic #166: [Dardo Studios](https://www.artstation.com/artwork/41aq9k)<br>Welcome to Night City Epic #126 (beta and retail): [Mooncolony](https://www.artstation.com/artwork/ZlNbDm) |
+| [Royce: Don't Call Me Simon](../cards/Royce/Dont_Call_Me_Simon) | Welcome to Night City Uncommon #016 (beta and retail), Nova Rare 001 (Edgerunner Open S 1): [Mooncolony](https://www.artstation.com/artwork/98Y1ON) |
+| [Royce: Psycho on the Edge](../cards/Royce/Psycho_on_the_Edge) | Beta Iconic #143: [Jacob Schade](https://www.artstation.com/artwork/0lAPJ5)<br>Beta Iconic #143: [Pandart Studio](https://www.artstation.com/artwork/rlxLEG) |
+| [Saburo Arasaka: Stubborn Patriarch](../cards/Saburo_Arasaka/Stubborn_Patriarch) | Nova Rare 004 (Box Toppers - Retail), Serialized /99 047 (Edgerunner Open S 1): [Vincenzo Riccardi](https://www.artstation.com/artwork/ZlkO2m) |
+| [Sandayu Oda: Hanako's Guardian](../cards/Sandayu_Oda/Hanakos_Guardian) | Beta Iconic #164: [Dardo Studios](https://www.artstation.com/artwork/8vmGLG)<br>Retail Iconic #164: [Mooncolony](https://www.artstation.com/artwork/XaPaGY) |
+| [Sasha Yakovleva: Won't Let You Down](../cards/Sasha_Yakovleva/Wont_Let_You_Down) | Beta Iconic #169: [Divebound](https://www.artstation.com/artwork/lERYg5)<br>Beta Iconic #169: [Riz Yangpeiv](https://www.artstation.com/artwork/2Lyq8x)<br>Retail Iconic #169, Serialized /99 052 (Edgerunner Open S 1): [Divebound](https://www.artstation.com/artwork/G11wQB)<br>Retail Iconic #169, Serialized /99 052 (Edgerunner Open S 1): [Riz Yangpeiv](https://www.artstation.com/artwork/P4Gemr) |
+| [Satori: Sword of Saburo](../cards/Satori/Sword_of_Saburo) | Welcome to Night City Uncommon #026 (beta and retail), Nova Rare 003 (Night City Brawl S 1), Brawl Champ 021 (Night City Brawl S 1): [Ivan Shavrin](https://www.artstation.com/artwork/6LY1ON) |
+| [Tetratronic Rippler](../cards/Tetratronic_Rippler) | Welcome to Night City Common #130 (beta and retail): [ADIA](https://www.artstation.com/artwork/O3yZQ8) |
+| [The Relic: Experimental Biochip](../cards/The_Relic/Experimental_Biochip) | Beta Iconic #163: [Mooncolony](https://www.artstation.com/artwork/31b5nm)<br>Welcome to Night City Epic #063 (beta and retail): [Dardo Studios](https://www.artstation.com/artwork/8vw4Kw) |
+| [Towerfall](../cards/Towerfall) | Welcome to Night City Epic #138 (beta and retail): [Dardo Studios](https://www.artstation.com/artwork/rzXdvJ) |
+| [V: Corporate Exile](../cards/V/Corporate_Exile) | The Heist Starter Deck Epic #012 (beta and retail): [Envar](https://www.artstation.com/artwork/rlaL9O) |
+| [V: Roamer of the Badlands](../cards/V/Roamer_of_the_Badlands) | Welcome to Night City Epic #020 (beta and retail): [Dardo Studios](https://www.artstation.com/artwork/Xa1ZZy) |
+| [Viktor Vektor: Drop Your Illusions](../cards/Viktor_Vektor/Drop_Your_Illusions) | Welcome to Night City Epic #057 (beta and retail): [TOPDOG Entertainment](https://www.artstation.com/artwork/31EroY) |
+| [Viktor Vektor: Sit Down and Relax](../cards/Viktor_Vektor/Sit_Down_and_Relax) | The Heist Starter Deck Epic #001 (beta and retail): [Envar](https://www.artstation.com/artwork/rlaL9O) |
+| [Wakako Okada: Peace and Harmony](../cards/Wakako_Okada/Peace_and_Harmony) | Welcome to Night City Rare #110 (beta and retail), Pre-Release Retail Rare #010: [Mooncolony](https://www.artstation.com/artwork/DYAEeA) |
+| [Westbrook Netrunner](../cards/Westbrook_Netrunner) | Welcome to Night City Common #127 (beta and retail): [ADIA](https://www.artstation.com/artwork/O3yZQ8) |
+| [Wraith Marauders](../cards/Wraith_Marauders) | Welcome to Night City Uncommon #092 (beta and retail), Nova Rare 011 (Night City Brawl S 1), Brawl Champ 029 (Night City Brawl S 1): [Daniel Valaisis](https://www.artstation.com/artwork/Jwwq3D) |
+| [Yorinobu Arasaka: Embracing Destruction](../cards/Yorinobu_Arasaka/Embracing_Destruction) | Nova Rare 001 (Box Toppers - Retail), Serialized /99 034 (Edgerunner Open S 1): [Vincenzo Riccardi](https://www.artstation.com/artwork/gRaOdm) |
+| [Yorinobu Arasaka: Steel Dragon](../cards/Yorinobu_Arasaka/Steel_Dragon) | Welcome to Night City Rare #022 (beta and retail): [Mooncolony](https://www.artstation.com/artwork/Ez3V84)<br>Welcome to Night City Rare #022 (beta and retail): [Tulio Brito](https://www.artstation.com/artwork/1NAJ8X) |
+| [Zetatech Berserk](../cards/Zetatech_Berserk) | Welcome to Night City Common #096 (beta and retail): [Mooncolony](https://www.artstation.com/artwork/41885l)<br>Welcome to Night City Common #096 (beta and retail): [Tulio Brito](https://www.artstation.com/artwork/41XdY1) |

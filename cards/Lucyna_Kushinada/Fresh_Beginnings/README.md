@@ -13,3 +13,7 @@
 | [nova-028.webp](nova-028.webp) | Nova Rare 028 (Edgerunner Open S 1) |
 
 <p><img src="nova-004a.webp" width="220" alt="Nova Rare 004a / 004b (Set 1 Promos)"> <img src="nova-028.webp" width="220" alt="Nova Rare 028 (Edgerunner Open S 1)"></p>
+
+## Full Artwork + Extras
+
+- **Nova Rare 004a / 004b (Set 1 Promos)**: [Pandart Studio on ArtStation](https://www.artstation.com/artwork/rlxLEG)

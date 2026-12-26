@@ -16,7 +16,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/31EroY
+- **Welcome to Night City Epic #057 (beta and retail)**: [TOPDOG Entertainment on ArtStation](https://www.artstation.com/artwork/31EroY)
 
 ## Official reveals
 

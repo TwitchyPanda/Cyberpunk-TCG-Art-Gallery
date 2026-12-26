@@ -19,6 +19,10 @@
 
 <p><img src="beta-148.webp" width="220" alt="Beta Iconic #148"> <img src="retail-148.webp" width="220" alt="Retail Iconic #148"> <img src="nova-038.webp" width="220" alt="Nova Rare 038 (Edgerunner Open S 1)"> <img src="set1-039.webp" width="220" alt="Welcome to Night City Rare #039 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #039"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #148"> <img src="prerelease-beta-004.webp" width="220" alt="Pre-Release Beta Rare #004"></p>
 
+## Full Artwork + Extras
+
+- **Welcome to Night City Rare #039 (beta and retail), Pre-Release Beta Rare #004**: [Daniel Valaisis on ArtStation](https://www.artstation.com/artwork/4NmBDq)
+
 ## Official reveals
 
 - 2026-02-14: [post on X](https://x.com/Cyberpunk_TCG/status/2022717889992622482) · [images in this repo](../../../marketing/x-posts/2026-02/2026-02-14-2022717889992622482)

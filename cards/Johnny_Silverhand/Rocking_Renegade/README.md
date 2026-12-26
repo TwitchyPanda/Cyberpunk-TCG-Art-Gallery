@@ -19,7 +19,9 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/V2wDW8
+- **Beta Iconic #168**: [Divebound on ArtStation](https://www.artstation.com/artwork/V2wDW8)
+- **Retail Iconic #168, Serialized /99 031 (Edgerunner Open S 1)**: [Divebound on ArtStation](https://www.artstation.com/artwork/8vvx8E)
+- **Welcome to Night City Secret #003 (beta and retail)**: [Daniel Valaisis on ArtStation](https://www.artstation.com/artwork/5WNA4g)
 
 ## Official reveals
 

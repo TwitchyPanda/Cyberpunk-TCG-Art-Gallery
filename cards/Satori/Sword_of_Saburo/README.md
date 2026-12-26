@@ -17,4 +17,4 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/6LY1ON
+- **Welcome to Night City Uncommon #026 (beta and retail), Nova Rare 003 (Night City Brawl S 1), Brawl Champ 021 (Night City Brawl S 1)**: [Ivan Shavrin on ArtStation](https://www.artstation.com/artwork/6LY1ON)

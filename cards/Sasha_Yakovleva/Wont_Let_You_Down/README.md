@@ -19,7 +19,10 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/lERYg5
+- **Beta Iconic #169**: [Divebound on ArtStation](https://www.artstation.com/artwork/lERYg5)
+- **Beta Iconic #169**: [Riz Yangpeiv on ArtStation](https://www.artstation.com/artwork/2Lyq8x)
+- **Retail Iconic #169, Serialized /99 052 (Edgerunner Open S 1)**: [Divebound on ArtStation](https://www.artstation.com/artwork/G11wQB)
+- **Retail Iconic #169, Serialized /99 052 (Edgerunner Open S 1)**: [Riz Yangpeiv on ArtStation](https://www.artstation.com/artwork/P4Gemr)
 
 ## Official reveals
 

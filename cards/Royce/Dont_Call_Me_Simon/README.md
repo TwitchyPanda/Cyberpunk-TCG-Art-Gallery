@@ -17,7 +17,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/98Y1ON
+- **Welcome to Night City Uncommon #016 (beta and retail), Nova Rare 001 (Edgerunner Open S 1)**: [Mooncolony on ArtStation](https://www.artstation.com/artwork/98Y1ON)
 
 ## Official reveals
 

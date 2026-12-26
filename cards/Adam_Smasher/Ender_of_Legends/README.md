@@ -21,7 +21,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/O3mNay
+- **Beta Iconic #141**: [Jacob Schade on ArtStation](https://www.artstation.com/artwork/O3mNay)
 
 ## Official reveals
 

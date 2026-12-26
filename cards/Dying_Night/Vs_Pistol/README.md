@@ -17,4 +17,4 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/DL0WEe
+- **Welcome to Night City Rare #128 (beta and retail), Nova Rare 016 (Night City Brawl S 1), Brawl Champ 034 (Night City Brawl S 1)**: [Ivan Shavrin on ArtStation](https://www.artstation.com/artwork/DL0WEe)

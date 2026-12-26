@@ -18,7 +18,9 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/LaeynP
+- **Beta Iconic #170**: [Divebound on ArtStation](https://www.artstation.com/artwork/LaeynP)
+- **Beta Iconic #170**: [Riz Yangpeiv on ArtStation](https://www.artstation.com/artwork/gwo88G)
+- **Retail Iconic #170**: [Divebound on ArtStation](https://www.artstation.com/artwork/WddZLE)
 
 ## Official reveals
 

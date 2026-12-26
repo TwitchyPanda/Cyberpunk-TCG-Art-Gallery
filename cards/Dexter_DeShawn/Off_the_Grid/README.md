@@ -27,7 +27,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/Y8Gzed
+- **Nova Rare 012 (Edgerunner Open S 1), Regional stamp 016 (Edgerunner Open S 1), Finalist 020 (Edgerunner Open S 1), Champion 024 (Edgerunner Open S 1)**: [TOPDOG Entertainment on ArtStation](https://www.artstation.com/artwork/Y8Gzed)
 
 ## Official reveals
 

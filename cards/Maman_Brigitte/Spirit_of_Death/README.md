@@ -19,7 +19,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/yA4XkJ
+- **Welcome to Night City Uncommon #118 (beta and retail), Nova Rare 015 (Night City Brawl S 1), Judge Promo 037 (Night City Brawl S 1), Brawl Champ 033 (Night City Brawl S 1)**: [TOPDOG Entertainment on ArtStation](https://www.artstation.com/artwork/yA4XkJ)
 
 ## Official reveals
 

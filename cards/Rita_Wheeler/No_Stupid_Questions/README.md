@@ -16,7 +16,7 @@
 
 ## Full Artwork + Extras
 
-- https://www.artstation.com/artwork/1LNW1o
+- **Welcome to Night City Common #125 (beta and retail)**: [TOPDOG Entertainment on ArtStation](https://www.artstation.com/artwork/1LNW1o)
 
 ## Official reveals
 
