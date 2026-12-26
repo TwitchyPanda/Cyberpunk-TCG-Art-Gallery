@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-25",
  "cards": [
   {
    "name": "Adam Smasher - Ender of Legends",
@@ -325,6 +325,28 @@
    "reveals": []
   },
   {
+   "name": "Dorio Gunnarsdóttir - Cold Steel",
+   "character": "Dorio Gunnarsdóttir",
+   "title": "Cold Steel",
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "083",
+   "printings": "Edgerunners: Burn Bright Rare 083",
+   "artists": [
+    "Twisted Hand Studio"
+   ],
+   "path": "cards/Dorio_Gunnarsdottir/Cold_Steel",
+   "images": [
+    {
+     "file": "burn-bright-083.webp",
+     "printing": "Edgerunners: Burn Bright Rare #083"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "Dum Dum - Maelstrom Triggerman",
    "character": "Dum Dum",
    "title": "Maelstrom Triggerman",
@@ -441,6 +463,28 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2101703033881035132"
     }
    ]
+  },
+  {
+   "name": "Gloria Martinez - On the Clock",
+   "character": "Gloria Martinez",
+   "title": "On the Clock",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "043",
+   "printings": "Edgerunners: Burn Bright Uncommon 043",
+   "artists": [
+    "Dardo Studios"
+   ],
+   "path": "cards/Gloria_Martinez/On_the_Clock",
+   "images": [
+    {
+     "file": "burn-bright-043.webp",
+     "printing": "Edgerunners: Burn Bright Uncommon #043"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
   },
   {
    "name": "Goro Takemura - Vengeful Bodyguard",
@@ -1030,6 +1074,28 @@
    ]
   },
   {
+   "name": "Lucyna Kushinada - Arasaka Prodigy",
+   "character": "Lucyna Kushinada",
+   "title": "Arasaka Prodigy",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "126",
+   "printings": "Edgerunners: Burn Bright Common 126",
+   "artists": [
+    "TOPDOG Entertainment"
+   ],
+   "path": "cards/Lucyna_Kushinada/Arasaka_Prodigy",
+   "images": [
+    {
+     "file": "burn-bright-126.webp",
+     "printing": "Edgerunners: Burn Bright Common #126"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "Lucyna Kushinada - Fresh Beginnings",
    "character": "Lucyna Kushinada",
    "title": "Fresh Beginnings",
@@ -1319,6 +1385,28 @@
      "by": "TOPDOG"
     }
    ],
+   "reveals": []
+  },
+  {
+   "name": "Rebecca - Guns and Giggles",
+   "character": "Rebecca",
+   "title": "Guns and Giggles",
+   "type": "Unit",
+   "rarity": "Rare",
+   "number": "017",
+   "printings": "Edgerunners: Burn Bright Rare 017",
+   "artists": [
+    "Pandart Studio"
+   ],
+   "path": "cards/Rebecca/Guns_and_Giggles",
+   "images": [
+    {
+     "file": "burn-bright-017.webp",
+     "printing": "Edgerunners: Burn Bright Rare #017"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
    "reveals": []
   },
   {
@@ -2455,6 +2543,28 @@
    "reveals": []
   },
   {
+   "name": "Found Family",
+   "character": null,
+   "title": "Found Family",
+   "type": "Program",
+   "rarity": "Rare",
+   "number": "108",
+   "printings": "Edgerunners: Burn Bright Rare 108",
+   "artists": [
+    "Dardo Studios"
+   ],
+   "path": "cards/Found_Family",
+   "images": [
+    {
+     "file": "burn-bright-108.webp",
+     "printing": "Edgerunners: Burn Bright Rare #108"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "Gorilla Arms",
    "character": null,
    "title": "Gorilla Arms",
@@ -2496,12 +2606,17 @@
    "type": "Gear",
    "rarity": "Nova",
    "number": null,
-   "printings": "Edgerunner Open S 1 Nova 055",
+   "printings": "Edgerunners: Burn Bright Rare 022; Edgerunner Open S 1 Nova 055",
    "artists": [
+    "Fahmi Fauzi",
     "Divebound Studio"
    ],
    "path": "cards/Guts/Rebeccas_Carnage",
    "images": [
+    {
+     "file": "burn-bright-022.webp",
+     "printing": "Edgerunners: Burn Bright Rare #022"
+    },
     {
      "file": "nova-055.webp",
      "printing": "Nova Rare 055 (Edgerunner Open S 1)"
@@ -2584,7 +2699,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 010",
+   "printings": "Night City Brawl S 1 Nova 010; Judge Promos 002",
    "artists": [
     "Olgierd Ciszak"
    ],
@@ -2593,6 +2708,10 @@
     {
      "file": "nova-010.webp",
      "printing": "Nova Rare 010 (Night City Brawl S 1)"
+    },
+    {
+     "file": "judge-002.webp",
+     "printing": "Judge Promo 002 (Judge Promos)"
     }
    ],
    "artstation": [],
@@ -2626,6 +2745,28 @@
     {
      "file": "nova-002.webp",
      "printing": "Nova Rare 002 (Night City Brawl S 1)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
+   "name": "Monowire - Lucy's Reach",
+   "character": null,
+   "title": "Monowire - Lucy's Reach",
+   "type": "Gear",
+   "rarity": "Rare",
+   "number": "065",
+   "printings": "Edgerunners: Burn Bright Rare 065",
+   "artists": [
+    "Alkaid Studios"
+   ],
+   "path": "cards/Monowire/Lucys_Reach",
+   "images": [
+    {
+     "file": "burn-bright-065.webp",
+     "printing": "Edgerunners: Burn Bright Rare #065"
     }
    ],
    "artstation": [],
@@ -2774,7 +2915,7 @@
    "type": "Unit",
    "rarity": "Nova",
    "number": null,
-   "printings": "Night City Brawl S 1 Nova 005",
+   "printings": "Night City Brawl S 1 Nova 005; Judge Promos 001",
    "artists": [
     "Luca Claretti"
    ],
@@ -2783,6 +2924,32 @@
     {
      "file": "nova-005.webp",
      "printing": "Nova Rare 005 (Night City Brawl S 1)"
+    },
+    {
+     "file": "judge-001.webp",
+     "printing": "Judge Promo 001 (Judge Promos)"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
+   "name": "See What I See",
+   "character": null,
+   "title": "See What I See",
+   "type": "Program",
+   "rarity": "Uncommon",
+   "number": "147",
+   "printings": "Edgerunners: Burn Bright Uncommon 147",
+   "artists": [
+    "G-Angle"
+   ],
+   "path": "cards/See_What_I_See",
+   "images": [
+    {
+     "file": "burn-bright-147.webp",
+     "printing": "Edgerunners: Burn Bright Uncommon #147"
     }
    ],
    "artstation": [],
@@ -2856,6 +3023,28 @@
    ]
   },
   {
+   "name": "Wired Reaver",
+   "character": null,
+   "title": "Wired Reaver",
+   "type": "Unit",
+   "rarity": "Common",
+   "number": "057",
+   "printings": "Edgerunners: Burn Bright Common 057",
+   "artists": [
+    "Mooncolony"
+   ],
+   "path": "cards/Wired_Reaver",
+   "images": [
+    {
+     "file": "burn-bright-057.webp",
+     "printing": "Edgerunners: Burn Bright Common #057"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": []
+  },
+  {
    "name": "Wraith Marauders",
    "character": null,
    "title": "Wraith Marauders",
@@ -2884,18 +3073,51 @@
    ]
   },
   {
+   "name": "Zhuo - Maine's Answer",
+   "character": null,
+   "title": "Zhuo - Maine's Answer",
+   "type": "Gear",
+   "rarity": "Uncommon",
+   "number": "028",
+   "printings": "Edgerunners: Burn Bright Uncommon 028",
+   "artists": [
+    "Kyrie Escala"
+   ],
+   "path": "cards/Zhuo/Maines_Answer",
+   "images": [
+    {
+     "file": "burn-bright-028.webp",
+     "printing": "Edgerunners: Burn Bright Uncommon #028"
+    }
+   ],
+   "artstation": [],
+   "link_only_art": [],
+   "reveals": [
+    {
+     "id": "2114099892700213354",
+     "date": "2026-10-24",
+     "url": "https://x.com/Cyberpunk_TCG/status/2114099892700213354"
+    }
+   ]
+  },
+  {
    "name": "Delamain Rideshare AI",
    "character": null,
    "title": "Delamain Rideshare AI",
-   "type": null,
+   "type": "Unit",
    "rarity": "Other",
    "number": null,
-   "printings": null,
+   "printings": "Judge Promos 003",
    "artists": [
     "Lukasz Wiktorzak"
    ],
    "path": "cards/Delamain_Rideshare_AI",
-   "images": [],
+   "images": [
+    {
+     "file": "judge-003.webp",
+     "printing": "Judge Promo 003 (Judge Promos)"
+    }
+   ],
    "artstation": [
     "https://www.artstation.com/artwork/mOA9z9"
    ],

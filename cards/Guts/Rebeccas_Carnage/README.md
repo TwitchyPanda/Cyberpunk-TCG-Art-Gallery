@@ -2,13 +2,14 @@
 
 **Type:** Gear  
 **Rarity:** Nova  
-**Printings:** Edgerunner Open S 1 Nova 055  
-**Illustrated by:** Divebound Studio
+**Printings:** Edgerunners: Burn Bright Rare 022; Edgerunner Open S 1 Nova 055  
+**Illustrated by:** Fahmi Fauzi, Divebound Studio
 
 ## Images in this folder
 
 | File | Printing |
 |---|---|
+| [burn-bright-022.webp](burn-bright-022.webp) | Edgerunners: Burn Bright Rare #022 |
 | [nova-055.webp](nova-055.webp) | Nova Rare 055 (Edgerunner Open S 1) |
 
-<p><img src="nova-055.webp" width="220" alt="Nova Rare 055 (Edgerunner Open S 1)"></p>
+<p><img src="burn-bright-022.webp" width="220" alt="Edgerunners: Burn Bright Rare #022"> <img src="nova-055.webp" width="220" alt="Nova Rare 055 (Edgerunner Open S 1)"></p>
