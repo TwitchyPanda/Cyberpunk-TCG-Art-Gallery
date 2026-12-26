@@ -1,4 +1,4 @@
-# Judge promos
+# Judge Promos
 
 [← Back to the gallery](../README.md)
 

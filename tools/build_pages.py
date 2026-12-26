@@ -95,7 +95,7 @@ for c, i, m in images(r"^Nova Rare (.+) \((.+)\)$"):
     used.add((c["path"], i["file"]))
 names = [s for s in PROMO_SETS if s in groups] + sorted(set(groups) - set(PROMO_SETS))
 slug = lambda s: re.sub(r"[^\w\- ]", "", s.lower()).replace(" ", "-")
-out = ["# Nova promos\n\n" + BACK + "Grouped by where each promo came from.\n\n**Jump to:** " + " · ".join(f"[{s}](#{slug(s)})" for s in names)]
+out = ["# Nova Promos\n\n" + BACK + "Grouped by where each promo came from.\n\n**Jump to:** " + " · ".join(f"[{s}](#{slug(s)})" for s in names)]
 for s in names:
     out.append(f"## {s}\n\n" + grid([(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), "Nova " + n)
                                      for n, c, i in sorted(groups[s], key=lambda x: x[0])]))
@@ -104,7 +104,7 @@ write("browse/nova-promos.md", "\n\n".join(out))
 # Edgerunners: Burn Bright and Judge Promos
 for path, head, intro, pattern, small in (
         ("burn-bright", "Edgerunners: Burn Bright", "Set 2. Full cards first, then [art previews](#art-previews).", r"^Edgerunners: Burn Bright (.+) #(\d+)$", lambda m: f"{m[1]} {m[2]}"),
-        ("judge-promos", "Judge promos", "Cards with the JUDGE stamp, from the Judge Promos, Night City Brawl and Night City Showdown sets.", r"^Judge Promo (\d+) \((.+)\)", lambda m: f"{m[2]} {m[1]}")):
+        ("judge-promos", "Judge Promos", "Cards with the JUDGE stamp, from the Judge Promos, Night City Brawl and Night City Showdown sets.", r"^Judge Promo (\d+) \((.+)\)", lambda m: f"{m[2]} {m[1]}")):
     found = sorted(images(pattern), key=lambda x: x[2].groups()[::-1] if path == "judge-promos" else x[2][2])
     used |= {(c["path"], i["file"]) for c, i, _ in found}
     write(f"browse/{path}.md", f"# {head}\n\n{BACK}{intro}\n\n" + grid(

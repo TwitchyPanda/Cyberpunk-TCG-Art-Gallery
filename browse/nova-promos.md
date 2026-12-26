@@ -1,4 +1,4 @@
-# Nova promos
+# Nova Promos
 
 [← Back to the gallery](../README.md)
 
