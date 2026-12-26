@@ -21,7 +21,7 @@ This is not affiliated with or endorsed by CD PROJEKT RED or WeirdCo.
 | Champ, Finalist and event stamps | [Prize stamps](browse/prize-stamps.md) |
 | An artist | [Artists](browse/artists.md) |
 | Full artwork | [ArtStation links](browse/art-links.md) |
-| Every Iconic in one image | [Grids](grids): [beta and retail](grids/beta-retail-iconics-watermarked-2026-10-29.jpg) · [beta](grids/beta-iconics.jpg) · [retail](grids/retail-iconics-2026-10-29.jpg) |
+| Every Iconic in one image | [beta and retail](grids/beta-retail-iconics-watermarked-2026-10-29.jpg) · [beta](grids/beta-iconics.jpg) · [retail](grids/retail-iconics-2026-10-29.jpg) |
 | Official posts, wallpapers and logos | [Marketing images](marketing) |
 
 Card folders are named **Character / Subtitle** (for example `Adam_Smasher/Ender_of_Legends`). Image files are named by printing and card number.
