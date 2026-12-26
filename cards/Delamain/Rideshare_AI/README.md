@@ -1,4 +1,4 @@
-# Delamain Rideshare AI
+# Delamain - Rideshare AI
 
 **Type:** Unit  
 **Rarity:** Uncommon #111  
@@ -23,4 +23,4 @@ Out of respect for the Artists and their agreements with ArtStation, their work 
 
 ## Official reveals
 
-- 2026-07-22: [post on X](https://x.com/Cyberpunk_TCG/status/2079960392189497748) · [images in this repo](../../marketing/x-posts/2026-07/2026-07-22-2079960392189497748)
+- 2026-07-22: [post on X](https://x.com/Cyberpunk_TCG/status/2079960392189497748) · [images in this repo](../../../marketing/x-posts/2026-07/2026-07-22-2079960392189497748)

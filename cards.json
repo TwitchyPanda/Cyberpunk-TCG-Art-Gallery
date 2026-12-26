@@ -422,6 +422,50 @@
    ]
   },
   {
+   "name": "Delamain - Rideshare AI",
+   "character": "Delamain",
+   "title": "Rideshare AI",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "111",
+   "printings": "Judge Promos 003; Welcome to Night City Uncommon 111 (beta and retail)",
+   "artists": [
+    "Lukasz Wiktorzak",
+    "Łukasz Wiktorzak"
+   ],
+   "path": "cards/Delamain/Rideshare_AI",
+   "images": [
+    {
+     "file": "judge-003.webp",
+     "printing": "Judge Promo 003 (Judge Promos)"
+    },
+    {
+     "file": "set1-111.webp",
+     "printing": "Welcome to Night City Uncommon #111 (beta and retail)"
+    },
+    {
+     "file": "art-preview.jpg",
+     "printing": "Set 1 art preview, shared #111"
+    }
+   ],
+   "artstation": [
+    "https://www.artstation.com/artwork/mOA9z9"
+   ],
+   "link_only_art": [
+    {
+     "what": "Art",
+     "by": "Lukasz Wiktorzak"
+    }
+   ],
+   "reveals": [
+    {
+     "id": "2079960392189497748",
+     "date": "2026-07-22",
+     "url": "https://x.com/Cyberpunk_TCG/status/2079960392189497748"
+    }
+   ]
+  },
+  {
    "name": "Dexter DeShawn - Off the Grid",
    "character": "Dexter DeShawn",
    "title": "Off the Grid",
@@ -522,10 +566,10 @@
    "name": "Dexter DeShawn - One Last Chance",
    "character": "Dexter DeShawn",
    "title": "One Last Chance",
-   "type": null,
-   "rarity": "Art",
-   "number": null,
-   "printings": "Starter deck",
+   "type": "Unit",
+   "rarity": "Uncommon",
+   "number": "002",
+   "printings": "The Heist Starter Deck Uncommon 002 (beta and retail)",
    "artists": [
     "Gabriel Rubio",
     "Mooncolony"
@@ -3991,8 +4035,15 @@
      "printing": "Burn Bright art preview"
     }
    ],
-   "artstation": [],
-   "link_only_art": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/QxxJZE"
+   ],
+   "link_only_art": [
+    {
+     "what": "Full art (ArtStation)",
+     "by": "ArtStation"
+    }
+   ],
    "reveals": [
     {
      "id": "2115202346376405088",
@@ -4231,8 +4282,15 @@
      "printing": "Welcome to Night City Common #112 (beta and retail)"
     }
    ],
-   "artstation": [],
-   "link_only_art": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/18k3P2"
+   ],
+   "link_only_art": [
+    {
+     "what": "Full art (ArtStation)",
+     "by": "ArtStation"
+    }
+   ],
    "reveals": []
   },
   {
@@ -6568,50 +6626,6 @@
    ]
   },
   {
-   "name": "Delamain Rideshare AI",
-   "character": null,
-   "title": "Delamain Rideshare AI",
-   "type": "Unit",
-   "rarity": "Uncommon",
-   "number": "111",
-   "printings": "Judge Promos 003; Welcome to Night City Uncommon 111 (beta and retail)",
-   "artists": [
-    "Lukasz Wiktorzak",
-    "Łukasz Wiktorzak"
-   ],
-   "path": "cards/Delamain_Rideshare_AI",
-   "images": [
-    {
-     "file": "judge-003.webp",
-     "printing": "Judge Promo 003 (Judge Promos)"
-    },
-    {
-     "file": "set1-111.webp",
-     "printing": "Welcome to Night City Uncommon #111 (beta and retail)"
-    },
-    {
-     "file": "art-preview.jpg",
-     "printing": "Set 1 art preview, shared #111"
-    }
-   ],
-   "artstation": [
-    "https://www.artstation.com/artwork/mOA9z9"
-   ],
-   "link_only_art": [
-    {
-     "what": "Art",
-     "by": "Lukasz Wiktorzak"
-    }
-   ],
-   "reveals": [
-    {
-     "id": "2079960392189497748",
-     "date": "2026-07-22",
-     "url": "https://x.com/Cyberpunk_TCG/status/2079960392189497748"
-    }
-   ]
-  },
-  {
    "name": "Hacked Corpo",
    "character": null,
    "title": "Hacked Corpo",
@@ -6751,8 +6765,15 @@
      "printing": "Set 1 art preview, shared #121"
     }
    ],
-   "artstation": [],
-   "link_only_art": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/Wd2qx2"
+   ],
+   "link_only_art": [
+    {
+     "what": "Full art (ArtStation)",
+     "by": "ArtStation"
+    }
+   ],
    "reveals": [
     {
      "id": "2074162017745690728",
@@ -6903,30 +6924,6 @@
    "reveals": []
   },
   {
-   "name": "Delamain ad",
-   "character": null,
-   "title": "Delamain ad",
-   "type": null,
-   "rarity": "Other",
-   "number": null,
-   "printings": null,
-   "artists": [
-    "Daniel Valaisis"
-   ],
-   "path": "cards/Delamain_ad",
-   "images": [],
-   "artstation": [
-    "https://www.artstation.com/artwork/18k3P2"
-   ],
-   "link_only_art": [
-    {
-     "what": "Art",
-     "by": "Daniel Valaisis"
-    }
-   ],
-   "reveals": []
-  },
-  {
    "name": "Faraday and Gloria",
    "character": null,
    "title": "Faraday and Gloria",
@@ -6946,30 +6943,6 @@
     {
      "what": "Art",
      "by": "Grafit Studio"
-    }
-   ],
-   "reveals": []
-  },
-  {
-   "name": "Modded Murumasa",
-   "character": null,
-   "title": "Modded Murumasa",
-   "type": null,
-   "rarity": "Other",
-   "number": null,
-   "printings": null,
-   "artists": [
-    "Mooncolony"
-   ],
-   "path": "cards/Modded_Murumasa",
-   "images": [],
-   "artstation": [
-    "https://www.artstation.com/artwork/Wd2qx2"
-   ],
-   "link_only_art": [
-    {
-     "what": "Art",
-     "by": "Mooncolony"
     }
    ],
    "reveals": []
@@ -7099,8 +7072,15 @@
      "printing": "Set 1 art preview, shared #130"
     }
    ],
-   "artstation": [],
-   "link_only_art": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/O3yZQ8"
+   ],
+   "link_only_art": [
+    {
+     "what": "Full art (ArtStation)",
+     "by": "ArtStation"
+    }
+   ],
    "reveals": [
     {
      "id": "2058956268354629922",
@@ -7195,8 +7175,15 @@
      "printing": "Set 1 art preview, shared #127"
     }
    ],
-   "artstation": [],
-   "link_only_art": [],
+   "artstation": [
+    "https://www.artstation.com/artwork/O3yZQ8"
+   ],
+   "link_only_art": [
+    {
+     "what": "Full art (ArtStation)",
+     "by": "ArtStation"
+    }
+   ],
    "reveals": [
     {
      "id": "2057130009593086267",
@@ -7236,30 +7223,6 @@
      "url": "https://x.com/Cyberpunk_TCG/status/2064739983907275117"
     }
    ]
-  },
-  {
-   "name": "Westbrook Netrunner and Tetratronic Rippler",
-   "character": null,
-   "title": "Westbrook Netrunner and Tetratronic Rippler",
-   "type": null,
-   "rarity": "Other",
-   "number": null,
-   "printings": null,
-   "artists": [
-    "ADIA"
-   ],
-   "path": "cards/Westbrook_Netrunner_and_Tetratronic_Rippler",
-   "images": [],
-   "artstation": [
-    "https://www.artstation.com/artwork/O3yZQ8"
-   ],
-   "link_only_art": [
-    {
-     "what": "Art",
-     "by": "ADIA"
-    }
-   ],
-   "reveals": []
   },
   {
    "name": "Zetatech Berserk",

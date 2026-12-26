@@ -30,7 +30,7 @@ Card folders are named **Character / Subtitle** (for example `Adam_Smasher/Ender
 
 Artwork the artists posted on ArtStation is **linked, not re-uploaded**, out of respect for the Artists and their agreements with ArtStation. The same goes for studio art and starter deck art. Each card's README lists the links.
 
-What is mirrored here is the card images themselves, photos of pulled cards, and images that were published as official marketing (each with its source noted).
+What is mirrored here is the card images themselves and images that were published as official marketing (each with its source noted).
 
 ## Credits
 
@@ -44,4 +44,4 @@ No license is granted for anything in this repository. All rights stay with thei
 
 Any artist can request to have their art removed from the repo. The same applies to any rights holder.
 
-To ask, [open an issue](https://github.com/TwitchyPanda/Cyberpunk-TCG-Art-Gallery/issues/new) naming the card or file. It will be taken down.
+To ask, [open an issue](https://github.com/TwitchyPanda/Cyberpunk-TCG-Art-Gallery/issues/new?template=removal-request.yml) naming the card or file. It will be taken down.

@@ -11,8 +11,9 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [Alt Cunningham: Mother of Daemons](../cards/Alt_Cunningham/Mother_of_Daemons) | Dardo Studios, Łukasz Poller, Mooncolony | [ArtStation](https://www.artstation.com/artwork/2LqEEa) |
 | [Alt Cunningham: Soulkiller Architect](../cards/Alt_Cunningham/Soulkiller_Architect) | Pandart Studio, Radiance Li, Reinaldo Indrajaya, Daniel Valaisis | [ArtStation 1](https://www.artstation.com/artwork/o0bZvz) · [ArtStation 2](https://www.artstation.com/artwork/rlxLEG) · [ArtStation 3](https://www.artstation.com/artwork/gRkzkZ) |
 | [Bootleg Black Sapphire Show](../cards/Bootleg_Black_Sapphire_Show) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
-| [Delamain Rideshare AI](../cards/Delamain_Rideshare_AI) | Lukasz Wiktorzak, Łukasz Wiktorzak | [ArtStation](https://www.artstation.com/artwork/mOA9z9) |
-| [Delamain ad](../cards/Delamain_ad) | Daniel Valaisis | [ArtStation](https://www.artstation.com/artwork/18k3P2) |
+| [Caught in the Crossfire](../cards/Caught_in_the_Crossfire) | Grafit Studio | [ArtStation](https://www.artstation.com/artwork/QxxJZE) |
+| [Delamain Cab](../cards/Delamain_Cab) | Daniel Valaisis, CD PROJEKT RED | [ArtStation](https://www.artstation.com/artwork/18k3P2) |
+| [Delamain: Rideshare AI](../cards/Delamain/Rideshare_AI) | Lukasz Wiktorzak, Łukasz Wiktorzak | [ArtStation](https://www.artstation.com/artwork/mOA9z9) |
 | [Dexter DeShawn: Off the Grid](../cards/Dexter_DeShawn/Off_the_Grid) | Pandart Studio, TOPDOG Entertainment, Envar | [ArtStation](https://www.artstation.com/artwork/Y8Gzed) |
 | [Dexter DeShawn: One Last Chance](../cards/Dexter_DeShawn/One_Last_Chance) | Gabriel Rubio, Mooncolony | [ArtStation 1](https://www.artstation.com/artwork/5WNGNO) · [ArtStation 2](https://www.artstation.com/artwork/a0AOO2) |
 | [Dum Dum: Maelstrom Triggerman](../cards/Dum_Dum/Maelstrom_Triggerman) | Pandart Studio, Kuya Jaypi, Gaowen Fu, Łukasz Poller | [ArtStation 1](https://www.artstation.com/artwork/DYLV1O) · [ArtStation 2](https://www.artstation.com/artwork/rlxLEG) · [ArtStation 3](https://www.artstation.com/artwork/4NAZbY) |
@@ -27,7 +28,7 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [Judy Álvarez: Nothing to Doubt](../cards/Judy_Alvarez/Nothing_to_Doubt) | Divebound, Ilya Kuvshinov | [ArtStation](https://www.artstation.com/artwork/qJq6nz) |
 | [Kerry Eurodyne: Axe, Attitude, Audience](../cards/Kerry_Eurodyne/Axe_Attitude_Audience) | Pandart Studio, Jacob Schade, Daniel Valaisis | [ArtStation](https://www.artstation.com/artwork/Y8K2bb) |
 | [Maman Brigitte: Spirit of Death](../cards/Maman_Brigitte/Spirit_of_Death) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/yA4XkJ) |
-| [Modded Murumasa](../cards/Modded_Murumasa) | Mooncolony | [ArtStation](https://www.artstation.com/artwork/Wd2qx2) |
+| [Modded Muramasa](../cards/Modded_Muramasa) | Mooncolony | [ArtStation](https://www.artstation.com/artwork/Wd2qx2) |
 | [Panam Palmer: Strength Through Family](../cards/Panam_Palmer/Strength_Through_Family) | Divebound, Ilya Kuvshinov | [ArtStation](https://www.artstation.com/artwork/LaeynP) |
 | [Pepe Najarro: Working Doubles](../cards/Pepe_Najarro/Working_Doubles) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/2LB5xY) |
 | [Riot Shield](../cards/Riot_Shield) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/8vBoW6) |
@@ -38,11 +39,12 @@ The artists' own posts of the full artwork. It's linked here, not copied.
 | [Saburo Arasaka: Stubborn Patriarch](../cards/Saburo_Arasaka/Stubborn_Patriarch) | Vincenzo Riccardi | [ArtStation](https://www.artstation.com/artwork/ZlkO2m) |
 | [Sasha Yakovleva: Won't Let You Down](../cards/Sasha_Yakovleva/Wont_Let_You_Down) | Divebound, Łukasz Poller | [ArtStation](https://www.artstation.com/artwork/lERYg5) |
 | [Satori: Sword of Saburo](../cards/Satori/Sword_of_Saburo) | Ivan Shavrin | [ArtStation](https://www.artstation.com/artwork/6LY1ON) |
+| [Tetratronic Rippler](../cards/Tetratronic_Rippler) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
 | [The Relic: Experimental Biochip](../cards/The_Relic/Experimental_Biochip) | Mooncolony, Łukasz Poller, Dardo Studios | [ArtStation](https://www.artstation.com/artwork/8vw4Kw) |
 | [V: Corporate Exile](../cards/V/Corporate_Exile) | Ito (Kirby's Comic Art), Envar | [ArtStation](https://www.artstation.com/artwork/rlaL9O) |
 | [V: Roamer of the Badlands](../cards/V/Roamer_of_the_Badlands) | Dardo Studios | [ArtStation](https://www.artstation.com/artwork/Xa1ZZy) |
 | [Viktor Vektor: Drop Your Illusions](../cards/Viktor_Vektor/Drop_Your_Illusions) | TOPDOG Entertainment | [ArtStation](https://www.artstation.com/artwork/31EroY) |
-| [Westbrook Netrunner and Tetratronic Rippler](../cards/Westbrook_Netrunner_and_Tetratronic_Rippler) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
+| [Westbrook Netrunner](../cards/Westbrook_Netrunner) | ADIA | [ArtStation](https://www.artstation.com/artwork/O3yZQ8) |
 | [Yorinobu Arasaka: Embracing Destruction](../cards/Yorinobu_Arasaka/Embracing_Destruction) | Vincenzo Riccardi | [ArtStation](https://www.artstation.com/artwork/gRaOdm) |
 | [Yorinobu Arasaka: Steel Dragon](../cards/Yorinobu_Arasaka/Steel_Dragon) | Mooncolony, Tulio Brito | [ArtStation 1](https://www.artstation.com/artwork/Ez3V84) · [ArtStation 2](https://www.artstation.com/artwork/1NAJ8X) |
 | [Zetatech Berserk](../cards/Zetatech_Berserk) | Mooncolony, Tulio Brito | [ArtStation 1](https://www.artstation.com/artwork/41885l) · [ArtStation 2](https://www.artstation.com/artwork/41XdY1) |

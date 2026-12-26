@@ -313,7 +313,7 @@ Cards 001–140 have the same art in beta and retail, so each is shown once.
 <td align="center" valign="top" width="25%"><a href="../cards/Judy_Alvarez/Braindance_Maestro"><img src="../browse/thumbs/Judy_Alvarez--Braindance_Maestro--set1-108.webp" width="200" alt="Judy Álvarez: Braindance Maestro"></a><br><b>Judy Álvarez: Braindance Maestro</b><br><sub>Epic 108</sub></td>
 <td align="center" valign="top" width="25%"><a href="../cards/Sasha_Yakovleva/Wont_Let_You_Down"><img src="../browse/thumbs/Sasha_Yakovleva--Wont_Let_You_Down--set1-109.webp" width="200" alt="Sasha Yakovleva: Won&#x27;t Let You Down"></a><br><b>Sasha Yakovleva: Won&#x27;t Let You Down</b><br><sub>Secret 109</sub></td>
 <td align="center" valign="top" width="25%"><a href="../cards/Wakako_Okada/Peace_and_Harmony"><img src="../browse/thumbs/Wakako_Okada--Peace_and_Harmony--set1-110.webp" width="200" alt="Wakako Okada: Peace and Harmony"></a><br><b>Wakako Okada: Peace and Harmony</b><br><sub>Rare 110</sub></td>
-<td align="center" valign="top" width="25%"><a href="../cards/Delamain_Rideshare_AI"><img src="../browse/thumbs/Delamain_Rideshare_AI--set1-111.webp" width="200" alt="Delamain Rideshare AI"></a><br><b>Delamain Rideshare AI</b><br><sub>Uncommon 111</sub></td>
+<td align="center" valign="top" width="25%"><a href="../cards/Delamain/Rideshare_AI"><img src="../browse/thumbs/Delamain--Rideshare_AI--set1-111.webp" width="200" alt="Delamain: Rideshare AI"></a><br><b>Delamain: Rideshare AI</b><br><sub>Uncommon 111</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="../cards/Delamain_Cab"><img src="../browse/thumbs/Delamain_Cab--set1-112.webp" width="200" alt="Delamain Cab"></a><br><b>Delamain Cab</b><br><sub>Common 112</sub></td>
@@ -485,7 +485,7 @@ Official art reveals for Set 1 cards.
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="../cards/Wakako_Okada/Peace_and_Harmony"><img src="../browse/thumbs/Wakako_Okada--Peace_and_Harmony--art-preview.webp" width="200" alt="Wakako Okada: Peace and Harmony"></a><br><b>Wakako Okada: Peace and Harmony</b><br><sub>110</sub></td>
-<td align="center" valign="top" width="25%"><a href="../cards/Delamain_Rideshare_AI"><img src="../browse/thumbs/Delamain_Rideshare_AI--art-preview.webp" width="200" alt="Delamain Rideshare AI"></a><br><b>Delamain Rideshare AI</b><br><sub>111</sub></td>
+<td align="center" valign="top" width="25%"><a href="../cards/Delamain/Rideshare_AI"><img src="../browse/thumbs/Delamain--Rideshare_AI--art-preview.webp" width="200" alt="Delamain: Rideshare AI"></a><br><b>Delamain: Rideshare AI</b><br><sub>111</sub></td>
 <td align="center" valign="top" width="25%"><a href="../cards/Jacked-In_Voodoo_Boy"><img src="../browse/thumbs/Jacked-In_Voodoo_Boy--art-preview.webp" width="200" alt="Jacked-In Voodoo Boy"></a><br><b>Jacked-In Voodoo Boy</b><br><sub>115</sub></td>
 <td align="center" valign="top" width="25%"><a href="../cards/Judy_Alvarez/Nothing_to_Doubt"><img src="../browse/thumbs/Judy_Alvarez--Nothing_to_Doubt--art-preview.webp" width="200" alt="Judy Álvarez: Nothing to Doubt"></a><br><b>Judy Álvarez: Nothing to Doubt</b><br><sub>116</sub></td>
 </tr>

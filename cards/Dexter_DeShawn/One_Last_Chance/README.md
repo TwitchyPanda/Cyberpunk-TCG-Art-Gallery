@@ -1,6 +1,8 @@
 # Dexter DeShawn - One Last Chance
 
-**Printings:** Starter deck  
+**Type:** Unit  
+**Rarity:** Uncommon #002  
+**Printings:** The Heist Starter Deck Uncommon 002 (beta and retail)  
 **Illustrated by:** Gabriel Rubio, Mooncolony
 
 ## Images in this folder
