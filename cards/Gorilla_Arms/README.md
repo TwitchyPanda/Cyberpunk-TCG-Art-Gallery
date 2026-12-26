@@ -14,9 +14,7 @@
 
 <p><img src="nova-011.webp" width="220" alt="Nova Rare 011 (Pre-Release Retail)"> <img src="set1-060.webp" width="220" alt="Welcome to Night City Common #060 (beta and retail)"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/a0ARK8
 

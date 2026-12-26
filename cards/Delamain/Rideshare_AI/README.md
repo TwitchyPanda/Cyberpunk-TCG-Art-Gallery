@@ -15,9 +15,7 @@
 
 <p><img src="judge-003.webp" width="220" alt="Judge Promo 003 (Judge Promos)"> <img src="set1-111.webp" width="220" alt="Welcome to Night City Uncommon #111 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #111"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/mOA9z9
 

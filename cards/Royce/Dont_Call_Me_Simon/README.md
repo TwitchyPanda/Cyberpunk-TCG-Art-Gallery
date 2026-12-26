@@ -15,9 +15,7 @@
 
 <p><img src="nova-001.webp" width="220" alt="Nova Rare 001 (Edgerunner Open S 1)"> <img src="set1-016.webp" width="220" alt="Welcome to Night City Uncommon #016 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #016"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/98Y1ON
 

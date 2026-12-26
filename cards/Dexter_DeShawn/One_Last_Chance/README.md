@@ -14,9 +14,7 @@
 
 <p><img src="starter-the-heist-002.webp" width="220" alt="The Heist Starter Deck Uncommon #002 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, starter deck"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/5WNGNO
 - https://www.artstation.com/artwork/a0AOO2

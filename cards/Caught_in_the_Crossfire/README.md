@@ -11,9 +11,7 @@
 
 <p><img src="art-preview.jpg" width="220" alt="Burn Bright art preview"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/QxxJZE
 

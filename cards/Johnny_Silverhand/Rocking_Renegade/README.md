@@ -17,9 +17,7 @@
 
 <p><img src="beta-168.webp" width="220" alt="Beta Iconic #168"> <img src="retail-168.webp" width="220" alt="Retail Iconic #168"> <img src="set1-003.webp" width="220" alt="Welcome to Night City Secret #003 (beta and retail)"> <img src="eor-serialized-031.webp" width="220" alt="Serialized /99 031 (Edgerunner Open S 1)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #003"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/V2wDW8
 

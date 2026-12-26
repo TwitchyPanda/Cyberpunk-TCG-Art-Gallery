@@ -18,9 +18,7 @@
 
 <p><img src="beta-163.webp" width="220" alt="Beta Iconic #163"> <img src="retail-163.webp" width="220" alt="Retail Iconic #163"> <img src="set1-063.webp" width="220" alt="Welcome to Night City Epic #063 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #063"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #163"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #163"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/8vw4Kw
 

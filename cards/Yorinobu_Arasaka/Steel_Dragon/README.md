@@ -14,9 +14,7 @@
 
 <p><img src="set1-022.webp" width="220" alt="Welcome to Night City Rare #022 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #022"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/Ez3V84
 - https://www.artstation.com/artwork/1NAJ8X

@@ -14,9 +14,7 @@
 
 <p><img src="set1-125.webp" width="220" alt="Welcome to Night City Common #125 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #125"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/1LNW1o
 

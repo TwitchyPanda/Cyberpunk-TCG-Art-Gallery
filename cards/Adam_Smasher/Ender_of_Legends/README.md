@@ -19,9 +19,7 @@
 
 <p><img src="beta-141.webp" width="220" alt="Beta Iconic #141"> <img src="retail-141.webp" width="220" alt="Retail Iconic #141"> <img src="nova-008.webp" width="220" alt="Nova Rare 008 (Set 1 Promos)"> <img src="set1-001.webp" width="220" alt="Welcome to Night City Epic #001 (beta and retail)"> <img src="eor-serialized-029.webp" width="220" alt="Serialized /99 029 (Edgerunner Open S 1)"> <img src="prerelease-beta-001.webp" width="220" alt="Pre-Release Beta Epic #001"> <img src="prerelease-retail-001.webp" width="220" alt="Pre-Release Retail Epic #001"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/O3mNay
 

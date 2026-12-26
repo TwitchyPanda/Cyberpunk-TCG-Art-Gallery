@@ -25,9 +25,7 @@
 
 <p><img src="beta-142.webp" width="220" alt="Beta Iconic #142"> <img src="retail-142.webp" width="220" alt="Retail Iconic #142"> <img src="nova-012.webp" width="220" alt="Nova Rare 012 (Edgerunner Open S 1)"> <img src="eor-regional-016.webp" width="220" alt="Regional stamp 016 (Edgerunner Open S 1)"> <img src="eor-finalist-020.webp" width="220" alt="Finalist 020 (Edgerunner Open S 1)"> <img src="eor-champion-024.webp" width="220" alt="Champion 024 (Edgerunner Open S 1)"> <img src="set1-002.webp" width="220" alt="Welcome to Night City Rare #002 (beta and retail)"> <img src="eor-serialized-030.webp" width="220" alt="Serialized /99 030 (Edgerunner Open S 1)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #002"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #142"> <img src="art-preview-promo.jpg" width="220" alt="Set 1 art preview, promo"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #142"> <img src="prerelease-retail-002.webp" width="220" alt="Pre-Release Retail Rare #002"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/Y8Gzed
 

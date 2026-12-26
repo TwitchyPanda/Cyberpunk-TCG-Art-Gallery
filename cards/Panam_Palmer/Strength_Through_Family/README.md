@@ -16,9 +16,7 @@
 
 <p><img src="beta-170.webp" width="220" alt="Beta Iconic #170"> <img src="retail-170.webp" width="220" alt="Retail Iconic #170"> <img src="set1-085.webp" width="220" alt="Welcome to Night City Secret #085 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #085"></p>
 
-## Full art (linked, not copied)
-
-Out of respect for the Artists and their agreements with ArtStation, their work is linked here instead of re-uploaded.
+## Full Artwork + Extras
 
 - https://www.artstation.com/artwork/LaeynP
 
