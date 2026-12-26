@@ -2,7 +2,7 @@
 
 [← Back to the gallery](../README.md)
 
-Cards from the Set 1 starter decks that aren't in Welcome to Night City boosters. Beta and retail have the same art, so each is shown once.
+Cards found only in the starter decks. Beta and retail have the same art, so each is shown once.
 
 ## Embracing Power
 

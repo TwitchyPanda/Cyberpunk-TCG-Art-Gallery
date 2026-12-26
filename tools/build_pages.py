@@ -124,7 +124,7 @@ write("browse/edgerunner-open-serialized.md", f"# Edgerunner Open Serialized Car
     [(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{m[1]}, numbered /{200 if m[1] == '028' else 99}") for c, i, m in found]))
 
 # Starter deck exclusives
-out = [f"# Starter Deck Exclusives\n\n{BACK}Cards from the Set 1 starter decks that aren't in Welcome to Night City boosters. Beta and retail have the same art, so each is shown once."]
+out = [f"# Starter Deck Exclusives\n\n{BACK}Cards found only in the starter decks. Beta and retail have the same art, so each is shown once."]
 for deck in ("Embracing Power", "The Heist"):
     found = sorted(images(rf"^{deck} Starter Deck (.+) #(\d+) \(beta and retail\)$"), key=lambda x: x[2][2])
     used |= {(c["path"], i["file"]) for c, i, _ in found}
