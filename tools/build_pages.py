@@ -131,6 +131,15 @@ for deck in ("Embracing Power", "The Heist"):
     out.append(f"## {deck}\n\n" + grid([(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{m[1]} {m[2]}") for c, i, m in found]))
 write("browse/starter-deck-exclusives.md", "\n\n".join(out))
 
+# Pre-release promos. 011 in each set is a Nova promo, so it's also on that page
+out = [f"# Pre-Release Promos\n\n{BACK}Cards from the Welcome to Night City pre-release events. Beta cards have a β stamp and retail cards have a WTNC 2026 stamp.\n\n**Jump to:** [Beta](#beta) · [Retail](#retail)"]
+for kind in ("Beta", "Retail"):
+    found = sorted([(c, i, m[2], m[1]) for c, i, m in images(rf"^Pre-Release {kind} (.+) #(\d+)$")]
+                   + [(c, i, m[1], "Nova") for c, i, m in images(rf"^Nova Rare (\d+) \(Pre-Release {kind}\)$")], key=lambda x: x[2])
+    used |= {(c["path"], i["file"]) for c, i, _, _ in found}
+    out.append(f"## {kind}\n\n" + grid([(f"../{c['path']}", f"../{c['path']}/{i['file']}", title(c), f"{r} {n}") for c, i, n, r in found]))
+write("browse/pre-release-promos.md", "\n\n".join(out))
+
 # Prize and event stamps
 STAMPS = (("Night City Brawl Champ", r"^Brawl Champ (\d+)"), ("Night City Showdown Champ", r"^Showdown Champ (\d+)"),
           ("Edgerunner Open Regional", r"^Regional stamp (\d+)"), ("Edgerunner Open Finalist", r"^Finalist (\d+)"),

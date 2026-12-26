@@ -8,7 +8,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "141",
-   "printings": "Beta Iconic Legend β141; Retail Iconic Legend 141; Set 1 Promos Nova 008; Welcome to Night City Epic 001 (beta and retail); Edgerunner Open S 1 Serialized /99 029",
+   "printings": "Beta Iconic Legend β141; Retail Iconic Legend 141; Set 1 Promos Nova 008; Welcome to Night City Epic 001 (beta and retail); Edgerunner Open S 1 Serialized /99 029; Pre-Release Beta Epic 001; Pre-Release Retail Epic 001",
    "artists": [
     "Pandart Studio",
     "Jacob Schade",
@@ -35,6 +35,14 @@
     {
      "file": "eor-serialized-029.webp",
      "printing": "Serialized /99 029 (Edgerunner Open S 1)"
+    },
+    {
+     "file": "prerelease-beta-001.webp",
+     "printing": "Pre-Release Beta Epic #001"
+    },
+    {
+     "file": "prerelease-retail-001.webp",
+     "printing": "Pre-Release Retail Epic #001"
     }
    ],
    "artstation": [
@@ -165,7 +173,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "155",
-   "printings": "Beta Iconic Legend β155; Edgerunner Open S 1 Nova 048; Retail Iconic Legend 155; Welcome to Night City Rare 106 (beta and retail)",
+   "printings": "Beta Iconic Legend β155; Edgerunner Open S 1 Nova 048; Retail Iconic Legend 155; Welcome to Night City Rare 106 (beta and retail); Pre-Release Beta Rare 009; Pre-Release Retail Rare 009",
    "artists": [
     "Pandart Studio",
     "Radiance Li",
@@ -201,6 +209,14 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #155"
+    },
+    {
+     "file": "prerelease-beta-009.webp",
+     "printing": "Pre-Release Beta Rare #009"
+    },
+    {
+     "file": "prerelease-retail-009.webp",
+     "printing": "Pre-Release Retail Rare #009"
     }
    ],
    "artstation": [
@@ -475,7 +491,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "142",
-   "printings": "Beta Iconic Legend β142; Edgerunner Open S 1 Nova 012; Retail Iconic Legend 142; Edgerunner Open S 1 Regional stamp 016; Edgerunner Open S 1 Finalist 020; Edgerunner Open S 1 Champion 024; Welcome to Night City Rare 002 (beta and retail); Edgerunner Open S 1 Serialized /99 030",
+   "printings": "Beta Iconic Legend β142; Edgerunner Open S 1 Nova 012; Retail Iconic Legend 142; Edgerunner Open S 1 Regional stamp 016; Edgerunner Open S 1 Finalist 020; Edgerunner Open S 1 Champion 024; Welcome to Night City Rare 002 (beta and retail); Edgerunner Open S 1 Serialized /99 030; Pre-Release Retail Rare 002",
    "artists": [
     "Pandart Studio",
     "TOPDOG Entertainment",
@@ -530,6 +546,10 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #142"
+    },
+    {
+     "file": "prerelease-retail-002.webp",
+     "printing": "Pre-Release Retail Rare #002"
     }
    ],
    "artstation": [
@@ -673,7 +693,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "145",
-   "printings": "Beta Iconic Legend β145; Edgerunner Open S 1 Nova 035; Retail Iconic Legend 145; Welcome to Night City Rare 036 (beta and retail)",
+   "printings": "Beta Iconic Legend β145; Edgerunner Open S 1 Nova 035; Retail Iconic Legend 145; Welcome to Night City Rare 036 (beta and retail); Pre-Release Beta Rare 003; Pre-Release Retail Rare 004",
    "artists": [
     "Pandart Studio",
     "Kuya Jaypi",
@@ -701,6 +721,14 @@
     {
      "file": "art-preview.jpg",
      "printing": "Set 1 art preview, shared #036"
+    },
+    {
+     "file": "prerelease-beta-003.webp",
+     "printing": "Pre-Release Beta Rare #003"
+    },
+    {
+     "file": "prerelease-retail-004.webp",
+     "printing": "Pre-Release Retail Rare #004"
     }
    ],
    "artstation": [
@@ -938,7 +966,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "150",
-   "printings": "Beta Iconic Legend β150; Edgerunner Open S 1 Nova 042; Retail Iconic Legend 150; Welcome to Night City Rare 071 (beta and retail)",
+   "printings": "Beta Iconic Legend β150; Edgerunner Open S 1 Nova 042; Retail Iconic Legend 150; Welcome to Night City Rare 071 (beta and retail); Pre-Release Beta Rare 006; Pre-Release Retail Rare 007",
    "artists": [
     "Pandart Studio",
     "Gaowen Fu",
@@ -965,6 +993,14 @@
     {
      "file": "art-preview.jpg",
      "printing": "Set 1 art preview, shared #071"
+    },
+    {
+     "file": "prerelease-beta-006.webp",
+     "printing": "Pre-Release Beta Rare #006"
+    },
+    {
+     "file": "prerelease-retail-007.webp",
+     "printing": "Pre-Release Retail Rare #007"
     }
    ],
    "artstation": [
@@ -1194,7 +1230,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "152",
-   "printings": "Beta Iconic Legend β152; Edgerunner Open S 1 Nova 044; Retail Iconic Legend 152; Welcome to Night City Rare 073 (beta and retail)",
+   "printings": "Beta Iconic Legend β152; Edgerunner Open S 1 Nova 044; Retail Iconic Legend 152; Welcome to Night City Rare 073 (beta and retail); Pre-Release Beta Rare 007",
    "artists": [
     "Pandart Studio",
     "Daniel Valaisis"
@@ -1216,6 +1252,10 @@
     {
      "file": "set1-073.webp",
      "printing": "Welcome to Night City Rare #073 (beta and retail)"
+    },
+    {
+     "file": "prerelease-beta-007.webp",
+     "printing": "Pre-Release Beta Rare #007"
     }
    ],
    "artstation": [],
@@ -1448,7 +1488,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "157",
-   "printings": "Beta Iconic Legend β157; Edgerunner Open S 1 Nova 015; Retail Iconic Legend 157; Edgerunner Open S 1 Regional stamp 019; Edgerunner Open S 1 Finalist 023; Edgerunner Open S 1 Champion 027; Welcome to Night City Epic 108 (beta and retail); Edgerunner Open S 1 Serialized /99 051",
+   "printings": "Beta Iconic Legend β157; Edgerunner Open S 1 Nova 015; Retail Iconic Legend 157; Edgerunner Open S 1 Regional stamp 019; Edgerunner Open S 1 Finalist 023; Edgerunner Open S 1 Champion 027; Welcome to Night City Epic 108 (beta and retail); Edgerunner Open S 1 Serialized /99 051; Pre-Release Beta Epic 010",
    "artists": [
     "Pandart Studio",
     "Envar",
@@ -1495,6 +1535,10 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #157"
+    },
+    {
+     "file": "prerelease-beta-010.webp",
+     "printing": "Pre-Release Beta Epic #010"
     }
    ],
    "artstation": [
@@ -1968,7 +2012,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "147",
-   "printings": "Beta Iconic Legend β147; Edgerunner Open S 1 Nova 014; Retail Iconic Legend 147; Edgerunner Open S 1 Regional stamp 018; Edgerunner Open S 1 Finalist 022; Edgerunner Open S 1 Champion 026; Welcome to Night City Rare 038 (beta and retail); Edgerunner Open S 1 Serialized /99 037",
+   "printings": "Beta Iconic Legend β147; Edgerunner Open S 1 Nova 014; Retail Iconic Legend 147; Edgerunner Open S 1 Regional stamp 018; Edgerunner Open S 1 Finalist 022; Edgerunner Open S 1 Champion 026; Welcome to Night City Rare 038 (beta and retail); Edgerunner Open S 1 Serialized /99 037; Pre-Release Retail Rare 005",
    "artists": [
     "Pandart Studio",
     "Envar",
@@ -2023,6 +2067,10 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #147"
+    },
+    {
+     "file": "prerelease-retail-005.webp",
+     "printing": "Pre-Release Retail Rare #005"
     }
    ],
    "artstation": [],
@@ -2117,7 +2165,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "153",
-   "printings": "Beta Iconic Legend β153; Edgerunner Open S 1 Nova 045; Retail Iconic Legend 153; Welcome to Night City Rare 074 (beta and retail)",
+   "printings": "Beta Iconic Legend β153; Edgerunner Open S 1 Nova 045; Retail Iconic Legend 153; Welcome to Night City Rare 074 (beta and retail); Pre-Release Retail Rare 008",
    "artists": [
     "Pandart Studio",
     "Mooncolony"
@@ -2147,6 +2195,10 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #153"
+    },
+    {
+     "file": "prerelease-retail-008.webp",
+     "printing": "Pre-Release Retail Rare #008"
     }
    ],
    "artstation": [],
@@ -2171,7 +2223,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "154",
-   "printings": "Beta Iconic Legend β154; Edgerunner Open S 1 Nova 046; Retail Iconic Legend 154; Welcome to Night City Epic 075 (beta and retail)",
+   "printings": "Beta Iconic Legend β154; Edgerunner Open S 1 Nova 046; Retail Iconic Legend 154; Welcome to Night City Epic 075 (beta and retail); Pre-Release Beta Epic 008",
    "artists": [
     "Pandart Studio",
     "Łukasz Poller"
@@ -2197,6 +2249,10 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #154"
+    },
+    {
+     "file": "prerelease-beta-008.webp",
+     "printing": "Pre-Release Beta Epic #008"
     }
    ],
    "artstation": [],
@@ -2493,7 +2549,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "148",
-   "printings": "Beta Iconic Legend β148; Edgerunner Open S 1 Nova 038; Retail Iconic Legend 148; Welcome to Night City Rare 039 (beta and retail)",
+   "printings": "Beta Iconic Legend β148; Edgerunner Open S 1 Nova 038; Retail Iconic Legend 148; Welcome to Night City Rare 039 (beta and retail); Pre-Release Beta Rare 004",
    "artists": [
     "Pandart Studio",
     "Daniel Valaisis"
@@ -2523,6 +2579,10 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #148"
+    },
+    {
+     "file": "prerelease-beta-004.webp",
+     "printing": "Pre-Release Beta Rare #004"
     }
    ],
    "artstation": [],
@@ -2585,7 +2645,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "149",
-   "printings": "Beta Iconic Legend β149; Edgerunner Open S 1 Nova 039; Retail Iconic Legend 149; Welcome to Night City Rare 040 (beta and retail)",
+   "printings": "Beta Iconic Legend β149; Edgerunner Open S 1 Nova 039; Retail Iconic Legend 149; Welcome to Night City Rare 040 (beta and retail); Pre-Release Beta Rare 005; Pre-Release Retail Rare 006",
    "artists": [
     "Pandart Studio",
     "Olgierd Ciszak"
@@ -2619,6 +2679,14 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #149"
+    },
+    {
+     "file": "prerelease-beta-005.webp",
+     "printing": "Pre-Release Beta Rare #005"
+    },
+    {
+     "file": "prerelease-retail-006.webp",
+     "printing": "Pre-Release Retail Rare #006"
     }
    ],
    "artstation": [],
@@ -2712,7 +2780,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "143",
-   "printings": "Beta Iconic Legend β143; Edgerunner Open S 1 Nova 032; Retail Iconic Legend 143; Welcome to Night City Rare 004 (beta and retail)",
+   "printings": "Beta Iconic Legend β143; Edgerunner Open S 1 Nova 032; Retail Iconic Legend 143; Welcome to Night City Rare 004 (beta and retail); Pre-Release Beta Rare 002; Pre-Release Retail Rare 003",
    "artists": [
     "Pandart Studio",
     "Jacob Schade",
@@ -2739,6 +2807,14 @@
     {
      "file": "art-preview.jpg",
      "printing": "Set 1 art preview, shared #004"
+    },
+    {
+     "file": "prerelease-beta-002.webp",
+     "printing": "Pre-Release Beta Rare #002"
+    },
+    {
+     "file": "prerelease-retail-003.webp",
+     "printing": "Pre-Release Retail Rare #003"
     }
    ],
    "artstation": [
@@ -3379,7 +3455,7 @@
    "type": "Legend",
    "rarity": "Iconic Legend",
    "number": "158",
-   "printings": "Beta Iconic Legend β158; Edgerunner Open S 1 Nova 054; Retail Iconic Legend 158; Welcome to Night City Rare 110 (beta and retail)",
+   "printings": "Beta Iconic Legend β158; Edgerunner Open S 1 Nova 054; Retail Iconic Legend 158; Welcome to Night City Rare 110 (beta and retail); Pre-Release Retail Rare 010",
    "artists": [
     "Pandart Studio",
     "Mooncolony"
@@ -3409,6 +3485,10 @@
     {
      "file": "art-preview-retail-iconic.jpg",
      "printing": "Set 1 art preview, Retail Iconic #158"
+    },
+    {
+     "file": "prerelease-retail-010.webp",
+     "printing": "Pre-Release Retail Rare #010"
     }
    ],
    "artstation": [],
@@ -4689,6 +4769,11 @@
      "id": "2135089840425222389",
      "date": "2026-12-21",
      "url": "https://x.com/Cyberpunk_TCG/status/2135089840425222389"
+    },
+    {
+     "id": "2136509570021249057",
+     "date": "2026-12-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2136509570021249057"
     }
    ]
   },
@@ -4853,6 +4938,11 @@
      "id": "2131074421284626573",
      "date": "2026-12-10",
      "url": "https://x.com/Cyberpunk_TCG/status/2131074421284626573"
+    },
+    {
+     "id": "2136509570021249057",
+     "date": "2026-12-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2136509570021249057"
     }
    ]
   },
@@ -5552,6 +5642,11 @@
      "id": "2129261265797165347",
      "date": "2026-12-05",
      "url": "https://x.com/Cyberpunk_TCG/status/2129261265797165347"
+    },
+    {
+     "id": "2136509570021249057",
+     "date": "2026-12-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2136509570021249057"
     }
    ]
   },
@@ -6148,6 +6243,11 @@
      "id": "2134335386801340591",
      "date": "2026-12-19",
      "url": "https://x.com/Cyberpunk_TCG/status/2134335386801340591"
+    },
+    {
+     "id": "2136509570021249057",
+     "date": "2026-12-25",
+     "url": "https://x.com/Cyberpunk_TCG/status/2136509570021249057"
     }
    ]
   },

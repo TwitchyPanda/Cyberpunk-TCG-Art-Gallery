@@ -2,7 +2,7 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Legend #158  
-**Printings:** Beta Iconic Legend β158; Edgerunner Open S 1 Nova 054; Retail Iconic Legend 158; Welcome to Night City Rare 110 (beta and retail)  
+**Printings:** Beta Iconic Legend β158; Edgerunner Open S 1 Nova 054; Retail Iconic Legend 158; Welcome to Night City Rare 110 (beta and retail); Pre-Release Retail Rare 010  
 **Illustrated by:** Pandart Studio, Mooncolony
 
 ## Images in this folder
@@ -15,8 +15,9 @@
 | [set1-110.webp](set1-110.webp) | Welcome to Night City Rare #110 (beta and retail) |
 | [art-preview.jpg](art-preview.jpg) | Set 1 art preview, shared #110 |
 | [art-preview-retail-iconic.jpg](art-preview-retail-iconic.jpg) | Set 1 art preview, Retail Iconic #158 |
+| [prerelease-retail-010.webp](prerelease-retail-010.webp) | Pre-Release Retail Rare #010 |
 
-<p><img src="beta-158.webp" width="220" alt="Beta Iconic #158"> <img src="retail-158.webp" width="220" alt="Retail Iconic #158"> <img src="nova-054.webp" width="220" alt="Nova Rare 054 (Edgerunner Open S 1)"> <img src="set1-110.webp" width="220" alt="Welcome to Night City Rare #110 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #110"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #158"></p>
+<p><img src="beta-158.webp" width="220" alt="Beta Iconic #158"> <img src="retail-158.webp" width="220" alt="Retail Iconic #158"> <img src="nova-054.webp" width="220" alt="Nova Rare 054 (Edgerunner Open S 1)"> <img src="set1-110.webp" width="220" alt="Welcome to Night City Rare #110 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #110"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #158"> <img src="prerelease-retail-010.webp" width="220" alt="Pre-Release Retail Rare #010"></p>
 
 ## Official reveals
 

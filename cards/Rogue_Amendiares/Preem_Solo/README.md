@@ -2,7 +2,7 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Legend #149  
-**Printings:** Beta Iconic Legend β149; Edgerunner Open S 1 Nova 039; Retail Iconic Legend 149; Welcome to Night City Rare 040 (beta and retail)  
+**Printings:** Beta Iconic Legend β149; Edgerunner Open S 1 Nova 039; Retail Iconic Legend 149; Welcome to Night City Rare 040 (beta and retail); Pre-Release Beta Rare 005; Pre-Release Retail Rare 006  
 **Illustrated by:** Pandart Studio, Olgierd Ciszak
 
 ## Images in this folder
@@ -16,8 +16,10 @@
 | [art-preview.jpg](art-preview.jpg) | Set 1 art preview, shared #040 |
 | [art-preview-beta-iconic.jpg](art-preview-beta-iconic.jpg) | Set 1 art preview, Beta Iconic #149 |
 | [art-preview-retail-iconic.jpg](art-preview-retail-iconic.jpg) | Set 1 art preview, Retail Iconic #149 |
+| [prerelease-beta-005.webp](prerelease-beta-005.webp) | Pre-Release Beta Rare #005 |
+| [prerelease-retail-006.webp](prerelease-retail-006.webp) | Pre-Release Retail Rare #006 |
 
-<p><img src="beta-149.webp" width="220" alt="Beta Iconic #149"> <img src="retail-149.webp" width="220" alt="Retail Iconic #149"> <img src="nova-039.webp" width="220" alt="Nova Rare 039 (Edgerunner Open S 1)"> <img src="set1-040.webp" width="220" alt="Welcome to Night City Rare #040 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #040"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #149"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #149"></p>
+<p><img src="beta-149.webp" width="220" alt="Beta Iconic #149"> <img src="retail-149.webp" width="220" alt="Retail Iconic #149"> <img src="nova-039.webp" width="220" alt="Nova Rare 039 (Edgerunner Open S 1)"> <img src="set1-040.webp" width="220" alt="Welcome to Night City Rare #040 (beta and retail)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #040"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #149"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #149"> <img src="prerelease-beta-005.webp" width="220" alt="Pre-Release Beta Rare #005"> <img src="prerelease-retail-006.webp" width="220" alt="Pre-Release Retail Rare #006"></p>
 
 ## Official reveals
 

@@ -2,7 +2,7 @@
 
 **Type:** Legend  
 **Rarity:** Iconic Legend #147  
-**Printings:** Beta Iconic Legend β147; Edgerunner Open S 1 Nova 014; Retail Iconic Legend 147; Edgerunner Open S 1 Regional stamp 018; Edgerunner Open S 1 Finalist 022; Edgerunner Open S 1 Champion 026; Welcome to Night City Rare 038 (beta and retail); Edgerunner Open S 1 Serialized /99 037  
+**Printings:** Beta Iconic Legend β147; Edgerunner Open S 1 Nova 014; Retail Iconic Legend 147; Edgerunner Open S 1 Regional stamp 018; Edgerunner Open S 1 Finalist 022; Edgerunner Open S 1 Champion 026; Welcome to Night City Rare 038 (beta and retail); Edgerunner Open S 1 Serialized /99 037; Pre-Release Retail Rare 005  
 **Illustrated by:** Pandart Studio, Envar, Mooncolony
 
 ## Images in this folder
@@ -21,8 +21,9 @@
 | [art-preview-beta-iconic.jpg](art-preview-beta-iconic.jpg) | Set 1 art preview, Beta Iconic #147 |
 | [art-preview-promo.jpg](art-preview-promo.jpg) | Set 1 art preview, promo |
 | [art-preview-retail-iconic.jpg](art-preview-retail-iconic.jpg) | Set 1 art preview, Retail Iconic #147 |
+| [prerelease-retail-005.webp](prerelease-retail-005.webp) | Pre-Release Retail Rare #005 |
 
-<p><img src="beta-147.webp" width="220" alt="Beta Iconic #147"> <img src="retail-147.webp" width="220" alt="Retail Iconic #147"> <img src="nova-014.webp" width="220" alt="Nova Rare 014 (Edgerunner Open S 1)"> <img src="eor-regional-018.webp" width="220" alt="Regional stamp 018 (Edgerunner Open S 1)"> <img src="eor-finalist-022.webp" width="220" alt="Finalist 022 (Edgerunner Open S 1)"> <img src="eor-champion-026.webp" width="220" alt="Champion 026 (Edgerunner Open S 1)"> <img src="set1-038.webp" width="220" alt="Welcome to Night City Rare #038 (beta and retail)"> <img src="eor-serialized-037.webp" width="220" alt="Serialized /99 037 (Edgerunner Open S 1)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #038"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #147"> <img src="art-preview-promo.jpg" width="220" alt="Set 1 art preview, promo"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #147"></p>
+<p><img src="beta-147.webp" width="220" alt="Beta Iconic #147"> <img src="retail-147.webp" width="220" alt="Retail Iconic #147"> <img src="nova-014.webp" width="220" alt="Nova Rare 014 (Edgerunner Open S 1)"> <img src="eor-regional-018.webp" width="220" alt="Regional stamp 018 (Edgerunner Open S 1)"> <img src="eor-finalist-022.webp" width="220" alt="Finalist 022 (Edgerunner Open S 1)"> <img src="eor-champion-026.webp" width="220" alt="Champion 026 (Edgerunner Open S 1)"> <img src="set1-038.webp" width="220" alt="Welcome to Night City Rare #038 (beta and retail)"> <img src="eor-serialized-037.webp" width="220" alt="Serialized /99 037 (Edgerunner Open S 1)"> <img src="art-preview.jpg" width="220" alt="Set 1 art preview, shared #038"> <img src="art-preview-beta-iconic.jpg" width="220" alt="Set 1 art preview, Beta Iconic #147"> <img src="art-preview-promo.jpg" width="220" alt="Set 1 art preview, promo"> <img src="art-preview-retail-iconic.jpg" width="220" alt="Set 1 art preview, Retail Iconic #147"> <img src="prerelease-retail-005.webp" width="220" alt="Pre-Release Retail Rare #005"></p>
 
 ## Official reveals
 
